@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Tři věci na pečení: bábovková forma s vymaštěným a moukou vysypaným vnitřkem, dortová forma s odnímatelným okrajem a pečicím papírem na dně a plech vyložený pečicím papírem s třemi sušenkami">
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M60 366 H1140" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-dasharray: 2 12; stroke-linecap: round; opacity: .45"/>
+
+  <!-- bábovková forma -->
+  <path d="M90 190 C90 280 130 346 172 346 H268 C310 346 350 280 350 190 Z" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linecap: round; opacity: .55">
+    <path d="M130 212 C126 270 150 322 172 344"/>
+    <path d="M175 218 C172 270 186 318 198 344"/>
+    <path d="M220 220 V344"/>
+    <path d="M265 218 C268 270 254 318 242 344"/>
+    <path d="M310 212 C314 270 290 322 268 344"/>
+  </g>
+  <ellipse cx="220" cy="190" rx="130" ry="30" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6"/>
+  <g style="fill: #fff7ea"><circle cx="128" cy="190" r="4"/><circle cx="150" cy="206" r="3.5"/><circle cx="165" cy="180" r="4"/><circle cx="290" cy="178" r="4"/><circle cx="312" cy="194" r="3.5"/><circle cx="282" cy="208" r="4"/><circle cx="196" cy="214" r="3.5"/><circle cx="250" cy="170" r="3.5"/><circle cx="332" cy="186" r="3"/></g>
+  <ellipse cx="220" cy="190" rx="42" ry="11" style="fill: var(--banner-bg, #fffaf0); stroke: var(--banner-fg, #1b2a4a); stroke-width: 5"/>
+
+  <!-- dortová forma s odnímatelným okrajem -->
+  <path d="M450 200 V324 Q600 366 750 324 V200 Z" style="fill: var(--banner-cool, #1f4fa3); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M450 312 Q600 354 750 312" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linecap: round"/>
+  <g style="fill: #fff7ea" opacity=".85"><circle cx="490" cy="262" r="5"/><circle cx="520" cy="290" r="5"/></g>
+  <ellipse cx="600" cy="200" rx="150" ry="32" style="fill: var(--banner-bg, #fffaf0); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6"/>
+  <ellipse cx="600" cy="204" rx="130" ry="24" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-dasharray: 2 9; stroke-linecap: round"/>
+  <rect x="736" y="236" width="30" height="56" rx="8" style="fill: var(--banner-fg, #1b2a4a)"/>
+  <circle cx="751" cy="252" r="5" style="fill: #fff7ea"/>
+  <path d="M742 274 H760" style="stroke: #fff7ea; stroke-width: 4; stroke-linecap: round"/>
+
+  <!-- plech s pečicím papírem -->
+  <path d="M880 340 H1120 V358 H880 Z" style="fill: var(--banner-cool, #1f4fa3); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M880 340 L920 292 H1150 L1120 340 Z" style="fill: var(--banner-cool, #1f4fa3); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M906 330 L938 300 H1124 L1100 330 Z" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linejoin: round"/>
+  <path d="M906 330 L924 316 L938 300" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round; opacity: .5"/>
+  <g style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 4">
+    <ellipse cx="970" cy="316" rx="20" ry="8"/><ellipse cx="1030" cy="316" rx="20" ry="8"/><ellipse cx="1088" cy="309" rx="16" ry="7"/>
+  </g>
+
+  <!-- notes -->
+  <text x="60" y="132" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">máslo a mouka</text>
+  <path d="M170 146 C175 150 177 154 178 158" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="470" y="132" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">papír jen na dno</text>
+  <path d="M560 146 C568 152 580 158 590 164" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="900" y="200" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">na plechu papír</text>
+  <path d="M990 214 C996 244 1000 270 1000 298" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>

@@ -31,10 +31,8 @@ Opačně to platí taky: recept psaný pro horkovzduch peč v horním a spodním
 ### Pekáč, plech a mísy
 
 - **Smaltovaný pekáč s víkem:** klasika české kuchyně na svíčkovou, pečeni a kachnu. Vyber takový, aby maso zabralo většinu dna a kolem zůstalo pár centimetrů. Ve velkém pekáči se výpek po krajích připálí, v malém se maso vaří ve vlastní šťávě.
-- **Plech:** mělký na cukroví a pečivo, hluboký na koláče, bublaninu, brambory a zeleninu. Obvykle je dodávaný s troubou a přesně padne do drážek.
 - **Rošt (mřížka):** na formy, pekáče a na sušení. Na roštu nad plechem zůstane obalené maso nebo pečené kuře křupavé i zespodu.
-- **Skleněná nebo keramická zapékací mísa:** na zapékané těstoviny, brambory a nákypy. Hřeje se pomaleji než plech, počítej s pár minutami navíc.
-- **Formy:** dortová forma s odnímatelným okrajem, bábovková forma, forma na biskupský chlebíček. Tmavá forma hnědne rychleji než světlá.
+- **Plech, formy a zapékací mísa:** mělký a hluboký plech, dortová, bábovková a chlebíčková forma, sklo a keramika. Z čeho jsou, jak mění pečení a jak je vymazat, najdeš u [[formy|forem a plechu]].
 
 ## Při práci
 
@@ -79,9 +77,8 @@ Cukroví, které se v troubě roztéká, má vlastní stránku: [[roztekle-cukro
 
 ### Bezpečně a bez připálení
 
-- **Vymazat a vysypat:** formu nebo plech potři máslem (obsahuje mléko) nebo olejem a vysyp hrubou moukou nebo strouhankou (obě obsahují lepek), jak to dělají české recepty. Pečicí papír to nahradí na plechu, na bábovku ne. Cukroví peč na pečicím papíru, plech nevymazávej (viz [[roztekle-cukrovi|rozteklé cukroví]]).
-- **Alobal:** jen na zakrytí povrchu, který hnědne moc rychle. Slané a kyselé jídlo do alobalu nebal a alobalem ho nepřikrývej tak, aby se ho dotýkal. Dej mezi ně pečicí papír (podle BfR).
-- **Smaltovaný pekáč a sklo:** prázdné nedávej na rozpálenou plotnu a horké nestavěj na mokrou nebo studenou linku. Skleněnou mísu z lednice nedávej rovnou do horké trouby a do horké mísy nelij studenou vodu, může prasknout.
+- **Alobal:** slané nebo kyselé jídlo se ho nesmí dotýkat (podle BfR); kdy alobal a kdy pečicí papír, najdeš u [[formy|forem]].
+- **Smaltovaný pekáč a sklo:** prázdný pekáč nedávej na rozpálenou plotnu a horký nestavěj na mokrou nebo studenou linku. Se skleněnou a keramickou mísou opatrně při změně teploty, víc u [[formy|forem]].
 - **Chňapky:** suché. Mokrá chňapka propustí teplo hned. Popálené místo drž pod tekoucí studenou vodou, postup a kdy volat 155 najdeš u [[cukr|cukru]].
 - **Pára:** když otvíráš troubu s pekáčem plným tekutiny, odstup a nech páru odejít, než sáhneš dovnitř.
 - **Oheň v troubě:** tuk na plechu pod grilem může chytit. Troubu vypni a dvířka nech zavřená, to je obvyklá rada: bez vzduchu plamen zhasne. Hořící tuk nikdy nehas vodou, varují hasiči (HZS). Když plameny nezhasnou, odejdi a volej 150 nebo 112.
@@ -102,12 +99,12 @@ Než troubu zapneš na pečení, těsto z ní vyndej.
 
 - **Hned po pečení:** troubu nech vychladnout jen do vlažna a setři mastnotu vlhkým hadříkem. Čerstvá jde dolů snadno, připečená se drží.
 - **Připečené skvrny:** rozmíchej jedlou sodu s trochou vody na kaši, natři skvrny, nech přes noc a setři vlhkou houbičkou. Drátěnku a hrubý písek nepoužívej, poškrábou smalt i sklo.
-- **Parní čištění:** do hlubokého plechu nalij vodu a nech troubu 20–30 minut hřát, nebo zapni program na čištění párou, pokud ho trouba má. Pára nečistoty změkčí.
+- **Parní čištění:** do [[formy|hlubokého plechu]] nalij vodu a nech troubu 20–30 minut hřát, nebo zapni program na čištění párou, pokud ho trouba má. Pára nečistoty změkčí.
 - **Katalytické panely:** mastnotu rozkládají při vysoké teplotě samy. Nedrhni je a nečisti sprejem na trouby, ztratí účinek.
 - **Pyrolýza:** trouba se rozpálí na několik set stupňů a nečistoty spálí na popel. Předtím vyndej plechy, rošty a drážky, pokud návod neříká jinak. Při prvním spuštění větrej.
 - **Sprej na trouby:** silný a žíravý. Jen podle návodu, v rukavicích a do studené trouby. Pak troubu vytři vlhkým hadrem a nech ji 15 minut prázdnou hřát, ať zbytky zmizí.
 - **Těsnění dvířek:** otírej ho jen vlhkým hadříkem, nedrhni a netahej za něj.
-- **Pekáč a plechy:** připečený výpek zalij vodou se lžící jedlé sody a nech odmočit, smalt nedrhni drátěnkou. Víc o smaltu u [[litinovy-hrnec|litinového hrnce]].
+- **Pekáč a plechy:** připečený výpek zalij vodou se lžící jedlé sody a nech odmočit, smalt nedrhni drátěnkou. Víc o smaltu u [[hrnec|hrnce]].
 
 ## Náhrady
 
