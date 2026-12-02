@@ -75,7 +75,7 @@ Koprovka je světlá omáčka z [[mleko|mléka]] nebo z vývaru po vařeném hov
 - Dochuť ji solí, [[ocet|octem]] a cukrem, až po smetaně a po lžičkách. Kolik octa dát podle jeho síly, je tam také.
 - Nasekaný kopr vmíchej úplně nakonec, do omáčky stažené z ohně.
 
-Ke koprovce patří vařené hovězí a knedlík, nebo vejce natvrdo a brambory. Zbytek koprovky dej v mělké nádobě do lednice do 2 hodin a sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Ohřívej ji na mírném ohni a míchej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Kopr po ohřátí zešedne. Do talíře můžeš přidat lžičku čerstvého kopru.
+Ke koprovce patří vařené hovězí a knedlík, nebo vejce natvrdo a brambory. Zbytek koprovky dej v mělké nádobě do lednice do 2 hodin (podle KHS) a sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Ohřívej ji na mírném ohni a míchej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Kopr po ohřátí zešedne. Do talíře můžeš přidat lžičku čerstvého kopru.
 
 ### Okolíky a semínka do okurek
 

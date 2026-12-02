@@ -83,7 +83,7 @@ Rozbité čerstvé vejce má vypouklý žloutek a hustý bílek, který drží p
 
 **Oddělené bílky a žloutky** dej do lednice v uzavřené nádobce. Na žloutky nalij trochu studené vody, aby neoschly; vodu před použitím slij. Použij je ještě týž den (podle britského úřadu FSA se rozbitá tekutá vejce spotřebují týž den) a jen do jídla, které se ještě vaří nebo peče.
 
-**Vejce natvrdo** jsou uvařené jídlo jako ostatní: do 2 hodin od uvaření je dej do lednice a sněz do 2 dnů (podle bezpecnostpotravin.cz). Studená voda při chlazení se může dostat přes póry skořápky dovnitř (podle BfR), proto jsou 2 dny strop i pro vejce ve skořápce. Velikonoční kraslice, které ležely v košíku při pokojové teplotě déle než 2 hodiny, ber jako ozdobu, ne jako jídlo.
+**Vejce natvrdo** jsou uvařené jídlo jako ostatní: do 2 hodin od uvaření je dej v mělké nádobě do lednice (podle KHS) a sněz do 2 dnů (podle bezpecnostpotravin.cz). Studená voda při chlazení se může dostat přes póry skořápky dovnitř (podle BfR), proto jsou 2 dny strop i pro vejce ve skořápce. Velikonoční kraslice, které ležely v košíku při pokojové teplotě déle než 2 hodiny, ber jako ozdobu, ne jako jídlo.
 
 **Mrazák:** bílky jdou zamrazit dobře, v uzavřené krabičce nebo po jednom v tvořítku na led. Po rozmrazení se ušlehají skoro jako čerstvé. Žloutky samotné v mrazáku zhoustnou na gel; rozšlehej je se špetkou soli (na slané jídlo) nebo cukru (na sladké) a napiš si to na krabičku. Celá vejce ve skořápce nemraz, praskají. Vydrží asi 3 měsíce; to je odhad kvality, ne bezpečnostní lhůta. Rozmrazuj v lednici a po úplném rozmrazení použij do 24 hodin (podle britského úřadu FSA), jen do jídla, které se vaří nebo peče.
 

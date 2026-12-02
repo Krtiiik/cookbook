@@ -38,7 +38,7 @@ V české kuchyni je kysané zelí hlavně dušené:
 - **Plíseň:** chlupatý nebo barevný povlak znamená, že je zelí pryč celé. Plíseň může prorůst hlouběji, než je vidět (obecné pravidlo BfR pro plíseň v potravinách).
 - **Nádoba:** ne holý hliník. Z hliníku se v kyselém a slaném jídle uvolňuje kov do jídla (podle BfR). Smalt bez otluků, sklo, kamenina a nerez jsou v pořádku.
 
-Dušené zelí je vařené jídlo: rozlož ho do mělkých nádob, do 2 hodin dej do lednice a sněz do 2 dnů (podle bezpecnostpotravin.cz). Ohřívej ho, až se celé prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Zamražené dušené zelí je nejlepší do 2–3 měsíců (odhad kvality).
+Dušené zelí je vařené jídlo: rozlož ho do mělkých nádob, do 2 hodin dej do lednice (podle KHS) a sněz do 2 dnů (podle bezpecnostpotravin.cz). Ohřívej ho, až se celé prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Zamražené dušené zelí je nejlepší do 2–3 měsíců (odhad kvality).
 
 ## Jak připravit
 

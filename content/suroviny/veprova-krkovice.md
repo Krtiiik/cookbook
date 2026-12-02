@@ -49,7 +49,7 @@ Syrovou krkovici dej hned po nákupu do nejchladnější části lednice, do uza
 
 Nestihneš to? Zamraz ji. Při −18 °C je maso bezpečné téměř neomezeně dlouho (podle bezpecnostpotravin.cz), chuť a šťávu si udrží 3–6 měsíců (podle BfR); to je lhůta kvality, ne bezpečnosti. Tučné vepřové v mrazáku časem žlukne, proto tu lhůtu nenatahuj. Plátky prolož fólií nebo pečicím papírem, pak je vyndáš po jednom. Rozmrazuj v lednici, ne na lince; kus vcelku potřebuje zhruba den na kilogram. Po úplném rozmražení maso uvař do 24 hodin (podle britského úřadu FSA).
 
-Upečenou pečeni nakrájej, dej do mělkých nádob se šťávou a do 2 hodin do lednice. Sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Plátky ohřívej ve šťávě pod pokličkou, až se celé prohřejí a šťáva začne mírně vařit: ve středu aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ a BfR, viz [[teplomer|teploměr]]).
+Upečenou pečeni nakrájej, dej do mělkých nádob se šťávou a do 2 hodin do lednice (podle KHS). Sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Plátky ohřívej ve šťávě pod pokličkou, až se celé prohřejí a šťáva začne mírně vařit: ve středu aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ a BfR, viz [[teplomer|teploměr]]).
 
 ## Jak připravit
 

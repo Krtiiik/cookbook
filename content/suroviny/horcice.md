@@ -78,7 +78,7 @@ Hořčice je kyselá. Do omáčky s mlékem nebo smetanou ji dávej, až je omá
 4. Stáhni hrnec z ohně a vmíchej 2–3 lžíce plnotučné hořčice.
 5. Dochuť [[sul|solí]], špetkou [[cukr|cukru]] a případně kapkou [[ocet|octa]].
 
-Podává se s rozpůlenými [[vejce|vejci]] natvrdo (obsahuje vejce) a s vařenými [[brambory|brambory]]. Zbylou omáčku dej v mělké nádobě do lednice do 2 hodin a sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Ohřej ji na mírném ohni a míchej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]).
+Podává se s rozpůlenými [[vejce|vejci]] natvrdo (obsahuje vejce) a s vařenými [[brambory|brambory]]. Zbylou omáčku dej v mělké nádobě do lednice do 2 hodin (podle KHS) a sněz ji do 2 dnů (podle bezpecnostpotravin.cz). Ohřej ji na mírném ohni a míchej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]).
 
 Někdo dává lžíci hořčice na konci i do svíčkové nebo do [[kopr|koprovky]].
 
