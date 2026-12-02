@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Varná deska shora: plynový hořák s plamínky, indukční zóna s kroužky a litinová plotýnka; vpravo obrácený hrnec a na jeho dně drží magnet z lednice">
+  <style>.flame{animation:hob-flicker 2.4s ease-in-out infinite}.flame.late{animation-delay:1.2s}@keyframes hob-flicker{0%,100%{opacity:1}50%{opacity:.72}}</style>
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M60 372 H1140" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-dasharray: 2 12; stroke-linecap: round; opacity: .45"/>
+  <rect x="60" y="160" width="660" height="190" rx="28" style="fill: var(--banner-fg, #1b2a4a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <g class="flame" transform="translate(170 255) scale(.8)" style="fill: var(--banner-warm, #e9b44c); stroke: #fff7ea; stroke-width: 3.5; stroke-linejoin: round">
+    <path transform="rotate(0.0)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(25.7)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(51.4)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(77.1)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(102.9)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(128.6)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(154.3)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(180.0)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(205.7)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(231.4)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(257.1)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(282.9)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(308.6)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+    <path transform="rotate(334.3)" d="M-9 -44 q-4 -16 9 -30 q13 14 9 30 Z"/>
+  </g>
+  <circle cx="170" cy="255" r="34" style="fill: none; stroke: #fff7ea; stroke-width: 5"/>
+  <circle cx="170" cy="255" r="18" style="fill: #fff7ea; stroke: #fff7ea; stroke-width: 4"/>
+  <circle cx="390" cy="255" r="62" style="fill: var(--banner-cool, #1f4fa3); stroke: #fff7ea; stroke-width: 4"/>
+  <g style="fill: none; stroke: #fff7ea; stroke-width: 4; stroke-linecap: round; opacity: .85">
+    <circle cx="390" cy="255" r="45"/>
+    <circle cx="390" cy="255" r="28"/>
+    <circle cx="390" cy="255" r="12"/>
+  </g>
+  <circle cx="600" cy="255" r="58" style="fill: var(--banner-accent, #c8462a); stroke: #fff7ea; stroke-width: 4"/>
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linecap: round">
+    <circle cx="600" cy="255" r="43"/>
+    <circle cx="600" cy="255" r="28"/>
+  </g>
+  <circle cx="600" cy="255" r="11" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5"/>
+  <path d="M924 262 q-36 2 -34 24 q2 16 38 12" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 8; stroke-linecap: round"/>
+  <path d="M925 190 L905 316 Q903 334 923 334 L1137 334 Q1157 334 1155 316 L1135 190 Z" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <ellipse cx="1030" cy="190" rx="105" ry="18" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6"/>
+  <g style="fill: #fff7ea"><circle cx="960" cy="280" r="11"/><circle cx="1040" cy="305" r="11"/><circle cx="1110" cy="262" r="11"/></g>
+  <path d="M1000 192 V156 a30 30 0 0 1 60 0 V192" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 34"/>
+  <path d="M1000 192 V156 a30 30 0 0 1 60 0 V192" style="fill: none; stroke: var(--banner-cool, #1f4fa3); stroke-width: 22"/>
+  <path d="M1000 176 V192 M1060 176 V192" style="fill: none; stroke: var(--banner-bg, #fffaf0); stroke-width: 22"/>
+  <path d="M988 176 H1012 M1048 176 H1072" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 4"/>
+  <path d="M968 216 l-14 6 M1030 220 v14 M1092 216 l14 6" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linecap: round"/>
+  <text x="60" y="126" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">plyn: plamen hned</text>
+  <path d="M150 136 q-4 10 6 22" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="380" y="126" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">litina: drží teplo</text>
+  <path d="M590 136 q4 10 -2 22" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="745" y="120" style="font: 600 36px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">magnet drží?</text>
+  <text x="745" y="158" style="font: 600 36px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">jde na indukci</text>
+  <path d="M900 168 q40 4 80 16" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>

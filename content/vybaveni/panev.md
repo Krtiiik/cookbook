@@ -40,7 +40,7 @@ Většina domácností má aspoň dvě pánve: menší nepřilnavou na vejce a p
 
 - **Velikost:** pánev s průměrem 24 cm stačí na 2 řízky nebo 3–4 vejce. Na maso pro 4 lidi vezmi 28 cm, ať ho nemusíš opékat v mnoha dávkách. Na palačinky stačí 22–24 cm. Průměr na štítku je obvykle změřený přes okraj, dno je o pár centimetrů menší.
 - **Dno:** silné a rovné. Tenké dno se nad hořákem rozpálí víc než po krajích a jídlo se uprostřed připaluje. Polož pánev na rovný stůl: nesmí se kývat.
-- **Indukce:** pánev musí mít magnetické dno. Vyzkoušej to magnetkou z lednice; když dno drží, pánev na indukci funguje. Nebo hledej symbol spirály na obalu.
+- **Indukce:** pánev musí mít magnetické dno, vyzkoušej ho magnetkou z lednice. Víc u [[varna-deska|varné desky]].
 - **Rukojeť:** holá kovová rukojeť vydrží v troubě, takže v pánvi můžeš jídlo dopéct nebo zapéct sýrem. Nepřilnavý povrch a silikonový návlek na rukojeti mají mez v návodu; podle ní se řiď. Plastová nebo dřevěná rukojeť do trouby nepatří, nebo jen do teploty uvedené v návodu.
 - **Poklička:** hodí se, ale nekupuj ji navíc kvůli řízkům. Pod pokličkou obal změkne.
 

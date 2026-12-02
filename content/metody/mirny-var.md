@@ -36,7 +36,7 @@ Proč na rozdílu záleží:
 1. Přiveď tekutinu pomalu k varu na středním ohni. Pěnu, která vystoupí, sbírej děrovanou lžící nebo naběračkou; nejvíc jí je v první půlhodině.
 2. Jakmile se objeví první bubliny, stáhni oheň na mírný.
 3. Počkej minutu a podívej se na hladinu. Hladina by měla být klidná a občas pustit bublinku.
-4. Bublá pořád moc? Přesuň hrnec na menší plotýnku nebo hořák. Litinová plotýnka chladne pomalu: hrnec z ní na chvíli stáhni, než teplo opadne.
+4. Bublá pořád moc? Přesuň hrnec na menší plotýnku nebo hořák. Litinová plotýnka chladne pomalu: hrnec z ní na chvíli stáhni, než teplo opadne (viz [[varna-deska|varná deska]]).
 5. Poklička: úplně zavřená drží víc tepla a var se pod ní snadno rozjede. U vývaru a polévky ji nech pootevřenou, na škvíru. Když vaříš pod zavřenou pokličkou, třeba při dušení, stáhni oheň ještě níž.
 6. Hrnec kontroluj každých 20–30 minut. Plotýnka i množství tekutiny se mění. Když tekutiny ubude, dolij trochu [[voda|horké vody]].
 
