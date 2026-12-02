@@ -78,7 +78,7 @@ Tuk z morku ztuhne na povrchu do bílé vrstvy. Seber ho lžící, dokud je výv
 
 ### V tlakovém hrnci
 
-Hodně lidí vaří kosti na vývar v tlakovém hrnci a ušetří tak hodiny; vodu a čas se řiď návodem k hrnci a zkouška želatiny platí stejně.
+Hodně lidí vaří kosti na vývar v [[tlakovy-hrnec|tlakovém hrnci]] a ušetří tak hodiny; vodu a čas se řiď návodem k hrnci a zkouška želatiny platí stejně.
 
 ### Morek na topinku
 

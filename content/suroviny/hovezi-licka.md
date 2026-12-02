@@ -32,7 +32,7 @@ Nestihneš je uvařit? Zamraz je hned. Při −18 °C je maso bezpečné témě�
 - Líčka dus celá, i do guláše. Kostky z nich se rozpadnou na vlákna. Na talíři nebo v hrnci je na konci rozděl lžící.
 - Osuš je papírovou utěrkou. Podle receptu je [[hnednuti-masa|opeč]] do hněda nebo jen zatáhni, pak dus.
 - Na červeném víně: po opečení podlij vínem a [[hovezi-vyvar|vývarem]] a výpek vyvař. Víno se dlouhým dušením provaří a šťáva zhoustne.
-- Spěcháš? Tlakový hrnec dobu zkrátí na zlomek; řiď se návodem k hrnci a zkoušej spíš dřív, maso v něm snadno vyschne (víc u [[duseni|dušení]]).
+- Spěcháš? [[tlakovy-hrnec|Tlakový hrnec]] dobu zkrátí na zlomek; řiď se návodem k hrnci a zkoušej spíš dřív, maso v něm snadno vyschne (víc u [[duseni|dušení]]).
 - Zůstalo maso po hodinách tuhé? Viz [[tuhe-dusene-maso|proč je dušené maso tuhé]].
 
 ## Náhrady

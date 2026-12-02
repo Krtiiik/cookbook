@@ -35,7 +35,7 @@ Platí pro kusy s kolagenem ([[hovezi-klizka|kližka]], [[hovezi-plec|plec]], [[
 
 Tuhé maso skoro vždy změkne, jen to trvá. Nepřidávej oheň, aby to šlo rychleji: z gumového masa uděláš suché.
 
-**V tlakovém hrnci** tuhé maso změkne mnohem rychleji, protože se v něm vaří nad 100 °C. Ze stejného důvodu se ale vlákna stáhnou víc a maso snadno přejde do suché podoby. Čas se řiď návodem k hrnci a maso zkoušej vidličkou spíš dřív (víc u [[duseni|dušení]]). Tlak nech klesnout sám, rychlé vypuštění páry maso vysuší víc.
+**V [[tlakovy-hrnec|tlakovém hrnci]]** tuhé maso změkne mnohem rychleji, protože se v něm vaří nad 100 °C. Ze stejného důvodu se ale vlákna stáhnou víc a maso snadno přejde do suché podoby. Čas se řiď návodem k hrnci a maso zkoušej vidličkou spíš dřív (víc u [[duseni|dušení]]). Tlak nech klesnout sám, rychlé vypuštění páry maso vysuší víc.
 
 **Měkké, ale suché a vláknité maso:** šťávu zpátky nevrátíš. Delší dušení vlákna jen víc vysuší. Můžeš ale zařídit, aby se zdálo méně suché:
 

@@ -48,7 +48,7 @@ Kloubní kosti dají za 4 hodiny mírného varu želatinu, morkové chuť a tuk 
 - **Zlatější barva:** cibuli předem opeč řeznou plochou na suché pánvi (ne nepřilnavé), až zhnědne (viz [[cibule|cibule]]).
 - **Tmavý vývar:** kosti nejdřív opeč v troubě (220 °C, 45–60 minut) do tmavě hněda; černé kusy do hrnce nedávej. Celý postup je u [[hovezi-kosti|hovězích kostí]]. Vývar bude tmavší a plnější, hodí se do tmavé omáčky.
 - **Krvavé kosti:** když ti záleží na čirém vývaru, kosti nejdřív [[hovezi-kosti|blanšíruj]]: krátce je povař a první vodu slij.
-- **V tlakovém hrnci:** vývar je hotový mnohem dřív, ale bývá kalnější. Množstvím vody a časem se řiď podle návodu k hrnci. Kořenovou zeleninu přidej až na konec.
+- **V [[tlakovy-hrnec|tlakovém hrnci]]:** vývar je hotový mnohem dřív, ale bývá kalnější. Množstvím vody a časem se řiď podle návodu k hrnci. Kořenovou zeleninu přidej na poslední hodinu po otevření.
 
 ## Skladování a ohřev
 
