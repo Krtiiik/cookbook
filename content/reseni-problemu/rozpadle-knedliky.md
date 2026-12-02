@@ -53,6 +53,6 @@ Rozhoduje, kdy chybu poznáš. Dokud máš těsto, napravíš skoro všechno.
 - **Ovocný knedlík uválej v dlaních do kuličky bez švu,** z kousku těsta asi 40–50 g na jednu švestku (viz [[svestky|švestky]]).
 - **Nedělej moc tlusté knedlíky.** Raději dva menší než jeden velký: střed se dovaří dřív, než se povrch rozvaří.
 - **Houskové těsto vypracuj,** až se začne odlepovat od stěn mísy, a kostky do něj vmíchej až nakonec. Nech ho vykynout, dokud nezdvojnásobí objem ([[drozdi|droždí]]). Válce dělej tak dlouhé, aby v hrnci ležely volně.
-- **Velký hrnec a hodně vody,** asi 3–4 l na 4 porce. Vodu přiveď k varu na vysokém ohni a [[sul|osol ji]], asi 1 lžičku na litr. Knedlíky vkládej do vody, která prudce vře, po jednom a jen tolik, kolik jich leží na dně vedle sebe. Hned je zespodu uvolni vařečkou.
+- **Velký [[hrnec|hrnec]] a hodně vody,** asi 3–4 l na 4 porce. Vodu přiveď k varu na vysokém ohni a [[sul|osol ji]], asi 1 lžičku na litr. Knedlíky vkládej do vody, která prudce vře, po jednom a jen tolik, kolik jich leží na dně vedle sebe. Hned je zespodu uvolni vařečkou.
 - **Pak jen mírný var.** Jakmile voda znovu začne vařit, stáhni oheň na středně mírný, aby jen mírně vařila ([[mirny-var|mírný var]], [[voda|voda]]).
 - **Uvařené hned vyndej.** Knedlík, který zůstane ve vodě, nasákne a rozmočí se. Vyndej ho [[sitko|děrovanou lžící]], v cedníku se knedlíky mačkají. Hned ho propíchni vidličkou, ať unikne pára, jinak splaskne. Houskový nakrájej nití nebo nožem.

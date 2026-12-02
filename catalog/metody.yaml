@@ -2,7 +2,7 @@
   title: Dušení
   summary: "Pomalé vaření v malém množství tekutiny pod pokličkou."
   category: moist-heat
-  related: [hnednuti-masa, mirny-var, litinovy-hrnec, tuhe-dusene-maso, voda, peceni-masa, trouba]
+  related: [hnednuti-masa, mirny-var, litinovy-hrnec, tuhe-dusene-maso, voda, peceni-masa, trouba, tlakovy-hrnec]
 - slug: hnednuti-masa
   title: Hnědnutí masa
   summary: "Proč opečené maso voní a jak docílit kůrky."
@@ -22,7 +22,7 @@
   title: Mírný var
   summary: "Hladina je skoro klidná, jen občas vystoupí bublinka."
   category: moist-heat
-  related: [duseni, teplomer, voda]
+  related: [duseni, teplomer, voda, litinovy-hrnec, varna-deska]
 - slug: trojobal
   title: Trojobal a smažení
   summary: "Mouka, vejce, strouhanka a tuk na správnou teplotu: řízek, kapr, smažený sýr."

@@ -2,7 +2,7 @@
   title: Litinový hrnec
   summary: "Těžký hrnec, který drží teplo. Na dušení na plotně i v troubě; srovnání s kastrolem, pekáčem a tlakovým hrncem."
   category: pots
-  related: [duseni, hnednuti-masa, karamelizace-cibule, mirny-var]
+  related: [duseni, hnednuti-masa, karamelizace-cibule, mirny-var, hrnec, tlakovy-hrnec, varna-deska]
 - slug: kucharsky-nuz
   title: Kuchařský nůž
   summary: "Velký nůž na krájení na prkénku: jak ho vybrat, jak s ním krájet nadrobno, na kostičky a na plátky a jak ho nabrousit."
@@ -15,14 +15,14 @@
   related: [mirny-var, olej, cukr, trojobal]
 - slug: trouba
   title: Trouba a pekáč
-  summary: "Horní a spodní ohřev, horkovzduch, pekáč a plech. Proč trouba peče jinak, než ukazuje."
+  summary: "Horní a spodní ohřev, horkovzduch, pekáč a rošt. Proč trouba peče jinak, než ukazuje."
   category: pots
-  related: [peceni-masa, teplomer, litinovy-hrnec, duseni, trojobal, panev, roztekle-cukrovi]
+  related: [peceni-masa, teplomer, litinovy-hrnec, duseni, trojobal, panev, roztekle-cukrovi, formy, varna-deska]
 - slug: panev
   title: Pánev
   summary: "Nerezová, litinová, ocelová a nepřilnavá: která na co a jak se o ni starat."
   category: pots
-  related: [hnednuti-masa, trojobal, olej, maslo, vejce, litinovy-hrnec, trouba, sadlo]
+  related: [hnednuti-masa, trojobal, olej, maslo, vejce, litinovy-hrnec, trouba, sadlo, varna-deska, hrnec]
 - slug: sitko
   title: Sítko, cedník a plátýnko
   summary: "Cedník na brambory a těstoviny, sítko na vývar, pasírovanou omáčku a prosetou mouku, plátýnko na úplně čirý vývar."
@@ -33,3 +33,23 @@
   summary: "Na krémové polévky a omáčky v hrnci. Jak mixovat horké, aby nestříkalo, a kdy radši stolní mixér nebo sítko."
   category: tools
   related: [dyne, zpoceni-zeleniny, sitko, brambory, smetana, tvaroh, mleko, mouka]
+- slug: hrnec
+  title: Hrnec a kastrol
+  summary: "Nerezový se sendvičovým dnem, smaltovaný a hliníkový: jak velký na vývar, brambory a knedlíky a proč se jídlo připaluje ke dnu."
+  category: pots
+  related: [litinovy-hrnec, mirny-var, voda, mleko, brambory, hovezi-kosti, varna-deska, tlakovy-hrnec]
+- slug: tlakovy-hrnec
+  title: Tlakový hrnec
+  summary: "Kolik do něj dát, jak bezpečně vypustit páru a o kolik zkrátí vývar, dušené maso a luštěniny."
+  category: pots
+  related: [duseni, hovezi-kosti, tuhe-dusene-maso, litinovy-hrnec, hrnec, varna-deska, mirny-var]
+- slug: formy
+  title: Formy a plech
+  summary: "Dortová, bábovková a chlebíčková forma, plech a zapékací mísa: z čeho, jak je vymazat a vysypat a kdy pečicí papír."
+  category: pots
+  related: [trouba, roztekle-cukrovi, maslo, mouka, drozdi, svestky, peceni-masa]
+- slug: varna-deska
+  title: Varná deska
+  summary: "Plyn, indukce, sklokeramika a litinová plotýnka: které nádobí na kterou patří, proč se na každé vaří jinak rychle a co znamená mírný nebo střední oheň na knoflíku."
+  category: pots
+  related: [panev, hrnec, litinovy-hrnec, mirny-var, trouba, tlakovy-hrnec]

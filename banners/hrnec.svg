@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Nízký červený smaltovaný kastrol s dlouhou rukojetí vedle vysokého nerezového hrnce na vývar s pokličkou a vedle řez sendvičovým dnem: nerez, hliník, nerez nad plamenem">
+  <style>.steam path{animation:steam-rise 3.4s ease-in-out infinite}.steam path:nth-child(2){animation-delay:1.1s}.steam path:nth-child(3){animation-delay:2.2s}@keyframes steam-rise{0%{opacity:0;transform:translateY(12px)}40%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}</style>
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M60 362 H1140" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-dasharray: 2 12; stroke-linecap: round; opacity: .45"/>
+
+  <!-- kastrol: low, enamelled, one long handle -->
+  <path d="M154 238 L74 226" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 22; stroke-linecap: round"/>
+  <circle cx="80" cy="227" r="5" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M150 236 H330 L322 322 Q320 345 300 345 H180 Q160 345 158 322 Z" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M144 236 H336" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 10; stroke-linecap: round"/>
+  <g style="fill: #fff7ea"><circle cx="196" cy="282" r="9"/><circle cx="250" cy="310" r="9"/><circle cx="296" cy="276" r="9"/></g>
+
+  <!-- stock pot: tall, stainless, lid on -->
+  <path d="M410 150 q-26 0 -26 14 q0 14 26 14 M590 150 q26 0 26 14 q0 14 -26 14" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 8; stroke-linecap: round"/>
+  <path d="M410 118 H590 V322 Q590 345 568 345 H432 Q410 345 410 322 Z" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M432 160 q-4 44 2 96" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linecap: round; opacity: .4"/>
+  <path d="M398 118 Q500 80 602 118 Z" style="fill: var(--banner-cool, #1f4fa3); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <circle cx="500" cy="88" r="12" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 5"/>
+  <g class="steam" style="fill: none; stroke: var(--banner-cool, #1f4fa3); stroke-width: 6; stroke-linecap: round">
+    <path d="M458 88 q-12-12 0-24 q12-12 0-24"/>
+    <path d="M500 62 q-12-12 0-24 q12-12 0-22"/>
+    <path d="M542 88 q-12-12 0-24 q12-12 0-24"/>
+  </g>
+
+  <!-- zoom from the pot base to the cutaway -->
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 9">
+    <ellipse cx="580" cy="322" rx="34" ry="28"/>
+    <path d="M608 304 L700 122 M610 345 L700 345"/>
+    <rect x="700" y="110" width="260" height="235" rx="18"/>
+  </g>
+
+  <!-- cutaway of the sandwich base: steel, aluminium, steel -->
+  <path d="M742 175 q25 -10 50 0 t50 0 t50 0 t48 0 V205 H742 Z" style="fill: var(--banner-cool, #1f4fa3); stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linejoin: round"/>
+  <path d="M720 150 H742 V205 H940 V290 H720 Z" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <rect x="742" y="225" width="198" height="40" style="fill: var(--banner-fg, #1b2a4a); fill-opacity: .28; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4"/>
+  <path d="M770 262 l16 -34 M810 262 l16 -34 M850 262 l16 -34 M890 262 l16 -34" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round; opacity: .5"/>
+  <path d="M740 336 q15 -34 30 0 q15 -40 30 0 q15 -34 30 0 q15 -42 30 0 q15 -34 30 0 q15 -40 30 0 Z" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linejoin: round"/>
+
+  <!-- notes -->
+  <text x="190" y="116" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">vysoký na vývar</text>
+  <path d="M310 128 q36 0 80 14"style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="60" y="170" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">nízký na omáčky</text>
+  <path d="M200 184 q6 22 14 40" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="978" y="196" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">sendvičové</text>
+  <text x="978" y="234" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">dno</text>
+  <path d="M972 232 q-10 12 -28 14" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>

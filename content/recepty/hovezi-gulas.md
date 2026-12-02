@@ -36,7 +36,7 @@ changes:
 Vývar se vaří 5 hodin. Uvař ho den předem, nebo použij vodu s bujónem (viz Varianty).
 
 1. Maso nakrájej [[kucharsky-nuz|nožem]] na kostky asi 4 cm, osuš je papírovou utěrkou a dej je zatím do lednice. Menší kostky se při dlouhém [[duseni|dušení]] rozpadnou.
-2. V kastrolu nebo [[litinovy-hrnec|litinovém hrnci]] aspoň 4 l (na dvojnásobek široký, 7–8 l) rozpusť na středním ohni sádlo, až se leskne a lehce tetelí.
+2. V [[hrnec|kastrolu]] nebo [[litinovy-hrnec|litinovém hrnci]] aspoň 4 l (na dvojnásobek široký, 7–8 l) rozpusť na středním ohni sádlo, až se leskne a lehce tetelí.
 3. Přidej cibuli a špetku soli a opékej ji dozlatova, 20–25 minut ([[karamelizace-cibule|cibule dozlatova]]). Míchej každé 2–3 minuty.
 4. V tenkém smaltovaném kastrolu stáhni oheň na středně mírný a míchej častěji. Potrvá to déle, řiď se barvou.
 5. Přidej česnek, mletý kmín a protlak a minutu míchej, až protlak ztmavne a česnek zavoní.

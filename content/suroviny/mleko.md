@@ -64,7 +64,7 @@ Mléčná rýže a rýžový nákyp (jsou z uvařené rýže) dej do lednice do 
 
 Mléko se připálí na dně a přeteče nahoře. Obojí zařídí bílkoviny: na horkém dně se přichytí a zhnědnou, na hladině vytvoří kůži, pod kterou se drží pára.
 
-1. Vezmi hrnec se silným dnem. Vypláchni ho studenou vodou a nevysoušej. Na mokrém dně se mléko přichytí méně.
+1. Vezmi [[hrnec|hrnec se silným dnem]]. Vypláchni ho studenou vodou a nevysoušej. Na mokrém dně se mléko přichytí méně.
 2. Ohřívej na středně mírném ohni, ne na vysokém. Na vysokém se dno připálí dřív, než se mléko prohřeje.
 3. Občas promíchej vařečkou ode dna.
 4. Na bramborovou kaši mléko jen ohřej, nevař. Stačí, když z něj stoupá pára a u okraje se objeví drobné bublinky.

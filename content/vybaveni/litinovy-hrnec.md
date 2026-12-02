@@ -18,23 +18,21 @@ V litinovém hrnci maso opečeš i podusíš na plotně a pak můžeš celý hrn
 - **Tvar:** kulatý se hodí na plotnu, oválný na delší kusy masa v troubě.
 - **Úchyty a poklička:** kovové vydrží v troubě cokoli. Plastový knoflík snese jen určitou teplotu, u značkových hrnců obvykle 190–250 °C; podívej se do návodu. Neoznačený plastový knoflík do trouby nedávej.
 - **Váha:** plný hrnec je těžký. Vyzkoušej, jestli ho oběma rukama v chňapkách zvedneš z trouby.
-- **Varná deska:** litina funguje na plynu, elektřině i indukci. Na sklokeramice hrncem nesmýkej, poškrábe ji.
+- **Varná deska:** litina funguje na plynu, indukci, sklokeramice i plotýnce (víc u [[varna-deska|varné desky]]). Na sklokeramice hrncem nesmýkej, poškrábe ji.
 
 ## Při práci
 
-- **Smaltovaný hrnec:** nahřívej ho až s tukem, na středním ohni; prázdný smalt může prasknout. To platí i pro smaltovaný kastrol a pekáč.
+- **Smaltovaný hrnec:** nahřívej ho až s tukem, na středním ohni; prázdný smalt může nad plamenem nebo na plotýnce prasknout. To platí i pro smaltovaný kastrol a pekáč.
 - **Holá litina:** můžeš ji nahřát i naprázdno.
 - **Opékání:** na [[hnednuti-masa|opékání masa do hněda]] přidej oheň na středně vysoký.
-- **V troubě:** s pokličkou při 140–150 °C. Tam se nejlépe udrží [[mirny-var|mírný var]] při [[duseni|dušení]].
+- **V troubě:** s pokličkou. Tam se nejlépe udrží [[mirny-var|mírný var]]; teplotu a postup najdeš u [[duseni|dušení]].
 - **Na plotně:** litina hřeje ještě chvíli po stažení ohně. Stáhni oheň na mírný hned, jak se objeví první bubliny, a po zakrytí pokličkou zkontroluj hladinu za 5 minut.
 - **Úchyty a poklička:** rozpálí se. Ber je vždy chňapkami.
-- **Hotové jídlo:** v těžkém hrnci chladne pomalu. Rozlij ho do mělkých nádob a do 2 hodin dej do lednice; jak dlouho vydrží, najdeš u receptu.
+- **Hotové jídlo:** v těžkém hrnci chladne pomalu. Rozlij ho do mělkých nádob, do 2 hodin ho dej do lednice (podle KHS) a sněz do 2 dnů (podle bezpecnostpotravin.cz).
 
 ## Péče
 
-Myj teplou vodou, smalt nedrhni drátěnkou. Horký hrnec nedávej pod studenou vodu, smalt může prasknout. Smaltovaný hrnec myčka snese, ale smalt v ní časem zmatní; ruční mytí je šetrnější.
-
-Když se jídlo ke dnu připálí, nalij do hrnce vodu, přidej lžíci jedlé sody a 10 minut ji vyvař. Pak dno seškrab dřevěnou vařečkou.
+Smaltovaný litinový hrnec se myje a čistí jako každý smaltovaný hrnec, včetně připáleného dna (viz [[hrnec|hrnce]]).
 
 Holou litinu do myčky nedávej a nenechávej ji dlouho namočenou, zrezaví. Když není z výroby vypálená, natři ji tenkou vrstvou oleje, otoč dnem vzhůru a hodinu vypaluj v troubě při 230–250 °C. Při vypalování se kouří, otevři okno. Po mytí ji osuš a lehce potři [[olej|olejem]].
 

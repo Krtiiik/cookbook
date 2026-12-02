@@ -1,6 +1,6 @@
 ## Princip
 
-Dusit doma znamená vařit pod pokličkou v malém množství tekutiny. Tak vzniká dušené maso, [[hovezi-gulas|guláš]], svíčková na smetaně i dušené [[kysane-zeli|zelí]]. Maso se obvykle nejdřív [[hnednuti-masa|opeče]] nebo jen zatáhne, potom se podlije a dusí v kastrolu na plotně nebo v pekáči s víkem v troubě.
+Dusit doma znamená vařit pod pokličkou v malém množství tekutiny. Tak vzniká dušené maso, [[hovezi-gulas|guláš]], svíčková na smetaně i dušené [[kysane-zeli|zelí]]. Maso se obvykle nejdřív [[hnednuti-masa|opeče]] nebo jen zatáhne, potom se podlije a dusí v [[hrnec|kastrolu]] na plotně nebo v pekáči s víkem v troubě.
 
 Pára se sráží na pokličce a stéká zpět, takže hrnec zůstává vlhký. Tekutina má teplotu [[mirny-var|těsně pod bodem varu]]: maso se ohřívá pomalu a rovnoměrně.
 
@@ -26,9 +26,9 @@ Kolagen v tuhých kusech se při tom mění na želatinu. Proto se dusí kusy, k
 
 ### Na plotně, v troubě, nebo v tlakovém hrnci?
 
-- **Kastrol nebo [[litinovy-hrnec|litinový hrnec]] na plotně:** nejběžnější cesta. Teplo jde jen ze dna, proto občas promíchej a hlídej, ať se šťáva nepřichytí.
+- **Kastrol nebo [[litinovy-hrnec|litinový hrnec]] na plotně:** nejběžnější cesta. Teplo jde hlavně ze dna, proto občas promíchej a hlídej, ať se šťáva nepřichytí.
 - **Smaltovaný pekáč s víkem nebo litinový hrnec v troubě:** klasika na svíčkovou a vepřovou pečeni. Pekáč hřeje na plotně jen nad hořákem, proto maso opeč zvlášť na pánvi, výpek vyvař trochou vody a přelij ho do pekáče. V troubě jde teplo ze všech stran a ke dnu se šťáva přichytí méně než na plotně. Hodně českých receptů píše 160–180 °C; tekutina pak bublá víc a musíš častěji podlévat. Při 140–150 °C jen mírně vaří.
-- **Tlakový hrnec:** dušení zkrátí na zlomek času, maso ale může být vláknitější. Množstvím tekutiny a časem se řiď podle návodu k hrnci. Pod pokličkou se nic neodpaří, takže omáčku na konci provař bez pokličky, aby zhoustla. Maso zkus vidličkou.
+- **[[tlakovy-hrnec|Tlakový hrnec]]:** dušení zkrátí na zlomek času, maso ale může být vláknitější. Množstvím tekutiny a časem se řiď podle návodu k hrnci. Pod pokličkou se nic neodpaří, takže omáčku na konci provař bez pokličky, aby zhoustla. Maso zkus vidličkou.
 
 ## Typické chyby
 
