@@ -52,6 +52,6 @@ Mléko s máslem ohřej předem. Studené by kaši ochladilo a máslo by se v n�
 
 ## Skladování a ohřev
 
-Kaši rozlož do mělkých nádob, ať rychle vychladne, a do 2 hodin ji dej do lednice (podle SZÚ). Vydrží 2 dny (podle bezpecnostpotravin.cz). V mrazáku vydrží zhruba 2–3 měsíce; to je odhad kvality, ne bezpečnostní lhůta. Rozmrazuj ji v lednici. Po rozmražení bývá řidší, při ohřevu ji prošlehej vařečkou.
+Kaši rozlož do mělkých nádob, ať rychle vychladne, a do 2 hodin ji dej do lednice (podle KHS). Vydrží 2 dny (podle bezpecnostpotravin.cz). V mrazáku vydrží zhruba 2–3 měsíce; to je odhad kvality, ne bezpečnostní lhůta. Rozmrazuj ji v lednici. Po rozmražení bývá řidší, při ohřevu ji prošlehej vařečkou.
 
 Zbylou kaši ohřej v hrnci na mírném ohni s trochou mléka a stále míchej ode dna, až se celá prohřeje (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]).

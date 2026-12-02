@@ -84,7 +84,7 @@ Olej po smažení se dá použít znovu; kdy ho vyhodit a co dělat, když chytn
 
 ### Zbytky
 
-Usmažené řízky rozlož do mělkých nádob, do 2 hodin dej do lednice (podle SZÚ) a sněz do 2 dnů (podle bezpecnostpotravin.cz). Studený řízek v chlebu je česká klasika na výlet a do vlaku. Na výlet ho vezmi vychlazený z lednice, nejlépe v chladicí tašce. Bez chlazení ho nenechávej víc než 2 hodiny, za horka a na slunci ještě kratší dobu (podle SZÚ). Studený smažený kapr má svá pravidla, viz [[kapr|kapr]].
+Usmažené řízky rozlož do mělkých nádob, do 2 hodin dej do lednice (podle KHS) a sněz do 2 dnů (podle bezpecnostpotravin.cz). Studený řízek v chlebu je česká klasika na výlet a do vlaku. Na výlet ho vezmi vychlazený z lednice, nejlépe v chladicí tašce. Bez chlazení ho nenechávej víc než 2 hodiny, za horka a na slunci ještě kratší dobu (podle SZÚ). Studený smažený kapr má svá pravidla, viz [[kapr|kapr]].
 
 Ohřívej v troubě předehřáté na 160–180 °C, na mřížce nad plechem, asi 10 minut; v mikrovlnce obal změkne. Ohřej řízek, až je horký a ve středu má aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ a BfR, viz [[teplomer|teploměr]]).
 

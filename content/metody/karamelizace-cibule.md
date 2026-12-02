@@ -55,7 +55,7 @@ Cibule je z velké části voda. Ze 500 g syrové cibule zbude ve zlaté fázi a
 
 Tmavá cibule trvá skoro hodinu, proto se vyplatí dělat ji z 1–2 kg najednou, ve velkém širokém hrnci nebo ve dvou pánvích, aby vrstva nepřesáhla 3–4 cm. Z většího množství se odpaří víc vody, počítej s delším časem; řiď se barvou.
 
-Rozlož ji do mělkých nádob a do 2 hodin ji dej do lednice (podle SZÚ). Spotřebuj ji do 2 dnů (podle bezpecnostpotravin.cz). Co v té době nesníš, zmraz po porcích, třeba ve formičce na led. V mrazáku ji spotřebuj zhruba do 2–3 měsíců, pak ztrácí chuť (odhad kvality). Zmrazenou kostku přidej rovnou do hrnce.
+Rozlož ji do mělkých nádob a do 2 hodin ji dej do lednice (podle KHS). Spotřebuj ji do 2 dnů (podle bezpecnostpotravin.cz). Co v té době nesníš, zmraz po porcích, třeba ve formičce na led. V mrazáku ji spotřebuj zhruba do 2–3 měsíců, pak ztrácí chuť (odhad kvality). Zmrazenou kostku přidej rovnou do hrnce.
 
 ## Typické chyby
 

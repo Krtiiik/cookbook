@@ -52,7 +52,7 @@ Kloubní kosti dají za 4 hodiny mírného varu želatinu, morkové chuť a tuk 
 
 ## Skladování a ohřev
 
-Vývar rozlij do mělkých nádob, ať rychle vychladne, a do 2 hodin ho dej do lednice (podle SZÚ). Vydrží 2 dny (podle bezpecnostpotravin.cz). Ztuhlý tuk z povrchu seber lžící, dokud je vývar studený.
+Vývar rozlij do mělkých nádob, ať rychle vychladne, a do 2 hodin ho dej do lednice (podle KHS). Vydrží 2 dny (podle bezpecnostpotravin.cz). Ztuhlý tuk z povrchu seber lžící, dokud je vývar studený.
 
 Můžeš ho zmrazit po porcích, v krabičkách nebo v sáčcích. V mrazáku vydrží zhruba 2–3 měsíce (podle britského úřadu FSA); to je lhůta kvality.
 

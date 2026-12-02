@@ -54,7 +54,7 @@ Pasterované mléko, které zkyslo samo, už nepoužívej, ani do pečení, prot
 
 **Mrazák:** mléko jde zmrazit. Dej ho do krabice nebo nádoby, ve které je místo navíc, protože při mrznutí zvětší objem. Rozmrazuj v lednici a před použitím ho protřepej nebo prošlehej, tuk se v něm oddělí. Na pití je pak horší, do kaše, omáček a pečení dobré. Vydrží zhruba 3 měsíce; to je odhad kvality, ne bezpečnostní lhůta. Po úplném rozmrazení spotřebuj do 24 hodin (podle britského úřadu FSA).
 
-**Uvařená jídla s mlékem** (krupicová kaše, omáčka): rozlož je do mělkých nádob a do 2 hodin dej do lednice (podle SZÚ). Vydrží 2 dny (podle bezpecnostpotravin.cz). Omáčku ohřej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Kaše se při ohřevu nevaří, ohřej ji, až má ve středu aspoň 75 °C, nebo 70 °C po 2 minuty.
+**Uvařená jídla s mlékem** (krupicová kaše, omáčka): rozlož je do mělkých nádob a do 2 hodin dej do lednice (podle KHS). Vydrží 2 dny (podle bezpecnostpotravin.cz). Omáčku ohřej, až se celá prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Kaše se při ohřevu nevaří, ohřej ji, až má ve středu aspoň 75 °C, nebo 70 °C po 2 minuty.
 
 Mléčná rýže a rýžový nákyp (jsou z uvařené rýže) dej do lednice do 1 hodiny a sněz do 24 hodin (podle britského úřadu FSA, viz [[ryze|rýže]]). Ohřívej jen jednou, až mají ve středu aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ a BfR, viz [[teplomer|teploměr]]). Při ohřevu míchej ode dna, mléčná jídla se snadno připálí.
 

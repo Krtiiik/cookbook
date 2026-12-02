@@ -64,7 +64,7 @@ Tvaroh obsahuje mléko (alergen). Bezlaktózový tvaroh má mléčné bílkoviny
 
 **Pomazánky** drž v lednici a spotřebuj do 2 dnů (podle bezpecnostpotravin.cz). Na stole nech nejvýš 2 hodiny.
 
-**Upečené koláče a buchty s tvarohem:** tvaroh a vejce v náplni jsou vlhké jídlo, proto s nimi zacházej jako s každým uvařeným jídlem. Nakrájej je, nech vychladnout a do 2 hodin od upečení je dej zakryté do lednice (podle SZÚ). Sněz je do 2 dnů (podle bezpecnostpotravin.cz). Na oslavě nech na stole jen tolik, kolik se sní do 2 hodin. Studené chutnají dobře, kůrka jen trochu změkne.
+**Upečené koláče a buchty s tvarohem:** tvaroh a vejce v náplni jsou vlhké jídlo, proto s nimi zacházej jako s každým uvařeným jídlem. Nakrájej je, rozlož do mělkých nádob a do 2 hodin od upečení je dej zakryté do lednice (podle KHS). Sněz je do 2 dnů (podle bezpecnostpotravin.cz). Na oslavě nech na stole jen tolik, kolik se sní do 2 hodin. Studené chutnají dobře, kůrka jen trochu změkne.
 
 ## Jak připravit
 

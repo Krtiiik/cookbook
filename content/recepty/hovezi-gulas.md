@@ -73,7 +73,7 @@ Každé koření jde do hrnce v jinou chvíli. Mletý kmín a paprika jdou do hr
 
 ## Skladování a ohřev
 
-Guláš rozlij do mělkých nádob, ať rychle vychladne, a do 2 hodin ho dej do lednice (podle SZÚ). Vydrží 2 dny (podle bezpecnostpotravin.cz). V mrazáku vydrží zhruba 2–3 měsíce (podle britského úřadu FSA); to je lhůta kvality. Rozmrazuj ho v lednici a sněz do 24 hodin (podle britského úřadu FSA).
+Guláš rozlij do mělkých nádob, ať rychle vychladne, a do 2 hodin ho dej do lednice (podle KHS). Vydrží 2 dny (podle bezpecnostpotravin.cz). V mrazáku vydrží zhruba 2–3 měsíce (podle britského úřadu FSA); to je lhůta kvality. Rozmrazuj ho v lednici a sněz do 24 hodin (podle britského úřadu FSA).
 
 Hodně lidí vaří guláš den předem, mnohým druhý den chutná plněji. Ohřívej ho pod pokličkou na mírném ohni, se lžící vody, a míchej ode dna, až se celý prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, podle SZÚ a BfR, viz [[teplomer|teploměr]]). Ohřej jen tolik, kolik sníš: britský úřad FSA radí ohřívat jídlo jen jednou.
 
