@@ -49,7 +49,7 @@ Brusinky rostou v kyselých jehličnatých lesích, na pasekách a vřesoviští
 - **Čerstvé:** v lednici, neumyté, v misce nebo v sáčku s otvory. Brusinky jsou mnohem trvanlivější než jahody nebo borůvky: kvalitu si udrží asi 1–2 týdny (odhad kvality, ne bezpečnostní lhůta). Mezitím je probírej a měkké a plesnivé vyhazuj.
 - **Mražení:** brusinky přeber, umyj, nech oschnout a rozlož je na tácek do mrazáku. Zmrzlé přesyp do sáčku. Mrazem se skoro nezmění, kvalitu si udrží aspoň rok (odhad kvality). Do kompotu je dej rovnou zmrzlé.
 - **Zavařené ve sklenici z obchodu:** neotevřené ve spíži podle data na víčku. Otevřenou sklenici dej do lednice a spotřebuj ji podle údaje na etiketě po otevření.
-- **Domácí brusinky ke svíčkové:** jako každé uvařené jídlo, viz Jak připravit: do lednice do 2 hodin, sněz do 2 dnů, zbytek zamraz po porcích.
+- **Domácí brusinky ke svíčkové:** jako každé uvařené jídlo, viz Jak připravit: v mělké nádobě do lednice do 2 hodin (podle KHS), sněz do 2 dnů (podle bezpecnostpotravin.cz), zbytek zamraz po porcích.
 - **Sušené:** v uzavřeném sáčku nebo sklenici v suchu a ve tmě.
 
 **Plíseň:** když se na brusinkách ve sklenici objeví plíseň, vyhoď celou sklenici. Plíseň neseškrabuj, podle BfR nejde zvenku odhadnout, kam prorostla.
@@ -71,7 +71,7 @@ Na 4–6 porcí svíčkové:
 3. Přiveď k varu.
 4. Vař na středním ohni 5–10 minut, občas míchej, až část bobulí popraská a šťáva zhoustne tak, že lžíce na dně kastrolu nechá krátkou stopu.
 5. Ochutnej. Mají zůstat kyselé. Kdo chce sladší, přidá cukr po lžících.
-6. Nech vychladnout a do 2 hodin od uvaření je dej do lednice. Podávej studené.
+6. Přendej je do mělké nádoby a do 2 hodin od uvaření je dej do lednice (podle KHS). Sněz je do 2 dnů (podle bezpecnostpotravin.cz). Podávej studené.
 
 Zchladlé zhoustnou víc. Úplně ztuhlý džem ke svíčkové být nemá, kuličky mají zůstat znát.
 
