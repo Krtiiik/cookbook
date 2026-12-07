@@ -2,7 +2,7 @@
 
 ## Committing
 
-- Commit proactively when a logical chunk of work is done, without waiting to be asked each time. Never push unless asked.
+- Commit proactively when a logical chunk of work is done, without waiting to be asked each time. Never push unless asked. To publish work, push a work branch (never `main`) and open a pull request; the owner reviews and merges it.
 - Split large work into several commits, one per logical change, each leaving the project in a working state. Do not squash unrelated changes into one commit.
 
 ## Git commits
@@ -65,19 +65,20 @@ The hook checks the literal path in the command, so it can't be tricked and neit
 
 This project has git guardrails: certain dangerous git operations are blocked automatically, without a prompt. They are enforced by a `PreToolUse` hook (`.claude/hooks/git-guard.sh`, registered in the project's Claude settings) on both the Bash and PowerShell tools. The guarded groups are:
 
-- **Publishing**: `git push`, including force-pushes and tag pushes.
+- **Publishing**: `git push` to `main` or `master`, force-pushes, deletes, tag pushes, `--all` and `--mirror`, and a push that does not name its remote and branch (a bare `git push`, or `HEAD` alone).
 - **Skipping safeguards**: `--no-verify`, `--no-gpg-sign`, and `commit.gpgsign=false`.
 
 **Allowed without prompting.** Work with these directly and don't treat a block as a reason to retry in another form:
 
 - A guarded command that carries an explicit absolute `git -C <path>` strictly inside a temp folder (`/tmp`, `/var/tmp`, the folder in `TMPDIR`, `TEMP`, or `TMP`, which includes the session scratchpad) or inside a Claude session worktree (`<repo>/.claude/worktrees/<name>/...`). Use this for scratch repositories, e.g. `git -C /tmp/demo clean -fd`.
 - `git worktree remove` of a path inside `<repo>/.claude/worktrees/`.
+- A plain push of a named branch other than `main` or `master`, e.g. `git push -u origin claude/new-recipe`. Name the branch literally: a variable or a wildcard blocks.
 
 The hook checks the literal path in the command, so it can't be tricked and neither should you try:
 
 - Write the full absolute path. A plain command in the current directory, a relative `-C`, `~`, variables (`$TMPDIR`, `$env:TEMP`), braces, a `..` or a wildcard in the path are never exempt, even when the current directory is itself a session worktree.
 - Symlinks and junctions are resolved first; a link inside temp that points elsewhere is not exempt.
-- Every git command in the line needs its own allowed `-C`; one plain `git push` after an exempt command still blocks.
+- Every git command in the line needs its own allowed `-C`; one plain push to `main` after an exempt command still blocks.
 
 - The user chose these guardrails deliberately. Do not avoid them: no rephrased or equivalent commands, aliases, `git -c` overrides, scripts or wrappers, other tools that call git, and no editing of the settings, the hook, or this file to switch them off.
 - When a guardrail blocks something, say what the operation would have done and why you wanted it, then wait for the user. They may run it themselves or give new instructions. If they decline, do not run it or an equivalent.
