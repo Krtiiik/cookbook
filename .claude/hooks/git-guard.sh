@@ -1,6 +1,7 @@
 #!/bin/sh
 # PreToolUse hook for Bash and PowerShell: deny risky git operations.
 # Usage: git-guard.sh <group>...   with groups from: publish rewrite skip discard remote nested
+# publish lets a plain push of a named branch other than main or master through (see push_ok).
 # Reads the tool-call JSON on stdin and matches the raw text (no jq needed), so it
 # may also deny when a risky command merely appears in a description; that is fine.
 # Exempt: a command with an explicit absolute `git -C <path>` strictly inside a temp folder (this
@@ -117,6 +118,51 @@ c_exempt() {
   [ $have = 1 ]
 }
 
+# Is git invocation $1 a plain push of named branches other than main or master? It must name a
+# remote and at least one branch, and carry no force, delete, mirror, all or tag option. A name
+# that is a local tag, a refs/ path other than refs/heads/, HEAD alone, a variable or a wildcard
+# makes it risky, because the target is then not a plain branch.
+push_ok() {
+  set -- $1
+  shift
+  while [ $# -gt 0 ]; do
+    case $1 in
+      -C|-c|--exec-path|--namespace|--super-prefix|--config-env) shift 2 ;;
+      -*) shift ;;
+      push) shift; break ;;
+      *) return 1 ;;
+    esac
+  done
+  remote=""
+  refs=""
+  while [ $# -gt 0 ]; do
+    t=${1#\'}
+    t=${t%\'}
+    shift
+    case $t in
+      *\>*|*\<*) break ;;
+      --force*|--mirror|--all|--branches|--tags|--follow-tags|--delete|--prune) return 1 ;;
+      -o|--push-option|--repo|--receive-pack|--exec) shift ;;
+      --*) ;;
+      -*f*|-*d*) return 1 ;;
+      -*) ;;
+      *) if [ -z "$remote" ]; then remote=$t; else refs="$refs $t"; fi ;;
+    esac
+  done
+  [ -n "$remote" ] && [ -n "$refs" ] || return 1
+  for ref in $refs; do
+    case $ref in +*|:*|*\$*|*\`*|*[{}*?[]*) return 1 ;; esac
+    src=${ref%%:*}
+    dst=${ref#*:}
+    dst=${dst#refs/heads/}
+    case $(printf '%s' "$dst" | tr 'A-Z' 'a-z') in ""|head|main|master|refs/*|*:*) return 1 ;; esac
+    if [ -n "$proj" ]; then
+      git -C "$proj" rev-parse -q --verify "refs/tags/$src" >/dev/null 2>&1 && return 1
+    fi
+  done
+  return 0
+}
+
 # Is git invocation $1 a `worktree remove` of a path inside .claude/worktrees/?
 wt_remove_ok() {
   set -- $1
@@ -145,8 +191,10 @@ check() {
   for group in $groups; do
     case "$group" in
       publish)
-        hit "$line" "${git}push\b" &&
-          why="git push is visible to others (this includes force-pushes and tag pushes)" ;;
+        if hit "$line" "${git}push\b"; then
+          push_ok "$line" ||
+            why="this git push goes to main or master, forces, deletes, pushes tags, or does not name its remote and branch (only a plain push of a named branch, such as git push -u origin claude/x, is allowed)"
+        fi ;;
       rewrite)
         hit "$line" "${git}(reset[^|;&]*--hard|rebase|filter-branch|commit[^|;&]*--amend)" &&
           why="this rewrites git history" ;;
