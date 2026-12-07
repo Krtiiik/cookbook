@@ -126,6 +126,8 @@ No Czech or EU source on raw flour found. The 15 minutes of simmering after thic
 
 Disagreement: no Czech or EU number for rice; bezpecnostpotravin.cz advises against pre-cooking and storing rice at all, BfR gives only general advice. FSA, FSS and NHS (1 hour, 24 hours) are the stricter numbers.
 
+Pasta (testoviny page): cooked pasta carries the same Bacillus cereus spores as rice, cite "podle SZÚ" (https://szu.gov.cz/wp-content/uploads/2023/02/Bacillus_cereus_s_logem.pdf). No source gives pasta-specific cooling or fridge numbers, so pasta keeps the topic 1 numbers (2 hours, 2 days), not the rice numbers above.
+
 ## 15. Milk
 
 | Item | Use on the site | Cite | Source |
@@ -308,3 +310,29 @@ No Czech, EU or BfR source covers home fermentation; Verbraucherzentralen come f
 | Film vs mould | Flat white film without fuzz (křís, kahm yeast) is harmless, skim it. Fuzzy or coloured growth: throw away the whole batch; slimy, soft or foul-smelling kraut too | podle Verbraucherzentrale Bayern (mould); Illinois Extension (film, no European source) | https://www.zdfheute.de/ratgeber/fermentieren-lebensmittel-gemuese-milchsaeure-salz-100.html; https://extension.illinois.edu/food-preservation/fermenting-faq |
 
 Disagreement: Ohio State lets you cut mould out of kraut (https://ohioline.osu.edu/factsheet/hyg-5592); the site keeps the stricter rule. Rinsing bought kraut is quality only (less salt, acid and vitamin C), no authority.
+
+## 34. Raw poultry (kureci-prsa)
+
+| Item | Use on the site | Cite | Source |
+|---|---|---|---|
+| Washing | Do not wash raw poultry: water spreads the bacteria as droplets (aerosol) onto the sink, counter and dishes; pat dry with paper towel instead. Campylobacter is often on raw chicken (about 70 % of chilled poultry), Salmonella sometimes | podle SZÚ | https://archiv.szu.cz/modules/makepdf/make.php?id=6070 |
+| Hygiene | After raw poultry wash hands with soap; BfR also names cleaning surfaces and sinks that touched it. The board, knife and mallet are the site's own application, not cited to BfR: "Po práci se syrovým masem umyj ruce mýdlem (podle BfR) a také prkénko, nůž i paličku, které se ho dotkly." | podle BfR (hands only) | https://bfr.bund.de/cd/54623 |
+| Fridge | **Cook within 2 days** (topic 3 applied to poultry) | podle bezpecnostpotravin.cz | https://bezpecnostpotravin.cz/jak-zachazet-s-potravinami/ |
+| Freezer, quality | About 2–3 months | podle britského úřadu FSA | Topic 1, FSA page. |
+| Core | 75 °C, or 70 °C for 2 minutes | podle SZÚ | Topic 9. |
+| Thawing | In the fridge; cook within 24 hours after it is fully thawed | podle britského úřadu FSA | Topic 1, FSA page. |
+| "Rozmrazeno" label | Meat sold thawed must say so on the label; not refreezing it raw is a precaution ("pro jistotu"), not a cited safety rule | label: EU law, no "podle" needed; precaution: no source | Regulation (EU) 1169/2011, Annex VI, Part A, point 2 ("rozmrazeno"). |
+
+Disagreement: BfR gives chilled poultry 5–6 days at 4 °C and frozen poultry 4–6 months; USDA 1–2 days. The site uses the stricter 2 days and FSA's 2–3 months. Thawing a whole chicken in the fridge: BfR says about 12 hours; the page's "about a day per kilogram" is marked orientační. Not refreezing raw meat sold as "rozmrazeno" is a precaution without a home-advice source; do not present it as a safety rule.
+
+## 35. Spinach (nitrate, nitrite, oxalate)
+
+No Czech authority gives home advice on spinach; EFSA and BfR come first. Sources opened by the fact-checker 2026-12-07.
+
+| Item | Use on the site | Cite | Source |
+|---|---|---|---|
+| Nitrite from cooked spinach | Do not keep cooked spinach warm for long; cool it fast, chill it, do not reheat it again and again | podle BfR | https://www.bfr.bund.de/fragen-und-antworten/thema/fragen-und-antworten-zu-nitrat-und-nitrit-in-lebensmitteln/; https://www.bfr.bund.de/cm/343/nitrit_in_spinat_und_anderen_lebensmitteln.pdf |
+| Infants and toddlers | Infants are the most sensitive; toddlers (1–3 years) eating more than 200 g spinach a day may reach a risky intake. "Cook fresh for small children, do not reheat leftovers for them" is the site's precaution built on this | podle EFSA | https://www.efsa.europa.eu/cs/press/news/contam101209; BfR Q&A above |
+| Intake limit | ADI for nitrate 3,7 mg per kg body weight a day; the benefits of vegetables prevail; vary the vegetables | podle EFSA | https://www.efsa.europa.eu/cs/news/efsa-balances-consumer-risks-nitrate-vegetables-benefits-balanced-diet-high |
+| Cooking | Trimming the stalks and discarding the cooking water lowers nitrate | podle BfR | BfR PDF above |
+| Oxalate | No limit; avoid large amounts of raw spinach every day (green smoothies); people prone to kidney stones ask a doctor | podle BfR | https://www.bfr.bund.de/cm/343/gruene-smoothies-worauf-zu-achten-ist.pdf |
