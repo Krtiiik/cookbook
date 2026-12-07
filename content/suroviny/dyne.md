@@ -19,7 +19,7 @@ Kdo pěstuje dýně, má jich v září tolik, že je rozdává sousedům. Odtud
 - **Hokkaido:** malá, kulatá, sytě oranžová, 1–2 kg. V obchodě nejběžnější. Slupku nemusíš loupat, při vaření a pečení změkne a dá se jíst. Dužina je hustá, sladká a trochu oříšková. Na polévku, pečení, pyré i do koláče. Když nevíš, kterou koupit, vezmi tuhle.
 - **Máslová (máslová tykev, butternut):** světle béžová, podlouhlá, tvarem jako hruška. Semínka má jen v baňatém konci, takže krček je samá dužina. Slupku oloupej. Dužina je jemná a máslová. Nejlepší na pyré a krémovou polévku.
 - **Muškátová:** velká, plochá a žebrovaná, slupka zelenohnědá až okrová. Na trhu se prodává nakrájená na kusy, protože celá váží i přes 10 kg. Slupku oloupej. Dužina je vlhčí, aromatická. Na polévku a pečení.
-- **Špagetová:** oválná, světle žlutá. Upečená se dužina rozpadne vidličkou na tenká vlákna jako špagety. Na plnění, jako příloha nebo místo těstovin. Chutná slabě, potřebuje omáčku nebo sýr.
+- **Špagetová:** oválná, světle žlutá. Upečená se dužina rozpadne vidličkou na tenká vlákna jako špagety. Na plnění, jako příloha nebo místo [[testoviny|těstovin]]. Chutná slabě, potřebuje omáčku nebo sýr.
 - **Halloweenská (dlabací):** velká, oranžová, s tenkou dužinou. Je jedlá, ale vodnatá a bez chuti. Na dlabání ano, na vaření raději hokkaido. Vydlabanou dýni, která stála venku se svíčkou, už nejez.
 - **Olejná (štýrská):** pěstuje se kvůli semínkům bez slupky. Ta zelená dýňová semínka z obchodu a štýrský dýňový [[olej|olej]] jsou z ní.
 - **Ozdobné dýně (tykvičky):** malé, barevné, bradavičnaté nebo pruhované, prodávají se na podzim na výzdobu. **Nejez je.** Bývají hořké a hořká dýně může být jedovatá (viz Jak připravit).

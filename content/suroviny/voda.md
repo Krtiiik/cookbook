@@ -52,7 +52,7 @@ Dolévej po troškách, kolik je potřeba, aby maso nebo kosti zůstaly ponořen
 
 ### Voda na těstoviny a knedlíky
 
-Těstoviny dej do vody, která prudce vře, a první minuty míchej. Na 100 g těstovin počítej asi 1 l vody: v malém množství voda po vložení vychladne a těstoviny se slepí. Knedlíky vlož do prudce vroucí vody a jakmile se var obnoví, stáhni oheň na [[mirny-var|mírný var]]. Jak vodu osolit, najdeš u [[sul|soli]].
+Těstoviny dej do vody, která prudce vře, a první minuty míchej (víc u [[vareni-testovin|vaření těstovin]]). Na 100 g těstovin počítej asi 1 l vody: v malém množství voda po vložení vychladne a těstoviny se slepí. Knedlíky vlož do prudce vroucí vody a jakmile se var obnoví, stáhni oheň na [[mirny-var|mírný var]]. Jak vodu osolit, najdeš u [[sul|soli]].
 
 ### Bod varu na horách
 
