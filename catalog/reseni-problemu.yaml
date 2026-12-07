@@ -2,7 +2,7 @@
   title: Proč je dušené maso tuhé?
   summary: "Málo času, prudký var nebo kus s málo kolagenem."
   category: meat-problems
-  related: [duseni, mirny-var, hovezi-klizka]
+  related: [duseni, mirny-var, hovezi-klizka, suche-kure]
 - slug: zhorkla-paprika
   title: Proč paprika zhořkla?
   summary: "Mletá paprika se na přímém žáru rychle připálí."
@@ -28,3 +28,13 @@
   summary: "Teplé těsto, změklé máslo nebo trouba, která hřeje méně."
   category: dough-problems
   related: [maslo, cukr, trouba, orechy, vejce, mouka, sadlo]
+- slug: suche-kure
+  title: Proč je kuřecí maso suché?
+  summary: "Prsa se převařila: nestejně silný kus, moc dlouho na ohni, nebo ohřátá nasucho."
+  category: meat-problems
+  related: [kureci-prsa, hnednuti-masa, teplomer, tuhe-dusene-maso, trojobal, peceni-masa]
+- slug: hrudkovita-syrova-omacka
+  title: Proč se sýr v omáčce sbalil?
+  summary: "Hrudky, nitě nebo mastná oka: omáčka byla moc horká, sýru bylo najednou moc, nebo se nehodí jeho druh."
+  category: sauces
+  related: [tvrdy-syr, smetana, mleko, mouka, vareni-testovin, tycovy-mixer]

@@ -33,3 +33,8 @@
   summary: "Podlévání, odpočinek a kůrčička: pečeně, krkovice, kachna a husa."
   category: dry-heat
   related: [hnednuti-masa, trouba, teplomer, duseni, veprova-krkovice, sadlo]
+- slug: vareni-testovin
+  title: Vaření těstovin
+  summary: "Hodně vroucí vody, al dente a trocha vody z těstovin do omáčky."
+  category: moist-heat
+  related: [testoviny, voda, sul, hrnec, sitko, hrudkovita-syrova-omacka, ryze, spenat, teplomer]
