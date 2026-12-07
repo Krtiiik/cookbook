@@ -13,7 +13,7 @@ Těstoviny se vaří **al dente**, česky „na skus“: měkké, ale při kousn
 ## Kdy ano a kdy ne
 
 - **Ano:** suché těstoviny z obchodu, semolinové i vaječné. Špagety, penne, kolínka, vřetena, široké nudle.
-- **Ano:** těstoviny do omáčky, třeba do kuřete se smetanou a [[spenat|špenátem]]: penne se vaří ve velkém hrnci osolené vody, maso a smetanová omáčka v pánvi. Baby špenát přijde do hotové omáčky až na konci, jen zavadne; mražený nejdřív rozmraz a vymačkej (viz [[spenat|špenát]]). Pak se vše smíchá s trochou vody z těstovin.
+- **Ano:** těstoviny do omáčky, třeba [[kure-se-spenatem-a-testovinami|kuře se špenátem a těstovinami]]: penne se vaří ve velkém hrnci osolené vody, maso a smetanová omáčka v pánvi. Baby špenát přijde do hotové omáčky až na konci, jen zavadne; mražený nejdřív rozmraz a vymačkej (viz [[spenat|špenát]]). Pak se vše smíchá s trochou vody z těstovin.
 - **Ano:** nudle s mákem, s tvarohem nebo flíčky se zelím. Postup je stejný, jen na konci místo omáčky přijde máslo (viz níž).
 - **Ano, kratší čas:** čerstvé těstoviny z chladicího boxu. Jsou hotové za pár minut, čas je na obalu.
 - **Ne v polévce:** nudle do polévky vař zvlášť (viz níž).
