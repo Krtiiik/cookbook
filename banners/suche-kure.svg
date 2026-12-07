@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Tenké kuřecí prso se příliš dlouho smaží na pánvi nad vysokým plamenem, teploměr v něm ukazuje 95 stupňů místo 75">
+  <style>.steam path{animation:steam-rise 3.4s ease-in-out infinite}.steam path:nth-child(2){animation-delay:1.1s}.steam path:nth-child(3){animation-delay:2.2s}@keyframes steam-rise{0%{opacity:0;transform:translateY(14px)}40%{opacity:1}100%{opacity:0;transform:translateY(-16px)}}</style>
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M330 372 q14-50 30-6 q10-46 34-10 q12-50 36-4 q16-48 36 0 q22-46 36 4 q20-40 34 6 q16-36 30 10 Z" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linejoin: round"/>
+  <path d="M700 276 H930" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 18; stroke-linecap: round"/>
+  <path d="M300 270 L700 270 L682 330 Q678 342 664 342 L336 342 Q322 342 318 330 Z" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <g style="fill: #fff7ea"><circle cx="380" cy="310" r="9"/><circle cx="500" cy="318" r="9"/><circle cx="620" cy="308" r="9"/></g>
+  <path d="M340 268 C326 238 420 220 520 224 C620 220 694 240 662 268 Z" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M390 250 q40 -10 80 -4 M540 244 q50 -8 90 2" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linecap: round; opacity: .45"/>
+  <path d="M520 232 V150" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linecap: round"/>
+  <rect x="484" y="96" width="72" height="56" rx="12" style="fill: var(--banner-bg, #fffaf0); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6"/>
+  <text x="520" y="136" text-anchor="middle" style="font: 600 36px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">95°</text>
+  <g class="steam" style="fill: none; stroke: var(--banner-cool, #1f4fa3); stroke-width: 5; stroke-linecap: round">
+    <path d="M380 200 q-16 -20 0 -40 q16 -20 0 -36"/>
+    <path d="M610 200 q-16 -20 0 -40 q16 -20 0 -36"/>
+  </g>
+  <text x="70" y="120" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">tenký kus</text>
+  <path d="M200 132 q70 40 150 100" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="70" y="340" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">moc dlouho</text>
+  <path d="M250 330 q30 14 70 4" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="780" y="140" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">uvnitř</text>
+  <text x="780" y="184" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">stačí 75 °C</text>
+  <path d="M770 150 q-100 -30 -204 -26" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>
