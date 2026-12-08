@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Hrnec s omáčkou, ve které plavou sbalené hrudky sýra a kapky tuku, pod hrncem příliš velký plamen">
+  <style>
+    .st { animation: st 3.4s ease-in-out infinite; }
+    .st2 { animation-delay: 1.1s; }
+    .st3 { animation-delay: 2.2s; }
+    .fl { animation: fl 1.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+    @keyframes st { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: .7; } 100% { opacity: 0; transform: translateY(-14px); } }
+    @keyframes fl { from { transform: scaleY(.94); } to { transform: scaleY(1.06); } }
+  </style>
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <g class="fl" style="fill: var(--banner-warm, #e8a21a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linejoin: round">
+    <path d="M300 372 C290 340 320 330 322 300 C340 320 350 330 346 350 C356 336 360 322 358 308 C384 330 392 352 384 372 Z"/>
+    <path d="M400 372 C392 336 424 326 426 292 C446 316 456 332 450 352 C462 338 466 324 464 310 C490 332 498 354 490 372 Z"/>
+    <path d="M510 372 C502 340 530 330 534 304 C552 322 560 338 554 356 C566 342 572 330 570 318 C592 338 598 356 592 372 Z"/>
+  </g>
+  <path d="M250 190 H650 V266 C650 296 628 300 600 300 H300 C272 300 250 296 250 266 Z" style="fill: var(--banner-accent, #c8462a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M250 214 H230 M650 214 H690" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linecap: round"/>
+  <ellipse cx="450" cy="190" rx="200" ry="22" style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 6"/>
+  <g style="fill: #fff7ea; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linejoin: round">
+    <path d="M330 188 q12 -16 30 -6 q14 -4 16 10 q-4 12 -24 10 q-20 4 -22 -14 Z"/>
+    <path d="M430 184 q14 -14 32 -4 q16 0 14 12 q-6 10 -26 8 q-18 2 -20 -16 Z"/>
+    <path d="M520 190 q10 -14 26 -6 q14 2 12 14 q-8 8 -24 6 q-14 -2 -14 -14 Z"/>
+  </g>
+  <g style="fill: var(--banner-warm, #e8a21a); stroke: var(--banner-fg, #1b2a4a); stroke-width: 3">
+    <circle cx="396" cy="196" r="6"/><circle cx="486" cy="198" r="7"/><circle cx="582" cy="192" r="5"/>
+  </g>
+  <g style="fill: #fff7ea" opacity=".85"><circle cx="300" cy="244" r="6"/><circle cx="350" cy="266" r="6"/><circle cx="560" cy="250" r="6"/><circle cx="610" cy="270" r="6"/></g>
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linecap: round">
+    <path class="st" d="M380 150 q-14 -18 0 -34 q14 -16 0 -32"/>
+    <path class="st st2" d="M450 150 q-14 -18 0 -34 q14 -16 0 -32"/>
+    <path class="st st3" d="M520 150 q-14 -18 0 -34 q14 -16 0 -32"/>
+  </g>
+  <path d="M700 150 C650 140 600 170 566 186" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+  <text x="706" y="156" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">hrudky a tuk navrch</text>
+  <text x="710" y="230" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">moc horké!</text>
+  <text x="710" y="350" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">sýr jen do teplé</text>
+  <path d="M706 214 C670 250 640 290 604 322" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>

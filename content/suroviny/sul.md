@@ -33,7 +33,7 @@ V suchu, v uzavřené dóze nebo slánce. Sůl se nekazí, u jodidované ale ča
 - **Maso na dušení:** sůl ho neztuží ([[tuhe-dusene-maso|proč je dušené maso tuhé]]). Když ho před dušením opékáš, osol ho podle [[hnednuti-masa|hnědnutí masa]]: těsně před opékáním, nebo aspoň 40 minut předem. Omáčku dochuť až na konci, protože se odpařuje.
 - **Zelenina na tuku:** špetka hned na začátku. Vytáhne vodu a zelenina se méně připálí.
 - **Voda na [[brambory|brambory]]:** sol hned, asi 1 lžičku soli na litr, ať se brambory osolí i uvnitř, i ty na [[bramborova-kase|bramborovou kaši]]. Do vody přidej klidně i kmín.
-- **Voda na knedlíky a těstoviny:** osol ji podobně, asi 1 lžičku na litr, než do ní knedlíky nebo těstoviny dáš.
+- **Voda na knedlíky a těstoviny:** osol ji podobně, asi 1 lžičku na litr, než do ní knedlíky nebo těstoviny dáš (viz [[vareni-testovin|vaření těstovin]]).
 - **Kysané zelí a okurky:** sůl je tu součást receptu, ne dochucení. Važ ji přesně podle receptu, ochutnávat se tu nedá.
 - **Vývar a omáčky, které se odpařují:** až na konci. Při vaření ubude vody, ale sůl v hrnci zůstane. [[hovezi-vyvar|Hovězí vývar]] proto sol, až ho scedíš, podle toho, na co ho použiješ.
 - **S bujónem:** bujón i sušená směs na polévky jsou samy dost slané. Nejdřív je přidej a ochutnej, teprve pak sol.
@@ -53,4 +53,4 @@ Sůl se nahradit nedá. Slanost s jinou chutí přidají:
 
 - **Bujón a polévkové koření:** slané a plné chuti, do polévek a omáček. Sůl pak dej až po ochutnání. Často obsahují celer, mléko nebo pšenici; přečti si složení.
 - **Sójová omáčka:** slaná a plná chuti, jídlo ztmavne. Obsahuje sóju a často i pšenici.
-- **Strouhaný parmazán nebo jiný tvrdý sýr:** slaný a výrazný, na těstoviny a polévky. Obsahuje mléko; pravý parmazán se dělá se zvířecím syřidlem, takže není vegetariánský.
+- **Strouhaný parmazán nebo jiný [[tvrdy-syr|tvrdý sýr]]:** slaný a výrazný, na těstoviny a polévky. Obsahuje mléko. Parmazán a Grana Padano se dělají se zvířecím syřidlem, takže nejsou vegetariánské; u ostatních čti složení.

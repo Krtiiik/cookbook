@@ -15,7 +15,7 @@ Uvnitř se maso ohřívá pomalu, od povrchu ke středu. Proto se velký kus pe�
 - **Ano:** prorostlé kusy, které snesou dlouhé pečení: vepřová [[veprova-krkovice|krkovice]], bůček, kachna a husa. Tuk je při pečení chrání a krkovice do měkka změkne.
 - **Ano:** kuře vcelku a kuřecí stehna. Pečou se kratší dobu a bez víka, kůže zezlátne sama.
 - **Ano:** sekaná v pekáči nebo ve formě. Je to mleté maso, tak hlídej střed [[teplomer|teploměrem]].
-- **Opatrně:** libové kusy (vepřová kýta, kotleta vcelku, panenka, kuřecí prsa). Upeč je jen do bezpečné teploty uprostřed a hned vyndej, jinak vyschnou. Bez teploměru se to těžko trefí.
+- **Opatrně:** libové kusy (vepřová kýta, kotleta vcelku, panenka, kuřecí prsa). Kus bez kosti nebo prsa na kusy upeč jen do bezpečné teploty uprostřed a hned vyndej, jinak vyschnou (viz [[suche-kure|suché kuře]]). Bez teploměru se to těžko trefí.
 - **Ne:** kusy s hodně kolagenem a málo tukem, třeba [[hovezi-klizka|kližka]] nebo [[hovezi-plec|hovězí plec]]. V suchém vzduchu zůstanou tuhé, ty se [[duseni|dusí]].
 
 ## Postup
@@ -55,7 +55,7 @@ Pečou se bez víka, v teplejší troubě a kratší dobu. Časy jsou odhad, roz
 - **Vepřová kýta nebo kotleta vcelku (kolem 1 kg):** při 180 °C zhruba 1 hodinu, bez víka, a od 45. minuty měř.
 - **Sekaná (kolem 1 kg):** při 180 °C asi 1 hodinu.
 
-Drůbež je hotová, když má ve stehně aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ, viz [[teplomer|teploměr]]). Kýtu a kotletu měř v nejsilnějším místě, sekanou uprostřed bochníku. Libové maso vyndej, jakmile teploty dosáhne.
+Drůbež je hotová, když má ve stehně aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ, viz [[teplomer|teploměr]]). Kýtu a kotletu měř v nejsilnějším místě, sekanou uprostřed bochníku. Kus bez kosti nebo prsa na kusy vyndej, jakmile teploty dosáhnou.
 
 ### Kachna a husa
 

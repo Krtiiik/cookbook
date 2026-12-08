@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Klín tvrdého sýra s kůrkou a hromádka nastrouhaného sýra">
+  <style>
+    .s{animation:st 3.4s ease-in-out infinite}
+    .s2{animation-delay:1.7s}
+    @keyframes st{0%,100%{opacity:0;transform:translateY(6px)}50%{opacity:.7;transform:translateY(-6px)}}
+  </style>
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <path d="M60 362 H1140" style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-dasharray: 2 12; stroke-linecap: round; opacity: .45"/>
+  <g style="stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round">
+    <path d="M250 240 H620 L700 190 H330 Z" style="fill: var(--banner-bg, #fffaf0)"/>
+    <path d="M250 240 H620 V340 H250 Z" style="fill: var(--banner-accent, #c8462a)"/>
+    <path d="M620 240 L700 190 V290 L620 340 Z" style="fill: var(--banner-accent, #c8462a)"/>
+    <path d="M250 312 H620 V340 H250 Z" style="fill: var(--banner-cool, #1f4fa3)"/>
+    <path d="M620 312 L700 262 V290 L620 340 Z" style="fill: var(--banner-cool, #1f4fa3)"/>
+  </g>
+  <g style="fill: var(--banner-bg, #fffaf0)">
+    <circle cx="320" cy="270" r="9"/><circle cx="440" cy="285" r="7"/><circle cx="540" cy="265" r="9"/>
+  </g>
+  <path d="M850 345 C880 270 940 250 990 250 C1040 250 1090 290 1110 345 Z" style="fill: var(--banner-bg, #fffaf0); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M920 300 q10 -8 20 0 M980 280 q10 -8 20 0 M1010 320 q10 -8 20 0 M900 330 q10 -8 20 0 M960 325 q10 -8 20 0" style="fill: none; stroke: var(--banner-accent, #c8462a); stroke-width: 5; stroke-linecap: round"/>
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 5; stroke-linecap: round">
+    <path class="s" d="M450 170 q-14 -18 0 -34 q14 -16 0 -32"/>
+    <path class="s s2" d="M500 170 q-14 -18 0 -34 q14 -16 0 -32"/>
+  </g>
+  <g style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round">
+    <path d="M880 150 C900 190 940 215 975 240"/>
+    <path d="M330 100 C300 150 290 190 285 225"/>
+  </g>
+  <text x="640" y="125" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">strouhej na jemno</text>
+  <text x="60" y="80" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">kůrku nekrájej pryč</text>
+</svg>

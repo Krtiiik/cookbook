@@ -12,7 +12,7 @@ Celé smažení stojí na jedné rovnováze: obal má zezlátnout za stejnou dob
 
 ## Kdy ano a kdy ne
 
-- **Ano:** vepřový řízek z kýty nebo z kotlety bez kosti, kuřecí řízek z prsou. Česká nedělní klasika s bramborovým salátem nebo s [[brambory|vařenými brambory]] a okurkou. Na Štědrý večer ho řada rodin smaží místo kapra nebo vedle něj.
+- **Ano:** vepřový řízek z kýty nebo z kotlety bez kosti, kuřecí řízek z [[kureci-prsa|kuřecích prsou]]. Česká nedělní klasika s bramborovým salátem nebo s [[brambory|vařenými brambory]] a okurkou. Na Štědrý večer ho řada rodin smaží místo kapra nebo vedle něj.
 - **Ano:** smažený kapr. Porce, časy a kontrolu u kosti najdeš u [[kapr|kapra]], obaluje se stejně jako tady.
 - **Ano:** smažený sýr (eidam, hermelín; obsahuje mléko), smažený květák, smažený [[celer|celer]] a žampiony. Bez masa, ale ne bez vajec a lepku.
 - **Ano:** vídeňský řízek z telecího. Rakouská klasika, obaluje se stejně, jen se smaží ve vrstvě tuku asi 2 cm a pánví se při tom kývá, aby se obal zvlnil.

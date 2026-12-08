@@ -67,9 +67,9 @@ Krok 2 a 3 můžeš vynechat a dát rýži rovnou do vody. Bude o něco lepivěj
 
 Poměr rýže a vody je asi 1 : 1,5–2 podle objemu (250 g rýže je asi 320 ml), podle hrnce a podle toho, jak sypkou rýži chceš. Basmati a jasmínové stačí asi 1 : 1,5 a 12 minut. Když je po čase voda pryč a zrnko je ve středu ještě tvrdé, přilij 2–3 lžíce horké vody a nech ji 5 minut pod pokličkou. Když na dně zůstala voda, vař ještě pár minut bez pokličky.
 
-### Ve velké vodě jako těstoviny
+### Ve velké vodě
 
-Rýži vař v hrnci s velkým množstvím osolené vody, asi 1 litr na 100 g, v [[mirny-var|mírném varu]] bez pokličky. Dlouhozrnná je hotová asi za 12–15 minut. Zkus zrnko zakousnout: má být měkké, uprostřed bez tvrdého jádra. Pak ji sceď v sítku.
+Rýži vař v hrnci s velkým množstvím osolené vody, asi 1 litr na 100 g, v [[mirny-var|mírném varu]] bez pokličky. Na rozdíl od těstovin ji nevař prudce, zrna by popraskala a rozvařila se. Dlouhozrnná je hotová asi za 12–15 minut. Zkus zrnko zakousnout: má být měkké, uprostřed bez tvrdého jádra. Pak ji sceď v sítku.
 
 Tak se nepřipálí a nemusíš trefit poměr vody. Hodí se na natural rýži (vaří se 30–40 minut) a na rýži do polévky.
 
@@ -84,7 +84,7 @@ Rýži uvař zvlášť ve velké vodě a do talíře ji přidej až při podáv�
 ### Domácí rizoto a italské rizoto
 
 - **Domácí rizoto:** na tuku zpoť cibuli, přidej maso na kostičky (kuřecí nebo vepřové) a nech ho [[hnednuti-masa|opéct]]. Přisyp dlouhozrnnou rýži, krátce ji promíchej, zalij vodou nebo vývarem (vývar obvykle obsahuje celer; kostkový často i lepek), asi 500 ml tekutiny na 250 g rýže jako u přílohy, a vař pod pokličkou na mírném ohni. Na posledních 5 minut přidej hrášek. Rýže zůstane sypká. Na talíři ho posyp strouhaným sýrem (obsahuje mléko) a přidej sterilovanou okurku (čti složení, ve sterilovaných okurkách bývá hořčice). Zbytky ulož jako uvařenou rýži, viz Jak skladovat výše.
-- **Italské rizoto:** z rizotové rýže, bez proplachování. Rýži krátce osmahni se zpocenou cibulí, pak přilévej horký vývar po naběračkách a míchej. Další přilij, až se předchozí vsákne. Za 18–20 minut je zrnko zvenku krémové a uvnitř ještě pevné. Na konci vmíchej máslo a parmazán (obsahují mléko). Pravý parmazán se dělá se zvířecím syřidlem, takže není vegetariánský.
+- **Italské rizoto:** z rizotové rýže, bez proplachování. Rýži krátce osmahni se zpocenou cibulí, pak přilévej horký vývar po naběračkách a míchej. Další přilij, až se předchozí vsákne. Za 18–20 minut je zrnko zvenku krémové a uvnitř ještě pevné. Na konci vmíchej máslo a parmazán nebo jiný [[tvrdy-syr|tvrdý sýr]] (obsahují mléko). Parmazán a Grana Padano se dělají se zvířecím syřidlem, takže nejsou vegetariánské; u ostatních čti složení.
 
 ### Mléčná rýže a nákyp
 
@@ -104,7 +104,7 @@ Na smaženou rýži je nejlepší rýže uvařená den předem a do hodiny po uv
 ## Náhrady
 
 - **[[brambory|Brambory]] nebo knedlík:** jako příloha k omáčce místo rýže. Houskový knedlík obsahuje lepek, mléko a vejce.
-- **Těstoviny:** k omáčkám a do polévky. Obsahují lepek (vaječné těstoviny i vejce).
+- **[[testoviny|Těstoviny]]:** k omáčkám a do polévky. Obsahují lepek (vaječné těstoviny i vejce).
 - **Kroupy:** do polévky místo rýže a do jídla jako rizoto (kroupoto). Vaří se déle a jsou pevnější. Obsahují lepek.
 - **Jáhly:** místo kulatozrnné rýže do sladké kaše a nákypu. Jsou bez lepku, pokud je na obalu označené bezlepkové. Před vařením je propláchni horkou vodou, jinak mohou být nahořklé.
 - **Bulgur nebo kuskus:** jako rychlá příloha místo dlouhozrnné rýže. Obsahují lepek.

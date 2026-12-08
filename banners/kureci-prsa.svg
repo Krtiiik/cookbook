@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Kuřecí prsa na prkénku a nůž, který je krájí napříč vlákny">
+  <rect width="1200" height="400" style="fill: var(--banner-bg, #fffaf0)"/>
+  <rect x="150" y="90" width="560" height="270" rx="28" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M230 250 C220 160 330 120 440 140 C540 155 620 190 640 250 C650 305 560 330 450 322 C330 325 240 310 230 250 Z" style="fill: var(--banner-accent, #f2a99b); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M300 240 C380 200 470 205 560 245 M310 280 C400 250 480 255 570 285" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linecap: round; opacity: .5"/>
+  <g style="fill: var(--banner-bg, #fffaf0); opacity: .8"><circle cx="400" cy="175" r="7"/><circle cx="470" cy="190" r="6"/></g>
+  <path d="M745 338 C775 305 800 286 850 284 L1010 284 L1010 338 Z" style="fill: var(--banner-cool, #a9d6e5); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <path d="M770 326 L1000 326" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 4; stroke-linecap: round; opacity: .5"/>
+  <rect x="1022" y="288" width="125" height="46" rx="18" style="fill: var(--banner-warm, #e9b44c); stroke: var(--banner-fg, #1b2a4a); stroke-width: 6; stroke-linejoin: round"/>
+  <g style="fill: var(--banner-fg, #1b2a4a)"><circle cx="1055" cy="311" r="5"/><circle cx="1105" cy="311" r="5"/></g>
+  <text x="900" y="120" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">krájej proti vláknu</text>
+  <text x="900" y="200" style="font: 600 38px Caveat, cursive; fill: var(--banner-fg, #1b2a4a)">uvnitř aspoň 75 °C</text>
+  <path d="M888 192 Q780 180 648 232" style="fill: none; stroke: var(--banner-fg, #1b2a4a); stroke-width: 3; stroke-linecap: round"/>
+</svg>
