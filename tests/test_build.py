@@ -92,6 +92,12 @@ def site_root(tmp_path: Path) -> Path:
     return tmp_path
 
 
+def render(root: Path, tmp_path: Path) -> Path:
+    out = tmp_path / "out"
+    build.render_site(build.load_site(root), out, ROOT / "templates", ROOT / "static", tmp_path / "cache")
+    return out
+
+
 def problems(root: Path) -> str:
     with pytest.raises(build.BuildError) as e:
         build.load_site(root)
@@ -131,6 +137,12 @@ def test_a_tested_recipe_needs_a_photo(site_root):
 def test_slugs_are_unique_across_recipes_and_explainers(site_root):
     add_recipe(site_root, slug="cibule")
     assert "slug cibule is already used" in problems(site_root)
+
+
+def test_explainer_must_not_link_a_recipe(site_root):
+    # Recipes that use an explainer are listed under "Použito v receptech"; the body names dishes as plain text.
+    write(site_root, "content/metody/duseni.md", "Jako [[stock|vývar]].\n")
+    assert "duseni: links to recipe [[stock]]" in problems(site_root)
 
 
 def test_explainer_file_must_be_in_its_catalog(site_root):
@@ -299,8 +311,8 @@ def test_index_holds_previews_and_filters(real_site):
     _, out = real_site
     text = (out / "static" / "index.js").read_text(encoding="utf-8")
     data = json.loads(text.removeprefix("window.SITE_INDEX = ").rstrip().rstrip(";"))
-    gulas = next(p for p in data["pages"] if p["slug"] == "hovezi-gulas")
-    assert gulas["status"] == "draft" and "celery" in gulas["allergens"]
+    kure = next(p for p in data["pages"] if p["slug"] == "kure-se-spenatem-a-testovinami")
+    assert kure["status"] == "draft" and "milk" in kure["allergens"]
     duseni = next(p for p in data["pages"] if p["slug"] == "duseni")
     assert data["banners"][duseni["banner"]].startswith("<svg")
     assert data["units"]["lzice"]["forms"] == ["lžíce", "lžíce", "lžic", "lžíce"]
@@ -429,13 +441,21 @@ def test_calendar_rows_show_the_category_as_an_icon(real_site):
 
 def test_recipe_ingredients_show_the_category_icon(real_site):
     _, out = real_site
-    gulas = (out / "recepty" / "hovezi-gulas.html").read_text(encoding="utf-8")
-    items = dict((slug, li) for li, slug in re.findall(r'(<li class="ing">.*?data-slug="([\w-]+)".*?</li>)', gulas))
+    kure = (out / "recepty" / "kure-se-spenatem-a-testovinami.html").read_text(encoding="utf-8")
+    items = dict((slug, li) for li, slug in re.findall(r'(<li class="ing">.*?data-slug="([\w-]+)".*?</li>)', kure))
     assert re.search(CAT_ICON.replace(r"c-(\w+)", "c-tomato").replace('title="([^"]+)"', 'title="maso"')
-                     + r'<a class="site-link[^"]*" data-slug="hovezi-klizka"', items["hovezi-klizka"])
-    assert 'class="cat-icon c-cobalt" title="koření"' in items["kmin"]
+                     + r'<a class="site-link[^"]*" data-slug="kureci-prsa"', items["kureci-prsa"])
+    assert 'class="cat-icon c-cobalt" title="koření"' in items["pepr"]
+
+
+def test_a_basic_ingredient_has_no_category_icon(site_root, tmp_path):
     # A basic is a recipe and has no category.
-    assert "cat-icon" not in items["hovezi-vyvar"]
+    add_recipe(site_root)
+    out = render(site_root, tmp_path)
+    soup = (out / "recepty" / "polevka.html").read_text(encoding="utf-8")
+    items = dict((slug, li) for li, slug in re.findall(r'(<li class="ing">.*?data-slug="([\w-]+)".*?</li>)', soup))
+    assert "cat-icon" in items["cibule"]
+    assert "cat-icon" not in items["stock"]
 
 
 def test_search_shows_the_ingredient_category(real_site):
@@ -449,14 +469,21 @@ def test_search_shows_the_ingredient_category(real_site):
     assert "INDEX.categories[p.category]" in js and "'cat-icon c-'" in js
 
 
+def test_recipe_seasons_show_as_pills(site_root, tmp_path):
+    # A recipe's seasons link to the recipe list filtered to that season, in the season's colour.
+    add_recipe(site_root)
+    source = site_root / "content" / "recepty" / "polevka.md"
+    source.write_text(source.read_text(encoding="utf-8").replace("cuisine: czech", "cuisine: czech\nseason: [autumn, winter]"),
+                      encoding="utf-8")
+    out = render(site_root, tmp_path)
+    soup = (out / "recepty" / "polevka.html").read_text(encoding="utf-8")
+    assert re.search(r'<a class="pill c-cobalt" href="index.html\?season=winter"[^>]*>.*?zima</a>', soup)
+    assert re.search(r'<a class="pill c-tomato" href="index.html\?season=autumn"[^>]*>'
+                     r'<i class="pill__icon"><svg[^>]*>.*?</svg></i>podzim</a>', soup)
+
+
 def test_seasons_show_as_pills(real_site):
     _, out = real_site
-    # A recipe's seasons link to the recipe list filtered to that season, in the season's colour.
-    gulas = (out / "recepty" / "hovezi-gulas.html").read_text(encoding="utf-8")
-    assert re.search(r'<a class="pill c-tomato" href="index.html\?season=autumn"[^>]*>'
-                     r'<i class="pill__icon"><svg[^>]*>.*?</svg></i>podzim</a>', gulas)
-    assert re.search(r'<a class="pill c-cobalt" href="index.html\?season=winter"[^>]*>.*?zima</a>', gulas)
-
     # An all-year ingredient links to the all-year filter of the ingredient list.
     klizka = (out / "suroviny" / "hovezi-klizka.html").read_text(encoding="utf-8")
     assert re.search(r'<a class="pill c-year" href="index.html\?month=all-year"[^>]*>'

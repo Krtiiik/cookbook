@@ -32,6 +32,8 @@ A static Czech cooking site: recipes are the main content, explainers (methods, 
 
 **Body links instead of frontmatter lists.** Methods, equipment and troubleshooting links come from `[[slug]]` in the steps. A separate list would duplicate them and drift.
 
+**Recipe links go one way.** Recipes link explainers; explainers reach recipes only through the generated "Použito v receptech" list. Recipes come and go, and hand-written links from explainers broke 37 pages when three recipes were removed; the generated list stays correct by itself.
+
 **Allergens and diet are derived.** Typed per recipe they are easy to forget; derived from the ingredient catalog they stay correct. An override exists for edge cases.
 
 **Groups with kinds replace course, tags and collections.** One validated list covers what the dish is and when you make it; free tags would split on typos. Basics are a group, not a separate type, so they reuse the recipe template and the scaler.

@@ -521,6 +521,9 @@ def load_site(root: Path) -> Site:
         for slug in page.links:
             if slug not in pages:
                 problems.append(f"{page.slug}: links to unknown [[{slug}]]")
+            elif page.kind == "explainer" and pages[slug].kind == "recipe":
+                # "Použito v receptech" lists the recipes; the body names a dish as plain text.
+                problems.append(f"{page.slug}: links to recipe [[{slug}]]; name the dish without a link")
         for key in ("related", "substitutes"):
             for slug in page.data.get(key, []) or []:
                 target = pages.get(slug)

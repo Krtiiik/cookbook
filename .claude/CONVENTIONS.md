@@ -19,6 +19,7 @@ Skip anything tooling already checks. Prefer a rule plus a one-line reason over 
   - Seasons, prices and availability as in Czech shops and markets.
 - Slugs are unique across all sections and recipes, so `[[slug]]` never needs a section prefix.
 - Link a method, equipment or troubleshooting page with `[[slug]]` or `[[slug|text]]` in the body. Do not add frontmatter lists for them.
+- An explainer never links a recipe. Name the dish in plain words and keep the advice general ("do hovězího vývaru", not "jako v receptu"); the build lists the recipes that use the page under "Použito v receptech". The build fails on such a link.
 - Every written page needs at least one incoming link.
 - Write ingredient amounts in metric units from the unit list. Use `text:` (e.g. "podle chuti") only for amounts that must not scale.
 - Never type allergens or diet on a recipe unless the derived value is wrong; then add the override and a note why in Poznámky.

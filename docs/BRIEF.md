@@ -9,7 +9,7 @@ A public website, built for the owner first:
 1. **Recipes**: the main content. Recipes in the owner's own style, published as drafts and then tested.
 2. **Explainers**: methods, ingredients, equipment and troubleshooting pages that support the recipes.
 
-All parts link to each other. A recipe links to the explainers it uses. Each explainer lists the recipes that use it. The build generates the reverse links from the recipe data and body links; nobody keeps manual lists.
+All parts link to each other. A recipe links to the explainers it uses. Each explainer lists the recipes that use it; its body names dishes without linking them. The build generates the reverse links from the recipe data and body links; nobody keeps manual lists.
 
 - Site content: **Czech** only, no i18n, written from the **Czech home kitchen**: Czech habits, tools, shop products and dishes come first, never a translated foreign cookbook (see "Czech kitchen first" in `.claude/CONVENTIONS.md`). The site addresses the reader informally (**tykání**, never vykání), in content and UI text alike.
 - Code, data keys and comments: **English**. Page slugs (the public URLs, and the names of their content, banner and photo files): **Czech without diacritics**.
