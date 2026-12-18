@@ -4,7 +4,7 @@ Mrkev je sladký oranžový kořen. Jídlu dá sladkost a barvu. V české kuchy
 
 Mrkev, [[petrzel|petržel]] a [[celer|celer]] jsou nejběžnější **kořenová zelenina** v české kuchyni. Doma se jim říká „zelenina na polévku“; v obchodě se prodávají spolu jako polévková zelenina. Patří do většiny vývarů, polévek a omáček:
 
-- **Do vývaru** jde syrová a očištěná: mrkev a petržel vcelku nebo na velké kusy, celer na velké kusy. V [[hovezi-vyvar|hovězím vývaru]] se přidává až na poslední hodinu, za tu dobu odevzdá chuť a nerozvaří se. Předem ji neopékej ani nepoti, vaří se rovnou ve vodě ([[mirny-var]]). Uvařenou mrkev z vývaru nevyhazuj: nakrájej ji na kolečka a vrať ji do polévky s nudlemi.
+- **Do vývaru** jde syrová a očištěná: mrkev a petržel vcelku nebo na velké kusy, celer na velké kusy. V hovězím vývaru se přidává až na poslední hodinu, za tu dobu odevzdá chuť a nerozvaří se. Předem ji neopékej ani nepoti, vaří se rovnou ve vodě ([[mirny-var]]). Uvařenou mrkev z vývaru nevyhazuj: nakrájej ji na kolečka a vrať ji do polévky s nudlemi.
 - **Do bramboračky, zeleninové polévky nebo světlé omáčky** ji nakrájej nadrobno a nech ji [[zpoceni-zeleniny|zpotit]] na tuku, bez barvy.
 - **Do svíčkové a tmavých omáček** ji nakrájej na kostky a opeč spolu s petrželí, celerem a cibulí na slanině nebo sádle, nebo ve výpeku z masa ([[hnednuti-masa]]). Pak se s masem dusí pod pokličkou nebo v pekáči v troubě ([[duseni|dušení]]) a nakonec se rozmixuje do omáčky. Omáčku tak i trochu zahustí. Opečená zelenina zesládne ještě víc.
 

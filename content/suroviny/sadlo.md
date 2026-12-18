@@ -6,7 +6,7 @@ Sádlem se říká i syrovému vepřovému tuku u řezníka (plstní, hřbetní)
 
 Sádlo je tradiční tuk české kuchyně. Dlouho se na něm vařilo skoro všechno a v mnoha domácnostech pořád:
 
-- „osmahni cibulku na sádle“ je začátek [[hovezi-gulas|guláše]], segedínu, dušeného zelí i mnoha polévek,
+- „osmahni cibulku na sádle“ je začátek guláše, segedínu, dušeného zelí i mnoha polévek,
 - maso se před dušením [[hnednuti-masa|opéká na sádle]],
 - vepřová pečeně se peče se lžící sádla v pekáči, kachna a husa ve vlastním tuku,
 - řízky a bramboráky se smaží na sádle nebo na sádle s olejem,

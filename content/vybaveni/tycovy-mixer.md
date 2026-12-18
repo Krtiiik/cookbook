@@ -10,7 +10,7 @@ V české kuchyni se s ním dělá hlavně tohle:
 - **Ovoce:** jablečné pyré a přesnídávka, hladká [[svestky|povidla]].
 - **Záchrana:** malé hrudky v omáčce (viz [[mouka|mouka]]) a lehce sražená omáčka se smetanou nebo mlékem (viz [[mleko|mléko]]). Stáhni hrnec z ohně a krátce rozmixuj, pár vteřin stačí.
 
-Na co se nehodí: na bramborovou kaši. Nůž rozbije buňky brambor a uvolněný škrob kaši zlepí, i z moučných brambor (víc u [[brambory|brambor]] a v receptu na [[bramborova-kase|bramborovou kaši]]). V bramborové polévce to tolik nevadí, tam má být hladká. Mák také nepomele.
+Na co se nehodí: na bramborovou kaši. Nůž rozbije buňky brambor a uvolněný škrob kaši zlepí, i z moučných brambor (víc u [[brambory|brambor]]). V bramborové polévce to tolik nevadí, tam má být hladká. Mák také nepomele.
 
 ## Jak vybrat
 

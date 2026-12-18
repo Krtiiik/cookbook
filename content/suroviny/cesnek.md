@@ -57,7 +57,7 @@ Stejné riziko má nakládaný hermelín: sýr s česnekem v oleji. Platí pro n
 Česnek hoří mnohem rychleji než cibule a připálený zhořkne. Prolisovaný hoří ještě rychleji než nasekaný: je to jemná kaše, v horkém tuku se přilepí ke dnu a zhnědne za pár vteřin.
 
 - Přidej ho až ke konci, když je cibule skoro hotová, a nech ho 1–2 minuty, jen do vůně. Pořád míchej, ať nezhnědne.
-- V [[hovezi-gulas|guláši]] jde nasekaný česnek do hrnce s protlakem a kmínem a minutu se míchá.
+- V guláši jde nasekaný česnek do hrnce s protlakem a kmínem a minutu se míchá.
 - Ve světlých jídlech ho přidej ke konci [[zpoceni-zeleniny|zpocení]] cibule.
 - Prolisovaný dej raději do jídla s tekutinou, nebo ho do tuku dej s něčím vlhkým, třeba s cibulí.
 - Připálené kousky hned vyber lžící. Když je cítit spálenina z celého hrnce, začni znovu. Víc u [[zhorkla-cibule|připálené cibule]].

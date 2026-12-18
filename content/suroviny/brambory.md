@@ -14,7 +14,7 @@ Proto se v Česku brambory prodávají podle **varného typu**. Je to písmeno n
 |---|---|---|---|
 | **A** | pevné, salátové | pevné, vlhké, nerozvaří se, při krájení se nedrolí | bramborový salát (i vánoční), brambory na loupačku, francouzské brambory a jiné zapékané, opékané brambory z uvařených ve slupce |
 | **B** | přílohové, převážně pevné | drží tvar, jen lehce moučné | vařené brambory jako příloha (s máslem a petrželkou nebo s kmínem), šťouchané brambory, americké brambory (měsíčky ve slupce pečené s olejem a kořením), do bramboračky a guláše |
-| **C** | moučné | suché, sypké, snadno se rozpadnou | [[bramborova-kase|bramborová kaše]], bramboráky, halušky, bramborové knedlíky a škubánky, bramborové těsto na šišky a [[svestky|plněné knedlíky]], pečené brambory vcelku |
+| **C** | moučné | suché, sypké, snadno se rozpadnou | bramborová kaše, bramboráky, halušky, bramborové knedlíky a škubánky, bramborové těsto na šišky a [[svestky|plněné knedlíky]], pečené brambory vcelku |
 
 Na obalu najdeš i mezistupně **AB** a **BC**. Leží mezi dvěma typy a hodí se na jídla obou.
 

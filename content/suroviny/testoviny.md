@@ -87,7 +87,7 @@ Jak těstoviny uvařit (kolik vody, sůl, kdy jsou hotové, voda z těstovin do 
 
 ### Nudle do polévky
 
-Nudle uvař zvlášť ve vodě, sceď je a dej je do talíře, polévku nalij na ně. Vařené přímo v polévce pouštějí škrob, polévka se zakalí a nudle v ní dál nasávají a měknou. Stejně se to dělá s rýží do polévky. Hotový příklad: hovězí polévka z [[hovezi-vyvar|hovězího vývaru]].
+Nudle uvař zvlášť ve vodě, sceď je a dej je do talíře, polévku nalij na ně. Vařené přímo v polévce pouštějí škrob, polévka se zakalí a nudle v ní dál nasávají a měknou. Stejně se to dělá s rýží do polévky. Tak se podává i nedělní hovězí polévka s nudlemi.
 
 ### Sladké nudle s mákem a s tvarohem
 

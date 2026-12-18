@@ -6,7 +6,7 @@ Vůně připomíná hřebíček, k tomu trochu skořici, muškátový oříšek 
 
 V české kuchyni patří k základnímu koření, a skoro vždycky celé:
 
-- **vývar:** [[hovezi-vyvar|hovězí vývar]], slepičí vývar, rybí polévka z [[kapr|kapra]],
+- **vývar:** hovězí vývar, slepičí vývar, rybí polévka z [[kapr|kapra]],
 - **omáčky:** svíčková, rajská, omáčka ke zvěřině,
 - **polévky a luštěniny:** zelňačka, čočka na kyselo, gulášová polévka,
 - **zelí:** dušené [[kysane-zeli|kysané zelí]] k vepřo knedlo zelo (někdo ho tam dává, jiný jen [[kmin|kmín]]),
@@ -37,7 +37,7 @@ Jako ostatní koření: v uzavřené sklenici, ve tmě a v suchu, ne nad sporák
 
 Celé nové koření pouští vůni pomalu, proto jde do hrnce **na začátku dlouhého vaření**, ve stejnou chvíli jako bobkový list a celý pepř:
 
-- **Do vývaru:** jakmile sebereš pěnu a stáhneš oheň, ať vývar jen [[mirny-var|mírně vaří]]. V [[hovezi-vyvar|hovězím vývaru]] se pak vaří všechny 4 hodiny.
+- **Do vývaru:** jakmile sebereš pěnu a stáhneš oheň, ať vývar jen [[mirny-var|mírně vaří]]. V hovězím vývaru se pak vaří všechny 4 hodiny.
 - **Do svíčkové a k masu na [[duseni|dušení]]:** dej ho ke kořenové zelenině a masu.
 - **Do zelí, čočky a zelňačky:** s první tekutinou.
 - **Do nálevu:** rovnou do sklenice, nebo ho svař s nálevem. Ve sklenici pak pouští vůni celé dny.
@@ -48,7 +48,7 @@ Za krátkou dobu odevzdá málo. Na 30–60 minut vaření nebo do marinády kul
 
 Na chuť, dolaď podle sebe:
 
-- **Velký hrnec vývaru** (kolem 3 litrů vody): 4 kuličky, jako v [[hovezi-vyvar|hovězím vývaru]].
+- **Velký hrnec vývaru** (kolem 3 litrů vody): 4 kuličky, třeba do hovězího vývaru.
 - **Svíčková nebo omáčka ke zvěřině** (asi 1 kg masa): 5–6 kuliček.
 - **Rajská, zelňačka, čočka** (na 4 porce): 3–4 kuličky.
 - **Dušené zelí** (asi 1 kg): 3–4 kuličky.

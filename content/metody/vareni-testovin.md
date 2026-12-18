@@ -13,7 +13,7 @@ Těstoviny se vaří **al dente**, česky „na skus“: měkké, ale při kousn
 ## Kdy ano a kdy ne
 
 - **Ano:** suché těstoviny z obchodu, semolinové i vaječné. Špagety, penne, kolínka, vřetena, široké nudle.
-- **Ano:** těstoviny do omáčky, třeba [[kure-se-spenatem-a-testovinami|kuře se špenátem a těstovinami]]: penne se vaří ve velkém hrnci osolené vody, maso a smetanová omáčka v pánvi. Baby špenát přijde do hotové omáčky až na konci, jen zavadne; mražený nejdřív rozmraz a vymačkej (viz [[spenat|špenát]]). Pak se vše smíchá s trochou vody z těstovin.
+- **Ano:** těstoviny do omáčky, třeba kuře se špenátem a těstovinami: penne se vaří ve velkém hrnci osolené vody, maso a smetanová omáčka v pánvi. Baby špenát přijde do hotové omáčky až na konci, jen zavadne; mražený nejdřív rozmraz a vymačkej (viz [[spenat|špenát]]). Pak se vše smíchá s trochou vody z těstovin.
 - **Ano:** nudle s mákem, s tvarohem nebo flíčky se zelím. Postup je stejný, jen na konci místo omáčky přijde máslo (viz níž).
 - **Ano, kratší čas:** čerstvé těstoviny z chladicího boxu. Jsou hotové za pár minut, čas je na obalu.
 - **Ne v polévce:** nudle do polévky vař zvlášť (viz níž).
@@ -70,7 +70,7 @@ Těstoviny v omáčce budou druhý den měkčí, protože omáčku nasály. Při
 
 ### Nudle do polévky, flíčky, nudle s mákem
 
-- **Nudle do polévky** vař zvlášť v osolené vodě, sceď je a dej do talíře, než naliješ polévku. Vařené přímo v polévce pouštějí škrob: polévka zhoustne a zakalí se. Ve zbytku polévky pak nudle přes noc nabobtnají a rozmočí se. Tenké nudle a písmenka jsou hotové za pár minut, čas je na obalu. Tak se podává i nedělní polévka z [[hovezi-vyvar|hovězího vývaru]]. Výjimkou je polévka ze sáčku: tam nudle patří do polévky podle návodu.
+- **Nudle do polévky** vař zvlášť v osolené vodě, sceď je a dej do talíře, než naliješ polévku. Vařené přímo v polévce pouštějí škrob: polévka zhoustne a zakalí se. Ve zbytku polévky pak nudle přes noc nabobtnají a rozmočí se. Tenké nudle a písmenka jsou hotové za pár minut, čas je na obalu. Tak se podává i nedělní polévka z hovězího vývaru. Výjimkou je polévka ze sáčku: tam nudle patří do polévky podle návodu.
 - **Flíčky se zelím:** uvař podle obalu, sceď a hned je smíchej se zelím na pánvi. Flíčky do šunkofleků vař kratší (viz Do zapékání).
 - **Nudle s mákem nebo s tvarohem:** široké nudle uvař podle obalu, sceď a hned je promíchej s rozpuštěným máslem, aby se neslepily. Pak je posyp mákem s cukrem (víc u [[mak|máku]]) nebo tvarohem a cukrem (víc u [[tvaroh|tvarohu]]). Neproplachuj je, máslo na nich drží lépe.
 

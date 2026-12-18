@@ -23,7 +23,7 @@ Při [[zpoceni-zeleniny|zpocení]] cibule jen změkne a zůstane světlá. Karam
 
 První fáze vypadá jako zpocení. U 500 g stačí střední oheň: cibule pustí hodně vody a ta ji drží světlou. Když chceš jen jednu cibuli změkčit a nechat světlou, dej mírný oheň podle zpocení.
 
-Zlatá fáze je „cibulka dozlatova“ do [[hovezi-gulas|guláše]], paprikáše nebo segedínu: cibule se pak v omáčce rozpadne a zahustí ji. Světle hnědá se hodí na játra na cibulce nebo do dušeného zelí. Tmavě hnědá je ta „karamelizovaná“: na topinky a burgery, k pečenému masu a do cibulové polévky, které dá tmavou barvu a sladkou chuť.
+Zlatá fáze je „cibulka dozlatova“ do guláše, paprikáše nebo segedínu: cibule se pak v omáčce rozpadne a zahustí ji. Světle hnědá se hodí na játra na cibulce nebo do dušeného zelí. Tmavě hnědá je ta „karamelizovaná“: na topinky a burgery, k pečenému masu a do cibulové polévky, které dá tmavou barvu a sladkou chuť.
 
 ### O kolik se cibule zmenší
 

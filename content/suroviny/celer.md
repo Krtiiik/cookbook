@@ -1,6 +1,6 @@
 ## Popis
 
-Celer bulvový je velká kulatá bulva s hrbolatou slupkou a bílou dužinou. Když se v českém receptu napíše jen „celer“, myslí se tahle bulva. Voní silně a typicky, proto stačí málo: do [[hovezi-vyvar|hovězího vývaru]] dáš kus asi 150 g (menší pěst). Je to kořenová zelenina a s mrkví a petrželí patří do každé „zeleniny na polévku“. Jak ho použít ve vývaru, ve svíčkové a v omáčkách, najdeš u [[mrkev|mrkve]].
+Celer bulvový je velká kulatá bulva s hrbolatou slupkou a bílou dužinou. Když se v českém receptu napíše jen „celer“, myslí se tahle bulva. Voní silně a typicky, proto stačí málo: do hovězího vývaru dáš kus asi 150 g (menší pěst). Je to kořenová zelenina a s mrkví a petrželí patří do každé „zeleniny na polévku“. Jak ho použít ve vývaru, ve svíčkové a v omáčkách, najdeš u [[mrkev|mrkve]].
 
 Česká kuchyně ho ale umí i jako hlavní věc: smažený celer (celerový řízek), celerový salát, celerová polévka nebo kaše napůl s [[brambory|bramborami]].
 

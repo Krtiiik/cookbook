@@ -2,7 +2,7 @@
 
 Uzená paprika je mletá paprika z plodů, které se sušily nad kouřem. Nejznámější je španělská pimentón de la Vera: papriky se suší pomalu nad doutnajícím dubovým dřevem a pak se melou. Barvu dá stejnou jako [[sladka-paprika|sladká paprika]], ale chuť je jiná: výrazně kouřová, jako by jídlo bylo grilované nebo uzené.
 
-V české kuchyni uzená paprika tradiční není. Je to španělské koření, které se do českých obchodů dostalo až se zájmem o cizí kuchyně; dnes ho koupíš ve větším supermarketu. Žádný klasický český recept ji nepotřebuje. Do [[hovezi-gulas|guláše]], paprikáše ani segedínu se nedává; tam patří sladká paprika.
+V české kuchyni uzená paprika tradiční není. Je to španělské koření, které se do českých obchodů dostalo až se zájmem o cizí kuchyně; dnes ho koupíš ve větším supermarketu. Žádný klasický český recept ji nepotřebuje. Do guláše, paprikáše ani segedínu se nedává; tam patří sladká paprika.
 
 Česká kuchyně bere kouřovou chuť odjinud: z uzeného masa, slaniny a uzených kostí. Proto se vaří hrachová polévka s uzeným, čočka s uzeným nebo zelí se slaninou. Uzená paprika se hodí hlavně tam, kde uzené maso chybí:
 

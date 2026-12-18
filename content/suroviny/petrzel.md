@@ -2,7 +2,7 @@
 
 Petržel kořenová je odrůda petržele, která se pěstuje pro bílý kořen. Kořen voní petrželkou a chutná zemitě a kořenitě. V českých receptech pozor na slova: **petržel** obvykle znamená tenhle kořen, **petrželka** (petrželová nať) zelené listy na posypání.
 
-Je to kořenová zelenina a s mrkví a celerem patří do každé „zeleniny na polévku“. Bez ní chutná jinak slepičí i [[hovezi-vyvar|hovězí vývar]] a svíčková. Jak ji použít ve vývaru a v omáčkách, najdeš u [[mrkev|mrkve]]. Do hovězího vývaru stačí jeden kořen.
+Je to kořenová zelenina a s mrkví a celerem patří do každé „zeleniny na polévku“. Bez ní chutná jinak slepičí i hovězí vývar a svíčková. Jak ji použít ve vývaru a v omáčkách, najdeš u [[mrkev|mrkve]]. Do hovězího vývaru stačí jeden kořen.
 
 Nať kořenové petržele je jedlá. Je tužší a ostřejší než petrželka. Hodí se do vývaru nebo jemně nasekaná do polévky.
 

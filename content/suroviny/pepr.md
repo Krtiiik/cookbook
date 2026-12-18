@@ -4,7 +4,7 @@ Kuličky černého pepře jsou usušené plody pepřovníku černého, tropické
 
 Pepř se kupuje celý (kuličky) nebo mletý. Česká kuchyně potřebuje obojí:
 
-- **celý** do [[hovezi-vyvar|vývaru]], do svíčkové, do rajské a do zelňačky, do nálevu na okurky a na utopence,
+- **celý** do vývaru, do svíčkové, do rajské a do zelňačky, do nálevu na okurky a na utopence,
 - **mletý** do sekané, karbanátků, bramboráků a tataráku, na řízky před obalením, do pomazánek a skoro do každé polévky,
 - **na stole** v pepřence vedle solničky: na vejce, na rajčata, na chleba se sádlem, do talíře polévky.
 
@@ -59,7 +59,7 @@ Tohle platí pro každé suché koření, nejen pro pepř:
 
 ### Pepř
 
-**Celý pepř na začátku dlouhého vaření.** Do [[hovezi-vyvar|hovězího vývaru]] jde 10 kuliček, jakmile sebereš pěnu a stáhneš oheň. Pak se vaří celé 4 hodiny. Na konci je sceď spolu s ostatním. Do jídla, které nescezuješ, dej kuličky do čajového sítka nebo do plátýnka, ať je pak snadno vyndáš (viz [[bobkovy-list|bobkový list]]). Kousnout do celé kuličky není příjemné.
+**Celý pepř na začátku dlouhého vaření.** Do hovězího vývaru jde 10 kuliček, jakmile sebereš pěnu a stáhneš oheň. Pak se vaří celé 4 hodiny. Na konci je sceď spolu s ostatním. Do jídla, které nescezuješ, dej kuličky do čajového sítka nebo do plátýnka, ať je pak snadno vyndáš (viz [[bobkovy-list|bobkový list]]). Kousnout do celé kuličky není příjemné.
 
 **Svíčková.** Na svíčkovou dej asi 10 kuliček pepře spolu s 5–6 kuličkami [[nove-koreni|nového koření]] a 2 [[bobkovy-list|bobkovými listy]] ke kořenové zelenině a masu, ať už maso nejdřív marinuješ, nebo ho rovnou dusíš. Koření se dusí s masem celou dobu. Než omáčku rozmixuješ, kuličky i listy vylov: rozmixované kuličky by omáčku zbytečně zostřily a zůstaly by v ní tvrdé kousky. Kdo nechce lovit, dá koření do plátýnka.
 

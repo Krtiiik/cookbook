@@ -2,7 +2,7 @@
 
 Líčka jsou žvýkací svaly z hovězí hlavy. Skot přežvykuje mnoho hodin denně, takže sval je hustý a prostoupený kolagenem. Jedno líčko je malý kompaktní kus.
 
-Dlouho patřila k levnému masu, které se doma skoro nevařilo. Dnes je znáš hlavně z hospod: líčka na červeném víně s [[bramborova-kase|bramborovou kaší]] nebo guláš z líček. Doma se dělají stejně, jen to trvá.
+Dlouho patřila k levnému masu, které se doma skoro nevařilo. Dnes je znáš hlavně z hospod: líčka na červeném víně s bramborovou kaší nebo guláš z líček. Doma se dělají stejně, jen to trvá.
 
 Na pánvi zůstane líčko tuhé jako podrážka. Při dlouhém [[duseni|dušení]] se kolagen mění na želatinu. Celá líčka potřebují kolem 3 hodin, často déle. Po dlouhém dušení se dají rozdělit lžící, šťáva je skoro rosolovitá. Hodiny jsou odhad, rozhoduje vidlička: hotovým masem projde bez odporu.
 
@@ -31,7 +31,7 @@ Nestihneš je uvařit? Zamraz je hned. Při −18 °C je maso bezpečné témě�
 - Šlachy a blány uvnitř masa nech, ty změknou.
 - Líčka dus celá, i do guláše. Kostky z nich se rozpadnou na vlákna. Na talíři nebo v hrnci je na konci rozděl lžící.
 - Osuš je papírovou utěrkou. Podle receptu je [[hnednuti-masa|opeč]] do hněda nebo jen zatáhni, pak dus.
-- Na červeném víně: po opečení podlij vínem a [[hovezi-vyvar|vývarem]] a výpek vyvař. Víno se dlouhým dušením provaří a šťáva zhoustne.
+- Na červeném víně: po opečení podlij vínem a vývarem a výpek vyvař. Víno se dlouhým dušením provaří a šťáva zhoustne.
 - Spěcháš? [[tlakovy-hrnec|Tlakový hrnec]] dobu zkrátí na zlomek; řiď se návodem k hrnci a zkoušej spíš dřív, maso v něm snadno vyschne (víc u [[duseni|dušení]]).
 - Zůstalo maso po hodinách tuhé? Viz [[tuhe-dusene-maso|proč je dušené maso tuhé]].
 

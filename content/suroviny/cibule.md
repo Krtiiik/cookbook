@@ -1,6 +1,6 @@
 ## Popis
 
-Cibule je základ české kuchyně. Skoro každá polévka, omáčka a dušené jídlo začíná cibulí na tuku: cibulka na sádle do polévky a do zelí, cibule osmahnutá dozlatova do [[hovezi-gulas|guláše]], paprikáše nebo segedínu. V guláši je jí hodně, na kilo masa půl kila i víc; rozvaří se a omáčku zahustí bez mouky.
+Cibule je základ české kuchyně. Skoro každá polévka, omáčka a dušené jídlo začíná cibulí na tuku: cibulka na sádle do polévky a do zelí, cibule osmahnutá dozlatova do guláše, paprikáše nebo segedínu. V guláši je jí hodně, na kilo masa půl kila i víc; rozvaří se a omáčku zahustí bez mouky.
 
 Syrová je ostrá a štiplavá, pomalým opékáním zesládne. Ostrost vzniká, až když cibuli nakrájíš: z rozbitých buněk se uvolní sirné látky, které štípou v nose a do očí.
 
@@ -33,14 +33,14 @@ V suchu, temnu a chladu, ve vzdušném košíku nebo síťce. Nejlépe ve sklep�
 
 - **Zpěnit (osmahnout dosklovita):** cibulka na másle nebo sádle jako základ polévek a světlých omáček. Změkne a zůstane světlá, viz [[zpoceni-zeleniny|zpocení]].
 - **Osmahnout dozlatova:** do guláše, paprikáše, segedínu a tmavých omáček. Barvy a časy jednotlivých fází jsou u [[karamelizace-cibule|karamelizace]].
-- **Osmažená cibulka:** na [[bramborova-kase|bramborovou kaši]], na knedlíky, na bramboráky nebo do čočky. Cibuli nakrájej na tenké půlměsíce a smaž ji na sádle nebo oleji na středním ohni, ve vrstvě tuku asi 1 cm, a pořád míchej. Vyndej ji, když je zlatá, ne hnědá: na papírové utěrce ještě ztmavne. Když ji předem obalíš v hladké mouce, bude křupavější, ale připálí se dřív. Pozor: mouka obsahuje lepek.
+- **Osmažená cibulka:** na bramborovou kaši, na knedlíky, na bramboráky nebo do čočky. Cibuli nakrájej na tenké půlměsíce a smaž ji na sádle nebo oleji na středním ohni, ve vrstvě tuku asi 1 cm, a pořád míchej. Vyndej ji, když je zlatá, ne hnědá: na papírové utěrce ještě ztmavne. Když ji předem obalíš v hladké mouce, bude křupavější, ale připálí se dřív. Pozor: mouka obsahuje lepek.
 - **Do zásoby:** tmavou cibuli z 1–2 kg najednou můžeš zmrazit po porcích, postup je u [[karamelizace-cibule|karamelizace]].
 
 Zhořkla? Viz [[zhorkla-cibule|proč cibule zhořkla]].
 
 ### Do vývaru
 
-Do [[hovezi-vyvar|hovězího vývaru]] dej cibuli rozpůlenou ve slupce. Slupka vývar zbarví dozlatova. Na ještě tmavší barvu opeč cibuli předem řeznou plochou na suché pánvi (ne nepřilnavé), až zhnědne.
+Do hovězího vývaru dej cibuli rozpůlenou ve slupce. Slupka vývar zbarví dozlatova. Na ještě tmavší barvu opeč cibuli předem řeznou plochou na suché pánvi (ne nepřilnavé), až zhnědne.
 
 ### Syrová
 

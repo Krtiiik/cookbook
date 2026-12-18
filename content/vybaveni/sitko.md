@@ -8,7 +8,7 @@ Tři věci, které oddělí tekutinu od pevného. Každá má jiná oka:
 
 V české kuchyni se cedí a pasíruje skoro denně:
 
-- **Vývar:** [[hovezi-vyvar|hovězí vývar]] přeceď přes jemné sítko, na úplně čirý ho vylož plátýnkem (viz Při práci).
+- **Vývar:** hovězí vývar přeceď přes jemné sítko, na úplně čirý ho vylož plátýnkem (viz Při práci).
 - **Celé koření:** do omáčky, kterou necedíš, ho dej do čajového sítka nebo zavaž do plátýnka. Kolik listů a kuliček dát a proč je spočítat, najdeš u [[bobkovy-list|bobkového listu]].
 - **Pasírovaná omáčka:** svíčkovou nebo [[rajcata|rajskou]] po rozmixování pasíruj (protlač) přes sítko, bude hladká jako samet (viz Při práci).
 - **Tvaroh přes sítko:** na krém, do náplně nebo do těsta, bez hrudek (viz Při práci). Druhy tvarohu najdeš u [[tvaroh|tvarohu]].

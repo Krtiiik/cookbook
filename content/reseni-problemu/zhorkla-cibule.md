@@ -1,6 +1,6 @@
 ## Příznak
 
-[[cibule|Cibule]] má být po opékání měkká, sladká a rovnoměrně zbarvená. Doma se připálí nejčastěji ve dvou chvílích: když se do [[hovezi-gulas|guláše]] osmahuje dozlatova na moc silném ohni, a když se smaží osmažená cibulka na bramborovou kaši nebo knedlíky a během chvilky přejde ze zlaté do černé. Připálená cibule zhořkne a poznáš ji podle tří věcí:
+[[cibule|Cibule]] má být po opékání měkká, sladká a rovnoměrně zbarvená. Doma se připálí nejčastěji ve dvou chvílích: když se do guláše osmahuje dozlatova na moc silném ohni, a když se smaží osmažená cibulka na bramborovou kaši nebo knedlíky a během chvilky přejde ze zlaté do černé. Připálená cibule zhořkne a poznáš ji podle tří věcí:
 
 - **Barva.** Okraje kousků jsou černé, ne hnědé. Na dně hrnce jsou černé skvrny místo hnědého výpeku. U cibule do guláše bývá střed kousků ještě tuhý a světlý.
 - **Vůně.** Místo sladké vůně je cítit kouř a štiplavá spálenina, která drží v kuchyni.

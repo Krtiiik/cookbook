@@ -4,7 +4,7 @@
 
 Hlavní věc, kterou o něm potřebuješ vědět: v teple se srazí. Velký hrnec plný čerstvých listů (asi 500 g) se po chvíli na ohni stáhne zhruba na čtvrt až půl litru, podle toho, jak moc ho vymačkáš. Čerstvého proto kupuj víc, než se zdá.
 
-V české kuchyni je špenát hlavně příloha: „dušený“ špenát s [[cesnek|česnekem]], k vařeným [[brambory|bramborům]] nebo [[bramborova-kase|bramborové kaši]] a k vejci (volské oko nebo [[vejce|vejce natvrdo]]), anebo s bramborovým či houskovým knedlíkem a uzeným masem. Doma se skoro vždycky dělá z mraženého. Dál se z něj vaří špenátová polévka, plní se jím palačinky a dává se do nádivky. Mladé listy jdou syrové do salátu, nebo je nakonec vmícháš do těstovin či smetanové omáčky.
+V české kuchyni je špenát hlavně příloha: „dušený“ špenát s [[cesnek|česnekem]], k vařeným [[brambory|bramborům]] nebo bramborové kaši a k vejci (volské oko nebo [[vejce|vejce natvrdo]]), anebo s bramborovým či houskovým knedlíkem a uzeným masem. Doma se skoro vždycky dělá z mraženého. Dál se z něj vaří špenátová polévka, plní se jím palačinky a dává se do nádivky. Mladé listy jdou syrové do salátu, nebo je nakonec vmícháš do těstovin či smetanové omáčky.
 
 ## Druhy
 

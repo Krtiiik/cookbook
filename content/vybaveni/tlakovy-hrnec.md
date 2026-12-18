@@ -30,7 +30,7 @@ Na co se nehodí: na jemné věci, které se převaří za minutu (ryba, zelená
 
 ### Vaření
 
-1. Guláš připrav v otevřeném hrnci, postup jako v [[hovezi-gulas|receptu]], a pod tlak ho dej až po zatažení masa a podlití. Další kroky platí pro ostatní dušené maso.
+1. Guláš začni v otevřeném hrnci jako obvykle a pod tlak ho dej až po zatažení masa a podlití. Další kroky platí pro ostatní dušené maso.
 2. Maso [[hnednuti-masa|opeč]] v otevřeném hrnci, jako v kastrolu, a vyndej ho na talíř.
 3. Do hrnce nalij trochu tekutiny a výpek ze dna vařečkou dobře seškrab. Výpek přichycený ke dnu se pod tlakem snadno připálí; elektrický hrnec pak hlásí chybu a vypne se.
 4. Vrať maso do hrnce, dolij tekutinu aspoň na nejmenší množství z návodu a přidej celé koření.
@@ -53,7 +53,7 @@ Na co se nehodí: na jemné věci, které se převaří za minutu (ryba, zelená
 
 | Co | V hrnci s pokličkou | V tlakovém hrnci |
 |---|---|---|
-| [[hovezi-vyvar|Hovězí vývar]] z kostí | 4 hodiny mírného varu | 60–90 minut |
+| Hovězí vývar z kostí | 4 hodiny mírného varu | 60–90 minut |
 | Guláš, kostky 4 cm ([[hovezi-klizka|kližka]], [[hovezi-plec|plec]]) | 2–2,5 hodiny | 25–35 minut |
 | Dušené hovězí vcelku, kolem 1 kg | 2–3 hodiny | 50–60 minut |
 | [[hovezi-licka|Líčka]] celá | kolem 3 hodin, často déle | 45–60 minut |

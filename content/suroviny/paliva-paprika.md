@@ -6,7 +6,7 @@ Barvu dá slabší a chuť méně sladkou. Do jídla ji dáváš kvůli ostrosti
 
 Pálí znatelně, ale obvykle méně než kajenský pepř nebo mleté chilli. Ostrost se liší podle výrobce a třídy. Novou papriku proto nejdřív ochutnej na špičce lžičky.
 
-V české kuchyni je pálivá paprika hlavně doplněk ke sladké. Jde do stejných jídel: [[hovezi-gulas|guláš]], segedín, buřtguláš, bramborový guláš, paprikáš. Většinou jen špetka nebo lžička, aby jídlo hřálo, ne pálilo. Za studena se jí trochu přimíchá do pomazánky, třeba škvarkové nebo sýrové, když má být „pikantní“.
+V české kuchyni je pálivá paprika hlavně doplněk ke sladké. Jde do stejných jídel: guláš, segedín, buřtguláš, bramborový guláš, paprikáš. Většinou jen špetka nebo lžička, aby jídlo hřálo, ne pálilo. Za studena se jí trochu přimíchá do pomazánky, třeba škvarkové nebo sýrové, když má být „pikantní“.
 
 ## Druhy
 
@@ -34,7 +34,7 @@ Pálivá paprika se připálí stejně rychle jako sladká a pak [[zhorkla-papri
 Kolik:
 
 - **Špetka ke sladké:** nejčastější české použití. Do guláše pro celou rodinu, i s dětmi, stačí špetka. Jídlo hřeje, ale nepálí.
-- **Mírně ostrý guláš:** nahraď 1 lžičku sladké papriky pálivou. Na 2 lžíce papriky v [[hovezi-gulas|guláši]] to dá mírnou ostrost.
+- **Mírně ostrý guláš:** nahraď 1 lžičku sladké papriky pálivou. Na 2 lžíce papriky v guláši to dá mírnou ostrost.
 - **Samotná:** dávej jí asi třetinu množství sladké. Jídlo bude ostré, ale méně barevné. Barvu doplň [[rajcatovy-protlak|rajčatovým protlakem]].
 - **Do pomazánky:** začni malou špetkou na 250 g pomazánky, nech ji pár minut odležet a ochutnej.
 

@@ -1,8 +1,8 @@
 ## Popis
 
-Hovězí kosti jsou kosti z nohou, kloubů a žeber s málo masem nebo žádným. Jsou základ [[hovezi-vyvar|hovězího vývaru]]: dávají mu chuť, tuk a želatinu.
+Hovězí kosti jsou kosti z nohou, kloubů a žeber s málo masem nebo žádným. Jsou základ hovězího vývaru: dávají mu chuť, tuk a želatinu.
 
-Z vývaru je nedělní hovězí polévka s nudlemi a játrovými knedlíčky, polévka s kapáním nebo s [[ryze|rýží]]. Vývarem se podlévá [[hovezi-gulas|guláš]], svíčková, koprovka i rajská, a omáčka z něj má plnější chuť než z vody. Doma se proto vyplatí uvařit vývar z většího hrnce kostí a zamrazit ho po porcích.
+Z vývaru je nedělní hovězí polévka s nudlemi a játrovými knedlíčky, polévka s kapáním nebo s [[ryze|rýží]]. Vývarem se podlévá guláš, svíčková, koprovka i rajská, a omáčka z něj má plnější chuť než z vody. Doma se proto vyplatí uvařit vývar z většího hrnce kostí a zamrazit ho po porcích.
 
 Každý druh kosti dá něco jiného. Morek uvnitř dlouhých kostí dá chuť a tuk. Chrupavky a vazy na kloubech jsou plné kolagenu. Za několik hodin v [[mirny-var|mírném varu]] se kolagen mění na želatinu (viz [[duseni|dušení]]) a vývar dostane plnost. Proto se kosti obvykle míchají.
 
@@ -12,7 +12,7 @@ Každý druh kosti dá něco jiného. Morek uvnitř dlouhých kostí dá chuť a
 - **Kloubní kosti:** konce kostí s kloubem, chrupavkou a vazy. Dají nejvíc želatiny, chuti méně.
 - **Žebra a masité kosti:** kosti, na kterých zůstalo maso. Dají vývaru masovou chuť. Do tmavého vývaru se dobře opékají.
 
-Na vývar podle receptu stačí 1,5 kg kostí na 3 l vody, zhruba napůl morkových a kloubních. Samotné kloubní kosti dají želatinu, maso ale chybí. Pro masovou chuť přidej žebro nebo kus [[hovezi-klizka|kližky]].
+Na běžný hrnec vývaru stačí 1,5 kg kostí na 3 l vody, zhruba napůl morkových a kloubních. Samotné kloubní kosti dají želatinu, maso ale chybí. Pro masovou chuť přidej žebro nebo kus [[hovezi-klizka|kližky]].
 
 ## Jak vybrat
 
@@ -36,13 +36,13 @@ Syrové kosti dej do lednice hned po nákupu. Ulož je na nejnižší polici, v 
 
 Kosti zamraz ještě v den nákupu, nebo je uvař do 1–2 dnů (podle bezpecnostpotravin.cz a USDA FSIS). Při −18 °C jsou bezpečné téměř neomezeně dlouho (podle bezpecnostpotravin.cz). Pro kvalitu je spotřebuj do 3–4 měsíců (podle USDA FSIS). Zmraz je v sáčku, ze kterého vymačkáš vzduch. Na vývar je nemusíš rozmrazovat: dej je do hrnce zmrazené a zalij studenou vodou.
 
-Uvařený vývar ukládej podle [[hovezi-vyvar|receptu]].
+Uvařený vývar rozlij do mělkých nádob a do 2 hodin ho dej do lednice (podle KHS). Vydrží 2 dny (podle bezpecnostpotravin.cz). Po porcích zamražený vydrží zhruba 2–3 měsíce (podle britského úřadu FSA).
 
 ## Jak připravit
 
 ### Světlý vývar: blanšírovat, nebo ne
 
-Blanšírovat znamená kosti krátce povařit a první vodu i s pěnou vylít (po domácku: kosti spaříš a první vodu sliješ). Na [[hovezi-vyvar|vývar]] podle receptu je blanšírovat nemusíš; stačí sbírat pěnu.
+Blanšírovat znamená kosti krátce povařit a první vodu i s pěnou vylít (po domácku: kosti spaříš a první vodu sliješ). Na běžný vývar na polévku je blanšírovat nemusíš; stačí sbírat pěnu.
 
 S první vodou odejde trochu chuti. Proto blanšíruj jen tehdy, když na vzhledu záleží nebo jsou kosti hodně krvavé:
 
@@ -50,7 +50,7 @@ S první vodou odejde trochu chuti. Proto blanšíruj jen tehdy, když na vzhled
 2. Dej je do hrnce, zalij studenou vodou a na vysokém ohni přiveď k varu.
 3. Stáhni oheň na střední a nech je 5 minut vařit. Na hladině se udělá hustá šedá pěna.
 4. Vodu i s pěnou slij. Kosti opláchni a hrnec umyj.
-5. Pokračuj podle [[hovezi-vyvar|receptu]] od prvního kroku.
+5. Kosti zalij čistou studenou vodou a vař vývar jako obvykle: pomalu k varu, sbírej pěnu a pak asi 4 hodiny v [[mirny-var|mírném varu]].
 
 ### Tmavý vývar: opéct kosti v troubě
 
@@ -62,7 +62,7 @@ Doma se vaří hlavně světlý vývar na polévku. Tmavý vývar z opečených 
 4. Hotové kosti jsou tmavě hnědé. Černá místa jsou hořká; ty kusy do vývaru nedávej.
 5. Kosti přendej do hrnce. Tuk z pekáče slij.
 6. Do horkého pekáče nalij trochu horké vody a seškrab vařečkou [[hnednuti-masa|výpek]], jen hnědý; černý výpek nech v pekáči. Přilij ho do hrnce.
-7. Pokračuj podle [[hovezi-vyvar|receptu]] od prvního kroku.
+7. Kosti zalij studenou vodou a vař vývar jako obvykle: pomalu k varu, sbírej pěnu a pak asi 4 hodiny v [[mirny-var|mírném varu]].
 
 ### Zkouška želatiny
 

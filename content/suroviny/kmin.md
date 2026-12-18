@@ -12,7 +12,7 @@ V české kuchyni je kmín jedno ze základních koření, vedle majoránky, [[n
 - celý do kmínové polévky, té nejjednodušší české polévky z vody, tuku, mouky a kmínu,
 - celý v chlebu: běžný konzumní chléb z pekárny bývá kmínový, a kdo peče doma, dává kmín do žitného těsta,
 - celý jako posyp na slané rohlíky se solí, do tvarůžkové pomazánky a do nakládaných tvarůžků,
-- mletý do [[hovezi-gulas|hovězího guláše]], celý nebo mletý do bramborového guláše.
+- mletý do hovězího guláše, celý nebo mletý do bramborového guláše.
 
 ## Druhy
 
@@ -43,7 +43,7 @@ Opražený kmín si do zásoby nedělej. Praž ho těsně před použitím, opra
 Rozhoduje, jestli semínka v hotovém jídle vadí.
 
 - **Celý:** do zelí, na pečeni a kachnu, k bramborám, do kmínové polévky a do chleba. Při delším vaření nebo pečení semínka změknou a v jídle je cítíš jako malé kousky vůně. Do zelí ho dej na začátku vaření, do vody na brambory hned se solí. Na brambory na kmíně dej rozpůlené brambory na pekáč, pokap je trochou tuku a posyp solí a kmínem. Teplotu a čas ti řekne recept; hotové jsou, když vidlička projde do středu největšího kusu bez odporu. Kdo nechce semínka v talíři kmínové polévky, polévku na konci sceď.
-- **Mletý:** do hladkých omáček a [[hovezi-gulas|guláše]]. Celá semínka by tam křupala mezi zuby; mletý kmín se v omáčce ztratí a zůstane jen jeho chuť.
+- **Mletý:** do hladkých omáček a guláše. Celá semínka by tam křupala mezi zuby; mletý kmín se v omáčce ztratí a zůstane jen jeho chuť.
 - **Hrubě drcený:** mezi oběma. Rozdrť celý kmín v hmoždíři nebo pod plochou stranou [[kucharsky-nuz|nože]]. Pustí víc vůně než celý a v jídle ho tolik necítíš. Hodí se na vepřovou pečeni: vetři ho do masa se solí a česnekem.
 
 Mletý kmín chutná silněji než stejný objem celého. Když nahrazuješ celý mletým, dej ho asi o čtvrtinu méně a dolaď ochutnáním.
@@ -80,7 +80,7 @@ Tuk pak voní kmínem a rozvede jeho chuť po celém jídle. Takhle začíná km
 
 ### Mletý kmín na tuku
 
-Mletý kmín je jemný prášek a v horkém tuku se prohřeje celý naráz. Sám v tuku se připálí rychle a pak [[zhorkla-paprika|zhořkne]] podobně jako paprika. Proto ho přidávej s něčím vlhkým a pořád míchej. V [[hovezi-gulas|guláši]] jde do hrnce s [[cesnek|česnekem]] a [[rajcatovy-protlak|protlakem]] a minutu se míchá; [[sladka-paprika|paprika]] přijde až potom, mimo oheň.
+Mletý kmín je jemný prášek a v horkém tuku se prohřeje celý naráz. Sám v tuku se připálí rychle a pak [[zhorkla-paprika|zhořkne]] podobně jako paprika. Proto ho přidávej s něčím vlhkým a pořád míchej. V guláši jde do hrnce s [[cesnek|česnekem]] a [[rajcatovy-protlak|protlakem]] a minutu se míchá; [[sladka-paprika|paprika]] přijde až potom, mimo oheň.
 
 ## Náhrady
 

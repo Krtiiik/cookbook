@@ -2,7 +2,7 @@
 
 Kližka je maso z dolní části hovězí nohy. Přední kližka je z přední nohy pod [[hovezi-plec|plecí]], zadní z nohy pod kýtou. Sval tu pracuje celý život, proto je protkaný šlachami a blánami. Tuku má málo, kolagenu hodně.
 
-Na pánvi zůstane tuhá. Při dlouhém [[duseni|dušení]] v [[mirny-var|mírném varu]] se kolagen mění na želatinu: maso změkne a šťáva zhoustne. Proto je kližka u nás nejčastější maso na [[hovezi-gulas|guláš]]. Dává se i do hovězí polévky a vaří se z ní hovězí ke koprovce nebo k rajské omáčce.
+Na pánvi zůstane tuhá. Při dlouhém [[duseni|dušení]] v [[mirny-var|mírném varu]] se kolagen mění na želatinu: maso změkne a šťáva zhoustne. Proto je kližka u nás nejčastější maso na guláš. Dává se i do hovězí polévky a vaří se z ní hovězí ke koprovce nebo k rajské omáčce.
 
 Jak dlouho:
 
@@ -41,7 +41,7 @@ Nestihneš ho uvařit? Zamraz ho. Při −18 °C je maso bezpečné téměř neo
 - Tuhou lesklou blánu z povrchu odřízni ostrým [[kucharsky-nuz|nožem]]. Šlachy uvnitř nech, ty změknou.
 - Na guláš nakrájej kostky asi 4 cm. Menší se při dlouhém dušení rozpadnou.
 - Maso osuš papírovou utěrkou. Podle receptu ho [[hnednuti-masa|opeč nebo jen zatáhni]] a pak dus.
-- Do polévky dej kus kližky vcelku ke [[hovezi-kosti|kostem]] na [[hovezi-vyvar|vývar]], rovnou na začátku. Vytáhni ho, až jím vidlička projde bez odporu (kolem 2,5–3 hodin), ať se nerozvaří. Kosti dají želatinu, kližka masovou chuť. Uvařené maso nakrájej do polévky, nebo ho podávej s koprovkou či rajskou.
+- Do polévky dej kus kližky vcelku ke [[hovezi-kosti|kostem]] na vývar, rovnou na začátku. Vytáhni ho, až jím vidlička projde bez odporu (kolem 2,5–3 hodin), ať se nerozvaří. Kosti dají želatinu, kližka masovou chuť. Uvařené maso nakrájej do polévky, nebo ho podávej s koprovkou či rajskou.
 - Zůstalo maso po hodinách tuhé? Viz [[tuhe-dusene-maso|proč je dušené maso tuhé]].
 
 ## Náhrady

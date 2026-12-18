@@ -14,7 +14,7 @@ Nejdřív urči, která podoba to je. První se dá zachránit, druhá a třetí
 
 Při [[duseni|dušení]] se kolagen v mase pomalu mění na želatinu a maso měkne. Potřebuje k tomu čas a teplotu těsně pod bodem varu ([[mirny-var|mírný var]]). Většina tuhého masa vznikne tím, že chybí jedno nebo druhé.
 
-- **Málo času.** Nejčastější příčina tuhého a gumového masa. Kostky [[hovezi-klizka|kližky]] v [[hovezi-gulas|guláši]] potřebují 2–2,5 hodiny, větší kus déle. Hodiny jsou jen odhad, rozhoduje vidlička. (→ tuhé a gumové)
+- **Málo času.** Nejčastější příčina tuhého a gumového masa. Kostky [[hovezi-klizka|kližky]] v guláši potřebují 2–2,5 hodiny, větší kus déle. Hodiny jsou jen odhad, rozhoduje vidlička. (→ tuhé a gumové)
 - **Prudký var.** Čím víc to bublá, tím víc se svalová vlákna stáhnou a vytlačí šťávu. Při prudkém varu se to děje mnohem rychleji než při mírném. Pod zavřenou pokličkou se var snadno rozjede, hlavně když po zakrytí nikdo nekontroluje hladinu. (→ měkké, ale suché)
 - **Kus s málo kolagenem (pravá hovězí svíčková, vepřová panenka, kuřecí prsa).** Takový kus nemá co změnit na želatinu, a tak při dlouhém dušení nezměkne, jen vysychá. Delší dušení nepomůže. Rozhoduje kolagen, ne tuk: kližka je libová, ale kolagenu má hodně. Proto se svíčková na smetaně doma často dělá z [[hovezi-plec|kulaté plece]] (falešné svíčkové) nebo z kusu z kýty. Z pravé svíčkové se dělá taky, ale prošpikovaná slaninou a pečená kratší dobu, ne do měkka. (→ tuhé i suché zároveň)
 - **Moc tekutiny.** Doma se maso často zalije vodou, aby bylo „pod vodou“. Když v tekutině plave, chuť z něj přejde do tekutiny a omáčka je řídká a mdlá. Šťavnatější maso od toho nebude: maso tekutinu nenasaje, vlákna ji při vaření naopak vytlačují. (→ řídká, mdlá omáčka)

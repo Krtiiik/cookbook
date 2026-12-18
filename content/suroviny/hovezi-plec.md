@@ -2,7 +2,7 @@
 
 Plec je hovězí maso z lopatky, z horní části přední nohy. V českém dělení patří do přední čtvrti, vedle krku, podplečí a hrudí. Pod ní je přední [[hovezi-klizka|kližka]]. Sval tu pracuje, ale méně než dole v noze. Proto má plec méně šlach než kližka a víc tuku, prorostlého mezi vlákny.
 
-Kolagenu má dost, aby při dlouhém [[duseni|dušení]] změkla, a tuk jí dá chuť. Doma se z ní dělá [[hovezi-gulas|guláš]], dušené hovězí na houbách nebo na rajčatech, svíčková na smetaně z kulaté plece a vařené hovězí ke koprovce nebo k rajské omáčce.
+Kolagenu má dost, aby při dlouhém [[duseni|dušení]] změkla, a tuk jí dá chuť. Doma se z ní dělá guláš, dušené hovězí na houbách nebo na rajčatech, svíčková na smetaně z kulaté plece a vařené hovězí ke koprovce nebo k rajské omáčce.
 
 Jak dlouho:
 
@@ -45,7 +45,7 @@ Nestihneš ho uvařit? Zamraz ho. Při −18 °C je maso bezpečné téměř neo
 - Na guláš nakrájej kostky asi 4 cm. Krájej je stejně velké: menší se rozpadnou dřív, než větší změknou.
 - Kulatou plec na svíčkovou nech vcelku. Kdo chce, prošpikuje ji proužky slaniny, jako pravou svíčkovou.
 - Maso osuš papírovou utěrkou. Podle receptu ho [[hnednuti-masa|opeč nebo jen zatáhni]] a pak dus.
-- Na vařené hovězí dej kus vcelku do hrnce s kořenovou zeleninou a vař v [[mirny-var|mírném varu]], jako [[hovezi-vyvar|vývar]]. Z vody je pak polévka, maso podávej s koprovkou nebo rajskou.
+- Na vařené hovězí dej kus vcelku do hrnce s kořenovou zeleninou a vař v [[mirny-var|mírném varu]], jako vývar. Z vody je pak polévka, maso podávej s koprovkou nebo rajskou.
 - Zůstalo maso po hodinách tuhé? Viz [[tuhe-dusene-maso|proč je dušené maso tuhé]].
 
 ## Náhrady

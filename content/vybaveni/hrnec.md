@@ -31,10 +31,10 @@ Objem na štítku je změřený po okraj. Plný hrnec ale překypí, proto poč�
 | Brambory (1 kg) | 3 l | brambory mají být asi 2 cm pod hladinou (viz [[brambory]]) |
 | Omáčka (svíčková, koprovka, rajská) | hrnec nebo kastrol 2–3 l | zahuštěná omáčka se musí dát míchat ode dna |
 | Polévka | 3 l | na 4 porce polévky je to 1,5–2 l |
-| [[hovezi-gulas|Guláš]], dušené maso | kastrol aspoň 4 l | maso se v něm nejdřív opéká, potřebuje široké dno |
+| Guláš, dušené maso | kastrol aspoň 4 l | maso se v něm nejdřív opéká, potřebuje široké dno |
 | Těstoviny (400 g) | 5 l | na 100 g těstovin asi 1 l vody (viz [[voda]]) |
 | Knedlíky | široký hrnec 5–6 l | 3–4 l vody a válce mají ležet volně (viz [[rozpadle-knedliky|rozpadlé knedlíky]]) |
-| [[hovezi-vyvar|Hovězí vývar]] | aspoň 5 l, na dvojnásobek 10 l | kosti musí být celé pod vodou |
+| Hovězí vývar | aspoň 5 l, na dvojnásobek 10 l | kosti musí být celé pod vodou |
 
 Do začátku stačí čtyři: rendlík 1,5 l, hrnec nebo kastrol 3 l, kastrol 4–5 l a velký hrnec 6–8 l. Hrnec na 10 l a víc se vyplatí, jen když vaříš vývar nebo [[svestky|ovocné knedlíky]] ve velkém.
 

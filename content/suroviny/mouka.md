@@ -104,7 +104,7 @@ Na konci vaření, když už nechceš dělat jíšku, rozmíchej mouku ve studen
 
 Tak se zahušťuje paprikáš a segedín: mouka se rozmíchá ve smetaně a vmíchá do měkkého masa na konci (viz [[sladka-paprika|sladká paprika]]). Proč se smetana nebo mléko v omáčce sráží, viz [[mleko|mléko]].
 
-Omáčka zahuštěná moukou je matnější a hustší než omáčka zahuštěná jen cibulí nebo odpařením. Do [[hovezi-gulas|guláše]] se mouka dává, jen když je cibule málo. S půl kilem cibule na kilo masa ji nepotřebuješ (viz [[karamelizace-cibule|karamelizace]]).
+Omáčka zahuštěná moukou je matnější a hustší než omáčka zahuštěná jen cibulí nebo odpařením. Do guláše se mouka dává, jen když je cibule málo. S půl kilem cibule na kilo masa ji nepotřebuješ (viz [[karamelizace-cibule|karamelizace]]).
 
 ### Když jsou hrudky
 

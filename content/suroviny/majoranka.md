@@ -3,7 +3,7 @@
 Majoránka je bylina s malými šedozelenými lístky a sladkou, kořenitou vůní. V české kuchyni patří k základnímu koření vedle [[kmin|kmínu]], [[nove-koreni|nového koření]] a [[bobkovy-list|bobkového listu]]. Používá se hlavně sušená:
 
 - **polévky:** bramboračka, česnečka, dršťková a houbová polévka z [[hriby|hřibů]] nebo jiných hub,
-- **guláše:** [[hovezi-gulas|hovězí guláš]], bramborový guláš a buřtguláš, dršťkový guláš,
+- **guláše:** hovězí guláš, bramborový guláš a buřtguláš, dršťkový guláš,
 - **syrové těsto a směsi:** těsto na bramboráky (s [[cesnek|česnekem]]), jitrnicová směs,
 - **houbová smaženice:** z čerstvých hub a vajec,
 - **zabijačka:** jitrnice, jelita a prejt. Bez majoránky jitrnice nevoní jako jitrnice.
@@ -34,7 +34,7 @@ Vlastní majoránku usušíš snadno: svaž stonky do malých trsů a pověs je 
 
 Tohle platí pro majoránku a jiné jemné bylinky. Tvrdší sušené bylinky jako tymián nebo rozmarýn snesou i delší vaření a [[bobkovy-list|bobkový list]] jde do hrnce hned na začátku.
 
-- **Přidávej ke konci vaření.** Vůně sušených bylinek je v éterických olejích a ty se dlouhým varem odpaří. Bylinky ale potřebují pár minut v horké tekutině, aby změkly a pustily vůni. Do polévky nebo omáčky je proto dej 10–15 minut před koncem. V [[hovezi-gulas|guláši]] jde 1 lžička sušené majoránky do hrnce 15 minut před koncem.
+- **Přidávej ke konci vaření.** Vůně sušených bylinek je v éterických olejích a ty se dlouhým varem odpaří. Bylinky ale potřebují pár minut v horké tekutině, aby změkly a pustily vůni. Do polévky nebo omáčky je proto dej 10–15 minut před koncem. V guláši jde 1 lžička sušené majoránky do hrnce 15 minut před koncem.
 - **Promni ji mezi dlaněmi.** Těsně předtím, než ji přidáš, rozetři majoránku mezi suchými dlaněmi. Lístky se rozdrolí a pustí vůni. Promni ji kousek nad hrncem nebo vedle něj, ne přímo v páře: na vlhkých dlaních se lístky lepí. Pak ji nasyp do hrnce.
 - **Do hotové polévky:** hodně lidí sype majoránku až do talíře bramboračky. I to jde: vůně je ostřejší a lístky zůstanou tužší. Promni ji i tak mezi prsty.
 - **Do syrové směsi hned.** Do těsta na bramboráky nebo do jitrnicové směsi jde majoránka rovnou se solí a česnekem. Uvnitř směsi se vůně nevyvaří jako v polévce. Na 1 kg brambor na bramboráky dej 2–3 lžičky, podle chuti až 1 lžíci.

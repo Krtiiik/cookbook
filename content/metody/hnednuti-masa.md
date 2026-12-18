@@ -2,7 +2,7 @@
 
 Hnědnutí je krátké opékání masa na horkém tuku, dokud povrch nezhnědne a nevytvoří kůrku. České recepty to píšou jako „maso opeč ze všech stran na sádle“. Tak začíná dušené hovězí, svíčková na smetaně i oháňka.
 
-Tento web rozlišuje dvě slova. **Opéct** znamená hnědou kůrku. **Zatáhnout** znamená, že povrch jen zešedne, bez kůrky, jako u masa do [[hovezi-gulas|guláše]]. V jiných receptech se „zatáhnout“ často píše i pro krátké opečení, takže se řiď tím, jak má maso vypadat.
+Tento web rozlišuje dvě slova. **Opéct** znamená hnědou kůrku. **Zatáhnout** znamená, že povrch jen zešedne, bez kůrky, jako u masa do guláše. V jiných receptech se „zatáhnout“ často píše i pro krátké opečení, takže se řiď tím, jak má maso vypadat.
 
 Na horkém povrchu masa reagují cukry s aminokyselinami z bílkovin. Tomu se říká **Maillardova reakce**. Vznikají stovky nových látek: hnědá barva, vůně pečeného masa a plnější, masová chuť. Stejná reakce dává barvu kůrce chleba nebo praženým oříškům.
 
@@ -18,9 +18,9 @@ Na dně pánve zůstane hnědý povlak: **výpek**. Je to rozpuštěná a zhněd
 
 - **Ano:** před [[duseni|dušením]]: dušené hovězí, svíčková, [[ohanka|oháňka]], [[hovezi-licka|líčka]]. Kůrka a výpek dají omáčce chuť i barvu.
 - **Ano:** přírodní plátky, kotlety a steaky, které se jen opečou a podávají. Mleté maso na omáčku ke špagetám.
-- **Ano:** kosti na tmavý [[hovezi-vyvar|vývar]], opečené v troubě (jak, viz [[hovezi-kosti|hovězí kosti]]).
+- **Ano:** kosti na tmavý vývar, opečené v troubě (jak, viz [[hovezi-kosti|hovězí kosti]]).
 - **Ne:** světlá jídla, kde barva vadí: slepičí polévka, světlý vývar, koprovka a jiné bílé omáčky.
-- **Jen zatáhnout:** když se maso přidává k cibuli a paprice, třeba v [[hovezi-gulas|guláši]] nebo v paprikáši. Viz níže.
+- **Jen zatáhnout:** když se maso přidává k cibuli a paprice, třeba v guláši nebo v paprikáši. Viz níže.
 - **Něco jiného:** řízky. Ty se smaží v obalu a kůrku dá obal, ne maso.
 
 ## Postup
@@ -39,7 +39,7 @@ Na dně pánve zůstane hnědý povlak: **výpek**. Je to rozpuštěná a zhněd
 
 Tady kůrka není cílem. Po dávkách se neopéká a šedé maso není chyba. Chuť a barvu dá cibule a paprika.
 
-Cibule je zlatá a [[sladka-paprika|paprika]] vmíchaná mimo oheň (viz [[hovezi-gulas|guláš]]).
+Cibule je zlatá a [[sladka-paprika|paprika]] vmíchaná mimo oheň.
 
 1. Přidej všechno maso najednou a vmíchej ho do cibule.
 2. Opékej na středním ohni a míchej, aby se paprika nepřipálila.

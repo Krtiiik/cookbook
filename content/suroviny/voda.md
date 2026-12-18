@@ -40,13 +40,13 @@ Teplá voda z bojleru se podle SZÚ za pitnou nepovažuje. Stojí dlouho v nádr
 
 ### Studená na začátek: vývar a brambory
 
-[[hovezi-vyvar|Vývar]] zalij studenou vodou a ohřívej ho pomalu. Bílkoviny z kostí se tak uvolňují postupně a srazí se v pěnu, kterou snadno sebereš. Vývar zůstane čirý. Chuť z kostí přechází do vody už během ohřívání.
+Vývar zalij studenou vodou a ohřívej ho pomalu. Bílkoviny z kostí se tak uvolňují postupně a srazí se v pěnu, kterou snadno sebereš. Vývar zůstane čirý. Chuť z kostí přechází do vody už během ohřívání.
 
 [[brambory|Brambory]] také dej do studené vody: prohřejí se postupně a změknou stejnoměrně. Proč, popisuje jejich stránka.
 
 ### Horká na dolévání
 
-Když v [[hovezi-gulas|guláši]], ve vývaru nebo při [[duseni|dušení]] ubude tekutiny, dolij **horkou** vodu z konvice. Studená by hrnec zchladila a [[mirny-var|mírný var]] by se zastavil. Vaření by se protáhlo, a když pak přidáš oheň, var se snadno rozjede do prudkého. Horká voda mírný var udrží.
+Když v guláši, ve vývaru nebo při [[duseni|dušení]] ubude tekutiny, dolij **horkou** vodu z konvice. Studená by hrnec zchladila a [[mirny-var|mírný var]] by se zastavil. Vaření by se protáhlo, a když pak přidáš oheň, var se snadno rozjede do prudkého. Horká voda mírný var udrží.
 
 Dolévej po troškách, kolik je potřeba, aby maso nebo kosti zůstaly ponořené. Hladinu kontroluj každých 20–30 minut, jak píše recept.
 
@@ -67,6 +67,6 @@ Nerezový hrnec, ve kterém se vaří brambory nebo vývar, odvápníš stejně:
 
 ## Náhrady
 
-- **[[hovezi-vyvar|Vývar]]:** místo vody do polévky, omáčky a na podlévání. Jídlo má plnější chuť. Když se bude dál vařit, vezmi vývar nesolený.
+- **Vývar:** místo vody do polévky, omáčky a na podlévání. Jídlo má plnější chuť. Když se bude dál vařit, vezmi vývar nesolený.
 - **Voda s bujónem:** rychlá náhrada vývaru. Bujón je slaný a často obsahuje celer, někdy i lepek, mléko nebo sóju; čti složení. Sol až po ochutnání.
 - **Pivo nebo víno:** na podlévání pečeně nebo guláše místo části vody. Pivo obsahuje lepek, víno siřičitany.

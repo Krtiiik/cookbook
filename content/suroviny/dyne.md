@@ -97,7 +97,7 @@ Dýni nakrájej na měsíčky nebo kostky asi 2–3 cm, promíchej s 1–2 lží
 
 ### Dýňové pyré
 
-Upečenou nebo uvařenou dýni rozmačkej nebo rozmixuj. Na vaření dej kostky do osolené vody, přiveď k varu, stáhni oheň na středně mírný a vař v mírném varu asi 15 minut, dokud vidlička neprojde bez odporu. Vařenou nech dobře okapat, je vodnatější. Jako příloha: s máslem, solí a muškátovým oříškem, napůl s [[bramborova-kase|bramborovou kaší]]. Na sladko: do koláče, bábovky, palačinek a do lívanců. Pyré z hokkaida je nejhustší.
+Upečenou nebo uvařenou dýni rozmačkej nebo rozmixuj. Na vaření dej kostky do osolené vody, přiveď k varu, stáhni oheň na středně mírný a vař v mírném varu asi 15 minut, dokud vidlička neprojde bez odporu. Vařenou nech dobře okapat, je vodnatější. Jako příloha: s máslem, solí a muškátovým oříškem, napůl s bramborovou kaší. Na sladko: do koláče, bábovky, palačinek a do lívanců. Pyré z hokkaida je nejhustší.
 
 ### Semínka
 

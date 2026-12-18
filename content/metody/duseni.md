@@ -1,6 +1,6 @@
 ## Princip
 
-Dusit doma znamená vařit pod pokličkou v malém množství tekutiny. Tak vzniká dušené maso, [[hovezi-gulas|guláš]], svíčková na smetaně i dušené [[kysane-zeli|zelí]]. Maso se obvykle nejdřív [[hnednuti-masa|opeče]] nebo jen zatáhne, potom se podlije a dusí v [[hrnec|kastrolu]] na plotně nebo v pekáči s víkem v troubě.
+Dusit doma znamená vařit pod pokličkou v malém množství tekutiny. Tak vzniká dušené maso, guláš, svíčková na smetaně i dušené [[kysane-zeli|zelí]]. Maso se obvykle nejdřív [[hnednuti-masa|opeče]] nebo jen zatáhne, potom se podlije a dusí v [[hrnec|kastrolu]] na plotně nebo v pekáči s víkem v troubě.
 
 Pára se sráží na pokličce a stéká zpět, takže hrnec zůstává vlhký. Tekutina má teplotu [[mirny-var|těsně pod bodem varu]]: maso se ohřívá pomalu a rovnoměrně.
 

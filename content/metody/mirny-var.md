@@ -21,7 +21,7 @@ Proč na rozdílu záleží:
 
 ## Kdy ano a kdy ne
 
-- **Ano:** [[hovezi-vyvar|hovězí]] i slepičí vývar, polévky, [[hovezi-gulas|guláš]] a všechno, co se vaří hodiny. Hovězí vývar táhne kolem 4 hodin: chuť z kostí a zeleniny přechází do vody pomalu.
+- **Ano:** hovězí i slepičí vývar, polévky, guláš a všechno, co se vaří hodiny. Hovězí vývar táhne kolem 4 hodin: chuť z kostí a zeleniny přechází do vody pomalu.
 - **Ano:** vařené hovězí ke koprovce nebo rajské omáčce, uzené maso. V mírném varu zůstane maso šťavnaté.
 - **Ano:** polévky zahuštěné [[mouka|jíškou nebo moukou]]. Po zahuštění je nech probublávat aspoň 15 minut, aby nebyla cítit syrová mouka, a míchej ode dna: hustá polévka se snadno připálí.
 - **Ano:** [[duseni|dušení]]. Tekutina pod pokličkou má jen mírně vařit: občas bublinka, nikdy bubliny po celé ploše.

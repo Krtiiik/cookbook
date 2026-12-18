@@ -6,13 +6,13 @@ V české kuchyni patří:
 
 - **do omáček:** svíčková, rajská, omáčka ke zvěřině,
 - **do luštěnin:** čočka na kyselo,
-- **do polévek:** [[hovezi-vyvar|hovězí vývar]], zelňačka, rybí polévka z [[kapr|kapra]], kulajda (někdo ji vaří s bobkovým listem),
-- **k dušenému masu:** zvěřina, hovězí na houbách; do [[hovezi-gulas|guláše]] ho někdo dává, jiný ne,
+- **do polévek:** hovězí vývar, zelňačka, rybí polévka z [[kapr|kapra]], kulajda (někdo ji vaří s bobkovým listem),
+- **k dušenému masu:** zvěřina, hovězí na houbách; do guláše ho někdo dává, jiný ne,
 - **do nálevů:** okurky, utopenci, nakládané houby a marináda na svíčkovou nebo zvěřinu.
 
 Skoro vždycky jde do hrnce spolu s [[nove-koreni|novým kořením]] a celým [[pepr|pepřem]]. Tahle trojice je český základ vývaru a svíčkové.
 
-Bobkový list patří k **aromatům, která jdou do hrnce na začátku dlouhého vaření**. Před podáváním ho vyndáš. Vůně se z tvrdého listu uvolňuje pomalu, proto ho dej do tekutiny brzy: do [[hovezi-vyvar|vývaru]], jakmile sebereš pěnu, do omáčky s podlitím, k masu na [[duseni|dušení]]. Za krátkou dobu odevzdá málo. Jemné bylinky, jako [[majoranka|majoránka]], jdou do hrnce až ke konci.
+Bobkový list patří k **aromatům, která jdou do hrnce na začátku dlouhého vaření**. Před podáváním ho vyndáš. Vůně se z tvrdého listu uvolňuje pomalu, proto ho dej do tekutiny brzy: do vývaru, jakmile sebereš pěnu, do omáčky s podlitím, k masu na [[duseni|dušení]]. Za krátkou dobu odevzdá málo. Jemné bylinky, jako [[majoranka|majoránka]], jdou do hrnce až ke konci.
 
 ## Druhy
 
@@ -40,13 +40,13 @@ Sušený list skladuj jako ostatní celé koření, v uzavřené nádobě, ve tm
 **Kolik dát:**
 
 - **Omáčka nebo dušené maso na 4 porce** (asi 1 litr tekutiny): 1–2 listy.
-- **Velký hrnec vývaru** (kolem 3 litrů vody): 2 listy, jako v [[hovezi-vyvar|hovězím vývaru]].
+- **Velký hrnec vývaru** (kolem 3 litrů vody): 2 listy, třeba do hovězího vývaru.
 
 Víc listů jídlu nepřidá vůni, jen hořkost: chutná pak léčivě, jako sirup proti kašli. Začni s menším počtem. Hrnec, ve kterém se vaří několik hodin, víc listů nepotřebuje, vůně se uvolní za celou dobu.
 
 **Před podáváním ho vyndej.** List se vařením nezměkne. Zůstane tuhý, s ostrými okraji a špičkou, a v ústech se nedá rozkousat. Kdo ho spolkne, může mu uvíznout v jícnu nebo poranit jícen či střevo. Proto listy, které dáváš do hrnce, spočítej a před podáváním jich stejný počet vyndej. Nelámej je na kousky: celý list najdeš snadno, úlomek ne.
 
-- **Do vývaru:** celý, s ostatním celým kořením, jakmile sebereš pěnu a stáhneš oheň. V [[hovezi-vyvar|hovězím vývaru]] se pak vaří všechny 4 hodiny a na konci zůstane v sítu.
+- **Do vývaru:** celý, s ostatním celým kořením, jakmile sebereš pěnu a stáhneš oheň. V hovězím vývaru se pak vaří všechny 4 hodiny a na konci zůstane v sítu.
 - **Do svíčkové, rajské, zelňačky, kulajdy, čočky a k dušenému masu:** přidej ho s první tekutinou nebo k zelenině, kterou zaléváš. Do čočky na kyselo dej 1–2 listy rovnou do vody, ve které se čočka vaří. Před podáváním ho vylov, i když se omáčka mixuje: rozmixovaný list zanechá v omáčce tvrdé úlomky.
 - **Do nálevu a marinády:** celý, do nálevu na okurky a houby i do marinády na zvěřinu nebo svíčkovou.
 - **Hodně koření najednou:** listy, celý pepř a nové koření dej do čajového sítka nebo zavaž do kousku plátýnka. Na konci vytáhneš všechno najednou.

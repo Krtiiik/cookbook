@@ -6,7 +6,7 @@ V české kuchyni je máslo hlavně na chuť:
 
 - chleba s máslem, s pažitkou nebo s ředkvičkami, k snídani i k večeři,
 - vařené brambory s máslem a petrželkou, nové brambory s máslem a [[kopr|koprem]],
-- [[bramborova-kase|bramborová kaše]], kam patří hodně másla,
+- bramborová kaše, kam patří hodně másla,
 - cibulka zpěněná na másle jako základ polévek a světlých omáček,
 - rozpuštěné máslo na [[svestky|ovocné knedlíky]], na květák se [[chleb-a-pecivo|strouhankou]], na [[kapr|kapra]],
 - pečení: bábovka, buchty, vánoční cukroví (linecké, vanilkové rohlíčky).
@@ -58,7 +58,7 @@ Přepuštěné máslo ulož do čisté suché sklenice s víčkem, v lednici. Vo
 - **Opékání masa:** vezmi jiný tuk. Na konci stáhni oheň na střední a přidej kousek másla. Rozpusť ho na pánvi a lžící jím maso přelévej. Dodá chuť a nestihne se připálit.
 - **Vajíčka a smaženice:** rozpusť máslo na středně mírném ohni. Vajíčka přidej, až pěna začne opadat.
 - **Vařené brambory:** sceď je, vrať do hrnce a přidej kousek másla a nasekanou petrželku. Promíchej, ať je každý brambor obalený.
-- **Do kaše:** do [[bramborova-kase|bramborové kaše]] máslo rozpusť v teplém mléce, ne v bramborách. Kaše zůstane teplá a máslo se rozmíchá rovnoměrně.
+- **Do kaše:** do bramborové kaše máslo rozpusť v teplém mléce, ne v bramborách. Kaše zůstane teplá a máslo se rozmíchá rovnoměrně.
 
 ### Na chleba a na pečení
 

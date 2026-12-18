@@ -4,7 +4,7 @@ Rajčatový protlak je rajčatová dřeň bez slupek a semínek, zahuštěná od
 
 Kam patří:
 
-- **[[hovezi-gulas|Guláš]], segedín, paprikáš:** jen trochu, pro barvu a plnost. Do guláše na 4 porce stačí 1 lžíce. Opeče se na hotové cibuli spolu s česnekem a kmínem, než přijde paprika.
+- **Guláš, segedín, paprikáš:** jen trochu, pro barvu a plnost. Do guláše na 4 porce stačí 1 lžíce. Opeče se na hotové cibuli spolu s česnekem a kmínem, než přijde paprika.
 - **Rajská omáčka:** tady je protlak hlavní. Opeče se na tuku, zalije vývarem, zahustí [[mouka|jíškou]], aspoň 15 minut mírně vaří a dochutí cukrem a octem nebo citronem.
 - **Špagety s masem:** protlak se opeče s cibulí a mletým masem a zalije vodou nebo rajčaty z plechovky.
 - **Buřtguláš:** cibule, buřty, paprika a lžíce nebo dvě protlaku.
@@ -46,7 +46,7 @@ Neotevřený protlak drž ve spíži a řiď se datem na obalu.
 
 ## Jak připravit
 
-Protlak krátce opeč v tuku, asi minutu na středním ohni, a pořád míchej. Ztmavne z jasně červené do cihlové a ztratí syrovou, kyselou chuť. Dlouho ho neopékej: obsahuje cukry, a když zčerná, zhořkne. V [[hovezi-gulas|guláši]] jde do hrnce s [[cesnek|česnekem]] a [[kmin|kmínem]], až je cibule hotová; [[sladka-paprika|sladká paprika]] přijde až potom, když hrnec stáhneš z ohně.
+Protlak krátce opeč v tuku, asi minutu na středním ohni, a pořád míchej. Ztmavne z jasně červené do cihlové a ztratí syrovou, kyselou chuť. Dlouho ho neopékej: obsahuje cukry, a když zčerná, zhořkne. V guláši jde do hrnce s [[cesnek|česnekem]] a [[kmin|kmínem]], až je cibule hotová; [[sladka-paprika|sladká paprika]] přijde až potom, když hrnec stáhneš z ohně.
 
 Co se při tom přichytí na dno, je [[hnednuti-masa|výpek]]. Rozpusť ho tekutinou, kterou recept přidává potom.
 

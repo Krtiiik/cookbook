@@ -4,7 +4,7 @@ Mléko je v české kuchyni hlavně kravské. Je to voda s mléčným tukem, bí
 
 Kam patří v české domácí kuchyni:
 
-- [[bramborova-kase|bramborová kaše]]: teplé plnotučné mléko s máslem,
+- bramborová kaše: teplé plnotučné mléko s máslem,
 - krupicová kaše, mléčná rýže a rýžový nákyp (na ně je kulatozrnná [[ryze|rýže]]),
 - palačinky, lívance, kynuté těsto na buchty a vánočku,
 - světlé omáčky zahuštěné [[mouka|jíškou nebo moukou]]: koprovka, bešamel na zapečené těstoviny nebo květák,
@@ -78,7 +78,7 @@ Pomůcky, které se v českých domácnostech drží: **hlídač mléka**, sklen
 
 ### Pro bramborovou kaši
 
-Mléko ohřej v malém hrnci spolu s máslem na mírném ohni, až se máslo rozpustí. Nevař ho. Mírný oheň stačí, protože mléka je jen trochu a nemá se ani přiblížit varu. Teplé mléko kaši nezchladí a máslo se rozmíchá rovnoměrně. Postup je u [[bramborova-kase|bramborové kaše]], víc o másle u [[maslo|másla]].
+Mléko ohřej v malém hrnci spolu s máslem na mírném ohni, až se máslo rozpustí. Nevař ho. Mírný oheň stačí, protože mléka je jen trochu a nemá se ani přiblížit varu. Teplé mléko kaši nezchladí a máslo se rozmíchá rovnoměrně. Víc o másle u [[maslo|másla]].
 
 ### Do kynutého těsta
 

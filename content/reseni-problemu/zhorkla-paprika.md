@@ -1,6 +1,6 @@
 ## Příznak
 
-[[hovezi-gulas|Guláš]], kuřecí paprikáš nebo segedínský guláš je hořký a voní spáleninou. Většinou se to stane v jedné chvíli: na začátku, když se paprika sype na cibuli v tuku. Poznáš to podle tří věcí:
+Guláš, kuřecí paprikáš nebo segedínský guláš je hořký a voní spáleninou. Většinou se to stane v jedné chvíli: na začátku, když se paprika sype na cibuli v tuku. Poznáš to podle tří věcí:
 
 - **Barva.** Paprika v tuku má být jasně červená a tuk oranžově červený. Připálená paprika ztmavne do tmavě hnědé, tuk zhnědne.
 - **Vůně.** Místo sladké, trochu ovocné vůně je cítit ostrý, štiplavý pach spáleniny.
@@ -15,7 +15,7 @@ Mletá [[sladka-paprika|paprika]] je jemný prášek a obsahuje cukry. V horkém
 - **Dlouhá pauza bez tekutiny.** Paprika leží v tuku a nic ji nechladí. Dokud v hrnci není maso, šťáva nebo voda, teplota tuku neklesne.
 - **Paprika v jíšce.** Do gulášové polévky nebo bramborového guláše se paprika někdy přidává do [[mouka|jíšky]]. Mouka se praží několik minut, paprika by vydržela jen pár vteřin. Když je v hrnci od začátku, připálí se dřív, než je jíška hotová. (→ hořká polévka, tmavá jíška)
 - **Málo míchání.** Paprika se usadí na dně a připálí se tam, i když zbytek hrnce vypadá v pořádku.
-- **Připálené dno na konci.** Hustá omáčka s paprikou se při zahušťování přichytí ke dnu. Proto se v [[hovezi-gulas|guláši]] na konci často míchá.
+- **Připálené dno na konci.** Hustá omáčka s paprikou se při zahušťování přichytí ke dnu. Proto se v guláši na konci často míchá.
 - **Hořkost odjinud.** Černý [[hnednuti-masa|výpek]] po opékání masa nebo cibule [[zhorkla-cibule|zčernalá na okrajích]] dají hořkou chuť stejně a vina pak padne na papriku.
 
 **Stará paprika**, třeba otevřená od loňska, hořkost nedá, jen chutná ploše a skoro nevoní; barvu dá, chuť ne. Víc u [[sladka-paprika|sladké papriky]].
@@ -35,5 +35,5 @@ Do hořké omáčky nepřidávej další papriku. Dá barvu, ale hořkost nespra
 
 - **Papriku přidávej mimo oheň.** Stáhni hrnec z ohně (z litinové nebo elektrické plotny ho sundej), papriku vmíchej jen na pár vteřin a hned přidej maso nebo tekutinu. Podrobně: [[sladka-paprika|jak papriku přidávat]].
 - **Do jíšky až nakonec.** Jíšku opraž bez papriky, stáhni hrnec z ohně, vmíchej papriku a hned zalij.
-- **Míchej.** Při zatahování masa v [[hovezi-gulas|guláši]] míchej celou dobu, aby se paprika nepřipálila ke dnu (viz [[hnednuti-masa|jen zatáhnout]]).
+- **Míchej.** Při zatahování masa v guláši míchej celou dobu, aby se paprika nepřipálila ke dnu (viz [[hnednuti-masa|jen zatáhnout]]).
 - **Hlídej dno na konci.** Když omáčku odkrytou zahušťuješ, často míchej a seškrabuj dno. Hustá omáčka se přichytí snáz než řídká.
