@@ -1,11 +1,11 @@
 ---
 title: "Kuře se špenátem a těstovinami"
-summary: "Penne ve smetanové omáčce s tvrdým sýrem, opečenými kuřecími nudličkami a baby špenátem. Na konci trocha citronové kůry."
+summary: "Penne ve smetanové omáčce s tvrdým sýrem, opečenými kuřecími nudličkami a baby špenátem."
 status: draft
 servings: 4
-time_active_min: 40
-time_total_min: 45
-difficulty: easy
+time_active_min: 45
+time_total_min: 60
+difficulty: medium
 cuisine: czech
 groups: [hlavni-jidla, rychla-vecere]
 ingredient_groups:
