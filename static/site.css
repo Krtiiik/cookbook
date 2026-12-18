@@ -278,6 +278,10 @@ a.pill:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--c);
 .status-line.is-draft i { background: transparent; border-style: dashed; border-color: var(--pencil); }
 .rbody { display: grid; grid-template-columns: minmax(0, 370px) minmax(0, 1fr); gap: 48px; margin-top: 44px; align-items: start; }
 .ings { position: sticky; top: 14px; background: var(--card); border: 2.5px solid var(--ink); padding: 16px 18px 10px; box-shadow: 6px 6px 0 var(--cobalt); border-radius: 5px 8px 6px 9px; --c: var(--mustard); }
+/* On a short screen the sticky box must fit the viewport. Only the list scrolls: the title and the scaler stay,
+   and overflow on .ings itself would clip the tape strip above the box. */
+.ings { display: flex; flex-direction: column; max-height: calc(100vh - 34px); max-height: calc(100dvh - 34px); }
+.ings__list { min-height: 0; overflow-y: auto; margin-right: -10px; padding-right: 10px; }
 .ings h2 { font: 400 32px var(--font-hand); margin: 0; }
 .ings h3 { font: 600 20px var(--font-note); color: var(--muted); margin: 8px 0 2px; }
 .ings ul { list-style: none; margin: 0; padding: 0; }
@@ -458,7 +462,7 @@ html:not(.js) .scaler button { display: none; }
 /* ---------- responsive */
 @media (max-width: 980px) {
   .hero, .rtop, .rbody, .xbody { grid-template-columns: minmax(0, 1fr); }
-  .ings { position: relative; top: 0; }
+  .ings { position: relative; top: 0; max-height: none; }
   .grid4, .secs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
@@ -492,7 +496,7 @@ html:not(.js) .scaler button { display: none; }
   .polaroid::before, .polaroid::after, .sticky { display: none; }
   .rtop { grid-template-columns: 200px 1fr; }
   .rbody { grid-template-columns: 300px 1fr; }
-  .ings { position: static; box-shadow: none; }
+  .ings { position: static; box-shadow: none; max-height: none; }
   .ings::before { display: none; }
   .facts { box-shadow: none; }
 }

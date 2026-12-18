@@ -47,6 +47,7 @@
         <input id="serv" class="scaler__servings" type="number" min="1" max="99" data-base="{{ page.servings }}" value="{{ page.servings }}">
         <button type="button" class="scaler__inc" aria-label="Více porcí">+</button>
       </div>
+      <div class="ings__list">
       {% for g in page.ingredient_groups %}
       {% if g.name %}<h3>{{ g.name }}</h3>{% endif %}
       <ul>
@@ -56,6 +57,7 @@
         {% endfor %}
       </ul>
       {% endfor %}
+      </div>
     </aside>
     <div class="prose">
       {{ body|safe }}

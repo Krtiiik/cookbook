@@ -166,7 +166,7 @@ Order as in SPEC.md. Desktop layout:
    - **Facts:** a `dl` grid of 3 columns on a card with a mustard shadow and dashed cell separators. `dt` in Caveat `--accent`, `dd` in body bold.
    - Under the facts: the status line, a mint dot + "otestováno, N úpravy" (or a dashed dot + "netestováno").
 2. **Body:** 2 columns (370px / 1fr).
-   - **Left: Suroviny**, sticky (`top: 14px`). Card, cobalt shadow, mustard tape.
+   - **Left: Suroviny**, sticky (`top: 14px`). Card, cobalt shadow, mustard tape. The box is never taller than the viewport: on a short screen only the ingredient groups (`.ings__list`) scroll; the title and the scaler stay.
      - **Scaler** `.scaler`: label "porce" (Caveat), cobalt −/+ round buttons (44px, ink border), and the `input.scaler__servings` as a pill on paper.
      - **Ingredient groups:** each group name in Caveat `--muted`. Each row is a grid (92px right-aligned bold amount, then the name link and a `, note` in muted).
      - **Basic:** a basic (`zaklady`) gets a small mustard "základ" tag, rotated −2°.
