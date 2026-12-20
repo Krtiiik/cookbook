@@ -132,10 +132,10 @@ class IngredientGroup:
 
 @dataclass
 class RawStep:
-    """One step as the parser reads it, before numbering. key names the step for other steps' needs."""
-    text: str  # Markdown, link markers removed
-    key: str = ""
-    needs: list[str] = field(default_factory=list)  # keys of steps in other tracks this step needs
+    """One step as the parser reads it, before numbering."""
+    text: str  # Markdown, marks removed
+    label: str = ""  # names the step for steps of other tracks that need it
+    needs: list[str] = field(default_factory=list)  # labels of steps in other tracks this step needs
 
 
 @dataclass
@@ -149,17 +149,7 @@ class Step:
     n: int  # 1..N in document order, track after track
     text: str  # Markdown
     track: Track = field(repr=False, compare=False)
-    needs: list[Step] = field(default_factory=list, repr=False, compare=False)  # all, in number order
-
-    @property
-    def shown_needs(self) -> list[Step]:
-        """The latest needed step of each other track: a track runs step by step, so the earlier
-        ones are done by then."""
-        latest: dict[str, Step] = {}
-        for s in self.needs:
-            if s.track.slug not in latest or s.n > latest[s.track.slug].n:
-                latest[s.track.slug] = s
-        return sorted(latest.values(), key=lambda s: s.n)
+    needs: list[Step] = field(default_factory=list, repr=False, compare=False)  # one per other track, by number
 
 
 @dataclass
@@ -708,13 +698,12 @@ def _load_recipe(slug, where, fm, body, root, units, labels, group_slugs, allerg
 
 POSTUP = re.compile(r"^## Postup[ \t]*\n(.*?)(?=^## |\Z)", re.M | re.S)
 
-# TEMPORARY syntax, until the owner agrees the real one; only parse_tracks knows it.
-#   ### Name {track}            starts a track inside ## Postup
-#   1. {#key} text              names a step
-#   1. {needs: a, b} text       needs steps a and b from other tracks
-_TMP_TRACK = re.compile(r"^### (.+?) \{track\}[ \t]*$", re.M)
-_TMP_KEY = re.compile(r"\{#([a-z0-9-]+)\}\s*")
-_TMP_NEEDS = re.compile(r"\{needs:\s*([^}]*)\}\s*")
+# Track syntax inside ## Postup: "### Name" starts a track, a numbered list holds its steps. A step may
+# start with "{label}" (other tracks need it) and "{po a, b}" (it needs those labels), in any order.
+TRACK_HEAD = re.compile(r"^### (.+?)[ \t]*$", re.M)
+STEP_START = re.compile(r"\d+\.[ \t]+")
+MARK = re.compile(r"\{([^{}]*)\}[ \t]*")
+LABEL = re.compile(r"[a-z][a-z0-9-]*")
 
 
 def parse_tracks(body: str, where: str, problems: list[str]) -> tuple[list[RawTrack], tuple[int, int]] | None:
@@ -723,36 +712,73 @@ def parse_tracks(body: str, where: str, problems: list[str]) -> tuple[list[RawTr
     postup = POSTUP.search(body)
     if not postup:
         return None
-    heads = list(_TMP_TRACK.finditer(body, postup.start(1), postup.end(1)))
+    section = postup.group(1)
+    heads = list(TRACK_HEAD.finditer(section))
     if not heads:
+        if MARK.search(section):
+            problems.append(f"{where}: Postup has no ### tracks, so its steps cannot have {{…}} marks")
         return None
-    tracks = []
+    if section[:heads[0].start()].strip():
+        problems.append(f"{where}: Postup has text before the first ### track; every step goes under a track")
+    tracks, n = [], 0
     for i, head in enumerate(heads):
-        end = heads[i + 1].start() if i + 1 < len(heads) else postup.end(1)
+        name = head.group(1).strip()
+        items: list[str] = []
+        for line in section[head.end():heads[i + 1].start() if i + 1 < len(heads) else len(section)].splitlines():
+            if not line.strip():
+                continue
+            if m := STEP_START.match(line):
+                items.append(line[m.end():])
+            elif line[0] in " \t" and items:  # continuation of a long step
+                items[-1] += " " + line
+            else:
+                problems.append(f"{where}: track {name} may hold only one numbered list, not {line.strip()[:40]!r}")
         steps = []
-        for item in re.split(r"^\d+\.\s+", body[head.end():end], flags=re.M)[1:]:
-            text, key, needs = " ".join(item.split()), "", []
-            if m := _TMP_KEY.search(text):
-                key, text = m.group(1), text[:m.start()] + text[m.end():]
-            if m := _TMP_NEEDS.search(text):
-                needs = [k.strip() for k in m.group(1).split(",") if k.strip()]
-                text = text[:m.start()] + text[m.end():]
-            steps.append(RawStep(text.strip(), key, needs))
-        tracks.append(RawTrack(head.group(1).strip(), steps))
-    return tracks, (heads[0].start(), postup.end(1))
+        for item in items:
+            n += 1
+            steps.append(_parse_step(" ".join(item.split()), n, where, problems))
+        tracks.append(RawTrack(name, steps))
+    return tracks, (postup.start(1) + heads[0].start(), postup.end(1))
+
+
+def _parse_step(text: str, n: int, where: str, problems: list[str]) -> RawStep:
+    label, needs, has_po = "", [], False
+    while m := MARK.match(text):
+        mark, text = m.group(1).strip(), text[m.end():]
+        if po := re.fullmatch(r"po\s+(.*)", mark, re.S):
+            if has_po:
+                problems.append(f"{where}: step {n} has two {{po …}} marks; name every needed label in one")
+            has_po = True
+            for name in (x.strip() for x in po.group(1).split(",")):
+                if LABEL.fullmatch(name):
+                    needs.append(name)
+                else:
+                    problems.append(f"{where}: step {n}: {{po …}} names {name!r}, which is not a label")
+        elif LABEL.fullmatch(mark) and mark != "po":
+            if label:
+                problems.append(f"{where}: step {n} has two labels, {label} and {mark}")
+            else:
+                label = mark
+        else:
+            problems.append(f"{where}: step {n}: {{{mark}}} is neither a label (a-z, 0-9, -, starts with "
+                            "a letter) nor {po …}")
+    if MARK.search(text):
+        problems.append(f"{where}: step {n}: a {{…}} mark must stand at the start of the step")
+    return RawStep(text.strip(), label, needs)
 
 
 def make_tracks(raw: list[RawTrack], where: str, problems: list[str]) -> list[Track]:
-    """Number the steps 1..N track after track and resolve each step's needs. A step may need only an
-    earlier step of another track: an earlier step of its own track is done anyway, and a later one
-    would make the written order impossible to cook."""
+    """Number the steps 1..N track after track and resolve each step's needs. A step names only the
+    latest step it needs from each other track: that track runs in order, so its earlier steps are
+    done by then. The links and the track order together must not wait in a circle."""
     tracks: list[Track] = []
-    by_key: dict[str, Step] = {}
+    by_label: dict[str, Step] = {}
     n = 0
     for i, rt in enumerate(raw):
         slug = re.sub(r"[^a-z0-9]+", "-", fold(rt.name)).strip("-") or f"draha-{i + 1}"
-        if any(t.slug == slug for t in tracks):
-            problems.append(f"{where}: two tracks are named {rt.name}")
+        if other := next((t for t in tracks if t.slug == slug), None):
+            problems.append(f"{where}: two tracks are named {rt.name}" if other.name == rt.name else
+                            f"{where}: tracks {other.name} and {rt.name} get the same id {slug}")
             slug = f"{slug}-{i + 1}"
         track = Track(slug, rt.name, TRACK_COLORS[i % len(TRACK_COLORS)])
         if not rt.steps:
@@ -761,30 +787,70 @@ def make_tracks(raw: list[RawTrack], where: str, problems: list[str]) -> list[Tr
             n += 1
             step = Step(n, rs.text, track)
             track.steps.append(step)
-            if rs.key:
-                if rs.key in by_key:
-                    problems.append(f"{where}: two steps are named {rs.key} (steps {by_key[rs.key].n} and {n})")
+            if rs.label:
+                if rs.label in by_label:
+                    problems.append(f"{where}: two steps have the label {rs.label} "
+                                    f"(steps {by_label[rs.label].n} and {n})")
                 else:
-                    by_key[rs.key] = step
+                    by_label[rs.label] = step
         tracks.append(track)
-    steps = iter(s for t in tracks for s in t.steps)
-    for rt in raw:
-        for rs in rt.steps:
-            step = next(steps)
-            for key in rs.needs:
-                target = by_key.get(key)
-                if target is None:
-                    problems.append(f"{where}: step {step.n} needs unknown step {key}")
-                elif target.track is step.track:
-                    problems.append(f"{where}: step {step.n} needs step {target.n} of its own track "
-                                    f"{step.track.name}; the order of the track says that already")
-                elif target.n > step.n:
-                    problems.append(f"{where}: step {step.n} needs the later step {target.n}; "
-                                    "write the needed track first")
-                elif target not in step.needs:
-                    step.needs.append(target)
-            step.needs.sort(key=lambda s: s.n)
+    used: set[str] = set()
+    steps = [s for t in tracks for s in t.steps]
+    for step, rs in zip(steps, (rs for rt in raw for rs in rt.steps)):
+        per_track: dict[str, Step] = {}
+        for label in rs.needs:
+            used.add(label)
+            target = by_label.get(label)
+            if target is None:
+                problems.append(f"{where}: step {step.n} needs unknown label {label}")
+            elif target.track is step.track:
+                problems.append(f"{where}: step {step.n} needs step {target.n} of its own track "
+                                f"{step.track.name}; the order of the track says that already")
+            elif (other := per_track.get(target.track.slug)) and other is not target:
+                first, last = sorted((other, target), key=lambda s: s.n)
+                problems.append(f"{where}: step {step.n} needs steps {first.n} and {last.n} of track "
+                                f"{target.track.name}; write only the latest ({last.n})")
+                per_track[target.track.slug] = last
+            else:
+                per_track[target.track.slug] = target
+        step.needs = sorted(per_track.values(), key=lambda s: s.n)
+    for label, step in by_label.items():
+        if label not in used:
+            problems.append(f"{where}: no step needs label {label} of step {step.n}; remove the label")
+    if cycle := _find_cycle(tracks):
+        problems.append(f"{where}: steps {' → '.join(str(s.n) for s in cycle + cycle[:1])} wait for each "
+                        "other in a circle (the links plus the order of each track)")
     return [t for t in tracks if t.steps]
+
+
+def _find_cycle(tracks: list[Track]) -> list[Step]:
+    """Steps that wait for each other in a circle, or [] when there are none."""
+    after: dict[int, list[Step]] = {s.n: [] for t in tracks for s in t.steps}
+    for t in tracks:
+        for a, b in zip(t.steps, t.steps[1:]):
+            after[a.n].append(b)
+        for s in t.steps:
+            for need in s.needs:
+                after[need.n].append(s)
+    state: dict[int, int] = {}  # 1 on the path, 2 done
+    path: list[Step] = []
+
+    def visit(s: Step) -> list[Step]:
+        state[s.n] = 1
+        path.append(s)
+        for nxt in after[s.n]:
+            if state.get(nxt.n) == 1:
+                return path[path.index(nxt):]
+            if nxt.n not in state and (found := visit(nxt)):
+                return found
+        state[s.n] = 2
+        path.pop()
+        return []
+
+    for s in (s for t in tracks for s in t.steps):
+        if s.n not in state and (found := visit(s)):
+            return found
+    return []
 
 
 def _load_item(raw, where, units, problems) -> Item | None:
@@ -918,12 +984,12 @@ def render_tracks(site: Site, page: Page, root_prefix: str) -> str:
             f'</button></h3><ol class="track__steps" id="{sid}" start="{t.steps[0].n}">')
         for s in t.steps:
             needs = ""
-            if s.shown_needs:
+            if s.needs:
                 icons = "".join(
                     f'<a class="step__need c-{n.track.color}" href="#krok-{n.n}" '
                     f'title="Nejdřív krok {n.n} ({escape(n.track.name)})" '
                     f'aria-label="Nejdřív krok {n.n} ({escape(n.track.name)})">{n.n}</a>'
-                    for n in s.shown_needs)
+                    for n in s.needs)
                 needs = f'<span class="step__needs"><span class="step__needs-w">potřebuje</span>{icons}</span>'
             out.append(
                 f'<li class="step" id="krok-{s.n}"><button type="button" class="step__disc" aria-pressed="false" '
@@ -939,14 +1005,16 @@ def _plain(text: str) -> str:
     return re.sub(r"[*_`]", "", " ".join(LINK.sub(lambda l: l.group(2) or l.group(1), text).split()))
 
 
-def recipe_steps(page: Page) -> list[str]:
-    """Plain text of the numbered steps under '## Postup', for JSON-LD."""
+def recipe_instructions(page: Page) -> list[dict]:
+    """JSON-LD steps: one HowToSection per track, or plain HowToSteps from '## Postup'."""
     if page.tracks:
-        return [_plain(s.text) for t in page.tracks for s in t.steps]
+        return [{"@type": "HowToSection", "name": t.name,
+                 "itemListElement": [{"@type": "HowToStep", "text": _plain(s.text)} for s in t.steps]}
+                for t in page.tracks]
     m = POSTUP.search(page.body_md)
     if not m:
         return []
-    return [_plain(s) for s in re.split(r"^\d+\.\s+", m.group(1), flags=re.M)[1:]]
+    return [{"@type": "HowToStep", "text": _plain(s)} for s in re.split(r"^\d+\.\s+", m.group(1), flags=re.M)[1:]]
 
 
 def recipe_jsonld(site: Site, page: Page) -> str:
@@ -969,7 +1037,7 @@ def recipe_jsonld(site: Site, page: Page) -> str:
         "recipeCuisine": site.label("cuisine", page.cuisine),
         "recipeCategory": [g.title for g in site.groups if g.slug in page.groups and g.kind == "course"],
         "recipeIngredient": ingredients,
-        "recipeInstructions": [{"@type": "HowToStep", "text": s} for s in recipe_steps(page)],
+        "recipeInstructions": recipe_instructions(page),
         "datePublished": page.changes[-1]["date"].isoformat(),
         "dateModified": page.updated.isoformat(),
     }
