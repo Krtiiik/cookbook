@@ -1,4 +1,4 @@
-/* Krtkova Kuchařka: theme, search, link previews, recipe filters, serving scaler,
+/* Krtkova Kuchařka: theme, search, link previews, recipe filters, serving scaler, step tracks,
    unit converter and season calendar. Data comes from index.js (window.SITE_INDEX). */
 (function () {
   'use strict';
@@ -375,6 +375,48 @@
     $('.scaler__dec', scaler).addEventListener('click', function () { set(+input.value - 1); });
     $('.scaler__inc', scaler).addEventListener('click', function () { set(+input.value + 1); });
     input.addEventListener('input', update);
+  })();
+
+  /* ---------- step tracks: fold a track, mark a step done (kept only while the page is open) */
+  (function () {
+    var tracks = $$('.track');
+    if (!tracks.length) return;
+    function setOpen(track, open) {
+      $('.track__head', track).setAttribute('aria-expanded', open ? 'true' : 'false');
+      $('.track__steps', track).hidden = !open;
+      track.classList.toggle('is-closed', !open);
+    }
+    tracks.forEach(function (track) {
+      $('.track__head', track).addEventListener('click', function () {
+        setOpen(track, track.classList.contains('is-closed'));
+      });
+    });
+    // A link to a step in a folded track opens the track first, so the browser can scroll to it.
+    function reveal(hash) {
+      var step = hash && hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+      var track = step && step.closest('.track');
+      if (track && track.classList.contains('is-closed')) setOpen(track, true);
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a.step__need');
+      if (a) reveal(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { reveal(location.hash); });
+    reveal(location.hash);
+    $$('.step__disc').forEach(function (disc) {
+      var step = disc.closest('.step');
+      disc.addEventListener('click', function () {
+        var done = disc.getAttribute('aria-pressed') !== 'true';
+        disc.setAttribute('aria-pressed', done ? 'true' : 'false');
+        step.classList.toggle('is-done', done);
+        $$('a.step__need[href="#' + step.id + '"]').forEach(function (a) {
+          a.classList.toggle('is-done', done);
+          var label = a.getAttribute('aria-label').replace(/ \(hotovo\)$/, '') + (done ? ' (hotovo)' : '');
+          a.setAttribute('aria-label', label);
+          a.title = label;
+        });
+      });
+    });
   })();
 
   /* ---------- unit converter */

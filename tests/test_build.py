@@ -248,6 +248,148 @@ def test_recipe_jsonld_lists_steps_and_ingredients(site_root):
     assert data["totalTime"] == "PT40M"
 
 
+# ---------------------------------------------------------------- step tracks
+
+# (track name, [(key, needs, Markdown text)]): Příprava 1-2, Vaření 3-5
+TRACKS = [
+    ("Příprava", [("cibule", [], "Nakrájej cibuli."), ("maso", [], "Nakrájej maso.")]),
+    ("Vaření", [("", ["cibule"], "Osmahni cibuli."), ("", ["cibule", "maso"], "Přidej maso a [[duseni]]."),
+                ("", [], "Osol.")]),
+]
+
+
+def tracks_postup(tracks) -> str:
+    """A Postup section written in the track syntax; the only place the tests know that syntax."""
+    lines = []
+    for name, steps in tracks:
+        lines += ["", f"### {name} {{track}}", ""]
+        for key, needs, text in steps:
+            marks = (f"{{#{key}}} " if key else "") + (f"{{needs: {', '.join(needs)}}} " if needs else "")
+            lines.append(f"1. {marks}{text}")
+    return "## Postup\n" + "\n".join(lines) + "\n"
+
+
+def add_track_recipe(root, tracks=TRACKS, intro=""):
+    add_recipe(root)
+    path = root / "content/recepty/polevka.md"
+    text = path.read_text(encoding="utf-8")
+    start, end = text.index("## Postup"), text.index("## Poznámky")
+    postup = tracks_postup(tracks).replace("## Postup\n", f"## Postup\n\n{intro}\n" if intro else "## Postup\n")
+    path.write_text(text[:start] + postup + "\n" + text[end:], encoding="utf-8")
+
+
+def raw(tracks):
+    return [build.RawTrack(name, [build.RawStep(text, key, needs) for key, needs, text in steps])
+            for name, steps in tracks]
+
+
+def test_steps_are_numbered_track_after_track():
+    tracks = build.make_tracks(raw(TRACKS), "r", [])
+    assert [(t.name, [s.n for s in t.steps]) for t in tracks] == [("Příprava", [1, 2]), ("Vaření", [3, 4, 5])]
+    assert [t.color for t in tracks] == ["mint", "cobalt"]
+    assert [t.range for t in tracks] == ["1–2", "3–5"]
+
+
+def test_track_colours_are_mint_cobalt_tomato_then_mustard():
+    four = [(f"Dráha {i}", [("", [], "Krok.")]) for i in range(5)]
+    assert [t.color for t in build.make_tracks(raw(four), "r", [])] == ["mint", "cobalt", "tomato", "mustard", "mint"]
+
+
+def test_a_step_shows_only_the_latest_needed_step_of_each_track():
+    tracks = build.make_tracks(raw(TRACKS), "r", [])
+    step4 = tracks[1].steps[1]
+    assert [s.n for s in step4.needs] == [1, 2]
+    assert [s.n for s in step4.shown_needs] == [2]
+
+
+@pytest.mark.parametrize("first, second, message", [
+    ([], ["ghost"], "step 2 needs unknown step ghost"),
+    ([], ["salt"], "step 2 needs step 3 of its own track Vaření"),
+    (["later"], [], "step 1 needs the later step 2"),
+])
+def test_bad_step_links_fail(first, second, message):
+    # Příprava: step 1; Vaření: steps 2 (key "later") and 3 (key "salt")
+    tracks = [("Příprava", [("", first, "A.")]), ("Vaření", [("later", second, "B."), ("salt", [], "C.")])]
+    found: list[str] = []
+    build.make_tracks(raw(tracks), "r", found)
+    assert any(message in p for p in found), found
+
+
+def test_duplicate_step_keys_and_empty_tracks_fail():
+    found: list[str] = []
+    build.make_tracks(raw([("A", [("x", [], "1."), ("x", [], "2.")]), ("B", [])]), "r", found)
+    assert any("two steps are named x" in p for p in found)
+    assert any("track B has no steps" in p for p in found)
+
+
+def test_bad_step_links_fail_the_build(site_root):
+    add_track_recipe(site_root, [("A", [("", ["ghost"], "Krok.")])])
+    assert "content/recepty/polevka.md: step 1 needs unknown step ghost" in problems(site_root)
+
+
+def test_recipe_without_tracks_renders_as_before(site_root):
+    add_recipe(site_root)
+    site = build.load_site(site_root)
+    assert site.pages["polevka"].tracks == []
+    html = build.render_body(site, site.pages["polevka"], "../")
+    assert 'class="tracks"' not in html and '<ol class="steps">' in html
+
+
+def test_tracks_render_as_foldable_sections(site_root):
+    add_track_recipe(site_root, intro="Vývar uvař předem.")
+    site = build.load_site(site_root)
+    html = build.render_body(site, site.pages["polevka"], "../")
+    assert '<p>Vývar uvař předem.</p>\n<div class="tracks">' in html
+    assert 'class="steps"' not in html
+    assert html.count('<section class="track ') == 2
+    assert '<section class="track c-cobalt" aria-labelledby="draha-vareni-h">' in html
+    assert ('<button type="button" class="track__head" id="draha-vareni-h" aria-expanded="true" '
+            'aria-controls="draha-vareni">') in html
+    assert '<span class="track__meta">kroky 3–5</span>' in html
+    assert '<ol class="track__steps" id="draha-vareni" start="3">' in html
+    assert re.search(r'<li class="step" id="krok-5"><button type="button" class="step__disc" '
+                     r'aria-pressed="false" aria-label="Krok 5 hotový"><svg class="step__tick"[^>]*>.*?</svg>'
+                     r'<span class="step__num">5</span></button>', html)
+    # the following sections still get their hooks
+    assert '<p class="handnote">Poznámka.</p>' in html
+
+
+def test_a_step_needs_label_links_the_latest_needed_steps(site_root):
+    add_track_recipe(site_root)
+    site = build.load_site(site_root)
+    html = build.render_body(site, site.pages["polevka"], "../")
+    step4 = re.search(r'<li class="step" id="krok-4">.*?</li>', html).group(0)
+    assert ('<span class="step__needs"><span class="step__needs-w">potřebuje</span>'
+            '<a class="step__need c-mint" href="#krok-2" title="Nejdřív krok 2 (Příprava)" '
+            'aria-label="Nejdřív krok 2 (Příprava)">2</a></span>Přidej maso a '
+            '<a class="site-link is-written" data-slug="duseni" href="../metody/duseni.html">dušení</a>.') in step4
+    assert "step__needs" not in re.search(r'<li class="step" id="krok-5">.*?</li>', html).group(0)
+
+
+def test_step_links_count_as_page_links_and_jsonld_lists_steps_in_order(site_root):
+    add_track_recipe(site_root)
+    site = build.load_site(site_root)
+    page = site.pages["polevka"]
+    assert page.links == ["duseni"]
+    data = json.loads(build.recipe_jsonld(site, page))
+    assert [s["text"] for s in data["recipeInstructions"]] == [
+        "Nakrájej cibuli.", "Nakrájej maso.", "Osmahni cibuli.", "Přidej maso a duseni.", "Osol."]
+
+
+def test_track_page_has_fold_and_done_behaviour_and_prints_open(site_root, tmp_path):
+    add_track_recipe(site_root)
+    out = render(site_root, tmp_path)
+    assert 'id="krok-1"' in (out / "recepty" / "polevka.html").read_text(encoding="utf-8")
+    js = (ROOT / "static" / "site.js").read_text(encoding="utf-8")
+    css = (ROOT / "static" / "site.css").read_text(encoding="utf-8")
+    assert "$('.track__steps', track).hidden = !open" in js
+    assert "disc.setAttribute('aria-pressed'" in js and "a.classList.toggle('is-done', done)" in js
+    assert ".step__disc[aria-pressed=\"true\"], .step__need.is-done { background: var(--card); color: var(--cl);" in css
+    print_css = css[css.index("@media print"):]
+    assert ".track__steps[hidden] { display: block !important; }" in print_css
+    assert ".track__chev, .step__tick { display: none !important; }" in print_css
+
+
 def test_tested_recipe_gets_resized_photos(site_root, tmp_path):
     add_recipe(site_root, status="tested")
     Image.new("RGB", (2000, 1333), "red").save(site_root / "photos.webp")

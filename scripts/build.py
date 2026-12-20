@@ -29,6 +29,7 @@ import re
 import shutil
 import sys
 from dataclasses import dataclass, field
+from html import escape
 from pathlib import Path
 
 import markdown
@@ -65,6 +66,7 @@ DIETS = ("vegetarian", "vegan")
 MONTHS = ["leden", "únor", "březen", "duben", "květen", "červen", "červenec", "srpen", "září",
           "říjen", "listopad", "prosinec"]
 MONTHS_SHORT = ["led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"]
+TRACK_COLORS = ("mint", "cobalt", "tomato", "mustard")  # step tracks in order; a 5th track repeats mint
 H2_COLORS = {"Postup": "tomato", "Proč to funguje": "mint", "Varianty a náhrady": "mustard",
              "Skladování a ohřev": "cobalt", "Poznámky": "tomato"}
 
@@ -129,6 +131,51 @@ class IngredientGroup:
 
 
 @dataclass
+class RawStep:
+    """One step as the parser reads it, before numbering. key names the step for other steps' needs."""
+    text: str  # Markdown, link markers removed
+    key: str = ""
+    needs: list[str] = field(default_factory=list)  # keys of steps in other tracks this step needs
+
+
+@dataclass
+class RawTrack:
+    name: str
+    steps: list[RawStep]
+
+
+@dataclass
+class Step:
+    n: int  # 1..N in document order, track after track
+    text: str  # Markdown
+    track: Track = field(repr=False, compare=False)
+    needs: list[Step] = field(default_factory=list, repr=False, compare=False)  # all, in number order
+
+    @property
+    def shown_needs(self) -> list[Step]:
+        """The latest needed step of each other track: a track runs step by step, so the earlier
+        ones are done by then."""
+        latest: dict[str, Step] = {}
+        for s in self.needs:
+            if s.track.slug not in latest or s.n > latest[s.track.slug].n:
+                latest[s.track.slug] = s
+        return sorted(latest.values(), key=lambda s: s.n)
+
+
+@dataclass
+class Track:
+    slug: str  # for element ids
+    name: str
+    color: str
+    steps: list[Step] = field(default_factory=list)
+
+    @property
+    def range(self) -> str:
+        first, last = self.steps[0].n, self.steps[-1].n
+        return str(first) if first == last else f"{first}–{last}"
+
+
+@dataclass
 class Page:
     kind: str  # "recipe" or "explainer"
     slug: str
@@ -161,6 +208,8 @@ class Page:
     photo_source: Path | None = None
     photo: dict | None = None  # width -> URL, filled when rendering
     jsonld: str = ""
+    tracks: list[Track] = field(default_factory=list)  # empty: Postup is one plain numbered list
+    tracks_span: tuple[int, int] = (0, 0)  # where the tracks are written in body_md
 
     @property
     def status(self) -> str:
@@ -640,6 +689,11 @@ def _load_recipe(slug, where, fm, body, root, units, labels, group_slugs, allerg
     if fm["status"] == "tested" and photo is None:
         problems.append(f"{where}: a tested recipe needs a photo photos/{slug}.webp "
                         "(run scripts/import_photo.py)")
+    tracks, span = [], (0, 0)
+    parsed = parse_tracks(body, where, problems)
+    if parsed:
+        raw, span = parsed
+        tracks = make_tracks(raw, where, problems)
     # A recipe with problems still joins the site, so its links and ingredients are checked too;
     # the build fails at the end anyway.
     return Page(
@@ -648,7 +702,89 @@ def _load_recipe(slug, where, fm, body, root, units, labels, group_slugs, allerg
         time_total_min=fm["time_total_min"], difficulty=fm["difficulty"], cuisine=fm["cuisine"],
         season=season, groups=groups, ingredient_groups=ingredient_groups, changes=changes,
         allergens_override=fm.get("allergens"), diet_override=fm.get("diet"), photo_source=photo,
+        tracks=tracks, tracks_span=span,
     )
+
+
+POSTUP = re.compile(r"^## Postup[ \t]*\n(.*?)(?=^## |\Z)", re.M | re.S)
+
+# TEMPORARY syntax, until the owner agrees the real one; only parse_tracks knows it.
+#   ### Name {track}            starts a track inside ## Postup
+#   1. {#key} text              names a step
+#   1. {needs: a, b} text       needs steps a and b from other tracks
+_TMP_TRACK = re.compile(r"^### (.+?) \{track\}[ \t]*$", re.M)
+_TMP_KEY = re.compile(r"\{#([a-z0-9-]+)\}\s*")
+_TMP_NEEDS = re.compile(r"\{needs:\s*([^}]*)\}\s*")
+
+
+def parse_tracks(body: str, where: str, problems: list[str]) -> tuple[list[RawTrack], tuple[int, int]] | None:
+    """The step tracks of a recipe body and the span of body they are written in, or None when the
+    recipe has no tracks. The only function that knows the track syntax."""
+    postup = POSTUP.search(body)
+    if not postup:
+        return None
+    heads = list(_TMP_TRACK.finditer(body, postup.start(1), postup.end(1)))
+    if not heads:
+        return None
+    tracks = []
+    for i, head in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else postup.end(1)
+        steps = []
+        for item in re.split(r"^\d+\.\s+", body[head.end():end], flags=re.M)[1:]:
+            text, key, needs = " ".join(item.split()), "", []
+            if m := _TMP_KEY.search(text):
+                key, text = m.group(1), text[:m.start()] + text[m.end():]
+            if m := _TMP_NEEDS.search(text):
+                needs = [k.strip() for k in m.group(1).split(",") if k.strip()]
+                text = text[:m.start()] + text[m.end():]
+            steps.append(RawStep(text.strip(), key, needs))
+        tracks.append(RawTrack(head.group(1).strip(), steps))
+    return tracks, (heads[0].start(), postup.end(1))
+
+
+def make_tracks(raw: list[RawTrack], where: str, problems: list[str]) -> list[Track]:
+    """Number the steps 1..N track after track and resolve each step's needs. A step may need only an
+    earlier step of another track: an earlier step of its own track is done anyway, and a later one
+    would make the written order impossible to cook."""
+    tracks: list[Track] = []
+    by_key: dict[str, Step] = {}
+    n = 0
+    for i, rt in enumerate(raw):
+        slug = re.sub(r"[^a-z0-9]+", "-", fold(rt.name)).strip("-") or f"draha-{i + 1}"
+        if any(t.slug == slug for t in tracks):
+            problems.append(f"{where}: two tracks are named {rt.name}")
+            slug = f"{slug}-{i + 1}"
+        track = Track(slug, rt.name, TRACK_COLORS[i % len(TRACK_COLORS)])
+        if not rt.steps:
+            problems.append(f"{where}: track {rt.name} has no steps")
+        for rs in rt.steps:
+            n += 1
+            step = Step(n, rs.text, track)
+            track.steps.append(step)
+            if rs.key:
+                if rs.key in by_key:
+                    problems.append(f"{where}: two steps are named {rs.key} (steps {by_key[rs.key].n} and {n})")
+                else:
+                    by_key[rs.key] = step
+        tracks.append(track)
+    steps = iter(s for t in tracks for s in t.steps)
+    for rt in raw:
+        for rs in rt.steps:
+            step = next(steps)
+            for key in rs.needs:
+                target = by_key.get(key)
+                if target is None:
+                    problems.append(f"{where}: step {step.n} needs unknown step {key}")
+                elif target.track is step.track:
+                    problems.append(f"{where}: step {step.n} needs step {target.n} of its own track "
+                                    f"{step.track.name}; the order of the track says that already")
+                elif target.n > step.n:
+                    problems.append(f"{where}: step {step.n} needs the later step {target.n}; "
+                                    "write the needed track first")
+                elif target not in step.needs:
+                    step.needs.append(target)
+            step.needs.sort(key=lambda s: s.n)
+    return [t for t in tracks if t.steps]
 
 
 def _load_item(raw, where, units, problems) -> Item | None:
@@ -727,8 +863,14 @@ def _link_html(site: Site, root_prefix: str):
 
 def render_body(site: Site, page: Page, root_prefix: str) -> str:
     """Markdown to HTML, with [[links]] resolved and the hooks the design styles."""
-    html = markdown.markdown(LINK.sub(_link_html(site, root_prefix), page.body_md),
+    source = page.body_md
+    if page.tracks:
+        start, end = page.tracks_span
+        source = f"{source[:start]}\n\n{TRACKS_TOKEN}\n\n{source[end:]}"
+    html = markdown.markdown(LINK.sub(_link_html(site, root_prefix), source),
                              extensions=["tables", "sane_lists"])
+    if page.tracks:
+        html = html.replace(f"<p>{TRACKS_TOKEN}</p>", render_tracks(site, page, root_prefix))
     colors = iter(COLORS * 10)
 
     def h2(m: re.Match) -> str:
@@ -738,22 +880,73 @@ def render_body(site: Site, page: Page, root_prefix: str) -> str:
     html = re.sub(r"<h2>(.*?)</h2>", h2, html)
     html = html.replace("<table>", '<div class="tablebox"><table>').replace("</table>", "</table></div>")
     if page.kind == "recipe":
-        html = re.sub(r'(<h2 class="c-\w+">Postup</h2>(?:(?!<h2|<ol>).)*)<ol>', r'\1<ol class="steps">',
-                      html, flags=re.S)
+        if not page.tracks:
+            html = re.sub(r'(<h2 class="c-\w+">Postup</h2>(?:(?!<h2|<ol>).)*)<ol>', r'\1<ol class="steps">',
+                          html, flags=re.S)
         html = re.sub(r'(<h2 class="c-\w+">Poznámky</h2>)(.*?)(?=<h2|\Z)',
                       lambda m: m.group(1) + m.group(2).replace("<p>", '<p class="handnote">'),
                       html, flags=re.S)
     return html
 
 
+TRACKS_TOKEN = "KKSTEPTRACKS"
+CHEVRON = ('<svg class="track__chev" width="22" height="22" viewBox="0 0 24 24" fill="none" '
+           'stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" '
+           'aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>')
+TICK = ('<svg class="step__tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" '
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5L20 6.5"/></svg>')
+
+
+def _inline_md(text: str) -> str:
+    """Markdown of one step without the paragraph around it."""
+    html = markdown.markdown(text).strip()
+    return html[3:-4] if html.startswith("<p>") and html.endswith("</p>") and html.count("<p>") == 1 else html
+
+
+def render_tracks(site: Site, page: Page, root_prefix: str) -> str:
+    """Postup as one foldable section per track, steps numbered on through the sections."""
+    link = _link_html(site, root_prefix)
+    out = ['<div class="tracks">']
+    for t in page.tracks:
+        sid = f"draha-{t.slug}"
+        out.append(
+            f'<section class="track c-{t.color}" aria-labelledby="{sid}-h">'
+            f'<h3 class="track__h"><button type="button" class="track__head" id="{sid}-h" aria-expanded="true" '
+            f'aria-controls="{sid}"><span class="track__dot" aria-hidden="true"></span>'
+            f'<span class="track__name">{escape(t.name)}</span>'
+            f'<span class="track__meta">{"krok" if len(t.steps) == 1 else "kroky"} {t.range}</span>{CHEVRON}'
+            f'</button></h3><ol class="track__steps" id="{sid}" start="{t.steps[0].n}">')
+        for s in t.steps:
+            needs = ""
+            if s.shown_needs:
+                icons = "".join(
+                    f'<a class="step__need c-{n.track.color}" href="#krok-{n.n}" '
+                    f'title="Nejdřív krok {n.n} ({escape(n.track.name)})" '
+                    f'aria-label="Nejdřív krok {n.n} ({escape(n.track.name)})">{n.n}</a>'
+                    for n in s.shown_needs)
+                needs = f'<span class="step__needs"><span class="step__needs-w">potřebuje</span>{icons}</span>'
+            out.append(
+                f'<li class="step" id="krok-{s.n}"><button type="button" class="step__disc" aria-pressed="false" '
+                f'aria-label="Krok {s.n} hotový">{TICK}<span class="step__num">{s.n}</span></button>'
+                f'<div class="step__body"><span class="sr">Krok {s.n}. </span>{needs}'
+                f'{_inline_md(LINK.sub(link, s.text))}</div></li>')
+        out.append("</ol></section>")
+    out.append("</div>")
+    return "\n".join(out)
+
+
+def _plain(text: str) -> str:
+    return re.sub(r"[*_`]", "", " ".join(LINK.sub(lambda l: l.group(2) or l.group(1), text).split()))
+
+
 def recipe_steps(page: Page) -> list[str]:
     """Plain text of the numbered steps under '## Postup', for JSON-LD."""
-    m = re.search(r"^## Postup\s*$(.*?)(?=^## |\Z)", page.body_md, flags=re.M | re.S)
+    if page.tracks:
+        return [_plain(s.text) for t in page.tracks for s in t.steps]
+    m = POSTUP.search(page.body_md)
     if not m:
         return []
-    text = LINK.sub(lambda l: l.group(2) or l.group(1), m.group(1))
-    steps = re.split(r"^\d+\.\s+", text, flags=re.M)[1:]
-    return [re.sub(r"[*_`]", "", " ".join(s.split())) for s in steps]
+    return [_plain(s) for s in re.split(r"^\d+\.\s+", m.group(1), flags=re.M)[1:]]
 
 
 def recipe_jsonld(site: Site, page: Page) -> str:
