@@ -7,6 +7,7 @@
 - { slug: salaty, kind: course, title: Saláty, color: mint }
 - { slug: omacky, kind: course, title: Omáčky, color: tomato }
 - { slug: moucniky, kind: course, title: Moučníky, color: cobalt }
+- { slug: sendvice, kind: course, title: Sendviče, color: mustard }
 - { slug: rychla-vecere, kind: occasion, title: Rychlá večeře, color: cobalt }
 - { slug: vanoce, kind: occasion, title: Vánoce, color: tomato }
 - { slug: zimni, kind: occasion, title: Zimní, color: cobalt }

@@ -8,6 +8,7 @@ cuisine:
   italian: italská
   french: francouzská
   asian: asijská
+  american: americká
 categories:
   # suroviny
   vegetables: zelenina
