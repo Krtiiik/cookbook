@@ -34,40 +34,35 @@ changes:
 ---
 ## Postup
 
-1. Do [[hrnec|hrnce]] na 5 l napusť studenou vodu na těstoviny, ale nepřeplň ho, ať při varu nepřeteče. Přikryj ho pokličkou a postav ho na vysoký oheň. Než začne vřít, připravíš maso a zeleninu.
-2. Kuřecí prsa neoplachuj, voda by roznesla bakterie po dřezu a lince (podle SZÚ). Jen je osuš papírovou utěrkou.
-3. Nakrájej je [[kucharsky-nuz|nožem]] napříč vlákny na nudličky asi 1 cm široké a 5–6 cm dlouhé (víc u [[kureci-prsa|kuřecích prsou]]).
-4. Umyj si ruce mýdlem (podle BfR) a umyj i prkénko a nůž, které se masa dotkly.
-5. Cibuli nakrájej nadrobno a česnek prolisuj nebo nasekej.
-6. Baby špenát ze sáčku bývá umytý, podívej se na obal. Jiný opláchni ve studené vodě a osuš.
-7. Sýr do omáčky nastrouhej na jemné straně struhadla a nech ho ležet na lince, ať není studený z lednice. Sýr ke stolu nastrouhej až při podávání.
-8. Vezmi hlubokou [[panev|pánev]] o průměru 30–32 cm nebo široký [[hrnec|kastrol]] asi na 4 l. Hotové jídlo váží asi 2 kg, do menší pánve se s těstovinami nevejde.
-9. Rozehřej v ní olej na středně vysokém ohni, až se leskne a lehce tetelí.
-10. Nudličky osol těsně před opékáním.
-11. Polovinu z nich polož do pánve s mezerami a asi 2 minuty s nimi nehýbej.
-12. Obracej je a opékej celkem 4–5 minut, až jsou ze všech stran zlaté ([[hnednuti-masa|hnědnutí masa]]). Uvnitř ještě nemusí být hotové.
-13. Vyndej je na čistý talíř a stejně opeč druhou dávku.
-14. Stáhni oheň na mírný, asi 30 sekund počkej, ať pánev trochu zchladne, a přidej máslo.
-15. Přidej cibuli a [[zpoceni-zeleniny|zpoť ji]]. Míchej každou minutu nebo dvě a vařečkou přitom uvolňuj výpek ze dna.
-16. Jakmile voda na těstoviny vře, osol ji ([[sul|sůl]]) a nech ji pod pokličkou vřít dál.
-17. Po 7–8 minutách od vložení cibule do pánve má být cibule průsvitná a měkká, ale ne hnědá. Zkus kousek rozmáčknout vařečkou o okraj pánve: měkká cibule se rozmáčkne bez odporu.
-18. Až voda prudce vře (jinak chvíli počkej), nasyp do ní těstoviny a vař je bez pokličky o 1–2 minuty kratší, než píše obal ([[vareni-testovin|vaření těstovin]]).
-19. První 2–3 minuty je míchej ode dna, ať se nepřilepí.
-20. Hned po nasypání těstovin přidej do pánve k cibuli česnek a míchej ho 1–2 minuty; mezi tím zamíchej i těstoviny, jen do vůně. Připálený [[cesnek|česnek]] zhořkne.
-21. Oheň nech na mírném a smetanu vlévej pomalu, za stálého míchání.
-22. Prohřej ji asi 2 minuty, až se u okraje objeví první drobné bublinky. Dál ji nevař: smetana na vaření se v omáčce bez mouky při varu může srazit (víc u [[smetana|smetany]]).
-23. Stáhni oheň na nejnižší stupeň. Omáčka na něm jen zůstane horká a počká, než se těstoviny dovaří.
-24. Až jsou těstoviny al dente (ochutnej jednu), naber z hrnce hrnkem, který snese horké, asi 250 ml vody z těstovin a dej ji stranou.
-25. Těstoviny vylij přes cedník do dřezu, odvrať obličej od páry (viz [[sitko|cedník]]). Neproplachuj je.
-26. Omáčku vrať na mírný oheň. Přidej do ní kuře i se šťávou z talíře, hned po něm těstoviny a 2–3 lžíce vody z těstovin.
-27. Míchej asi 2 minuty, až omáčka těstoviny obalí.
-28. Vsyp špenát po hrstech a míchej dál na ohni, až listy zvadnou, asi 1–2 minuty (víc u [[spenat|špenátu]]). Kuře je tak v omáčce na ohni asi 3–4 minuty, až má uprostřed 75 °C. Delším vařením by vyschlo ([[suche-kure|suché kuře]]).
-29. Nejsilnější nudličku propíchni z boku [[teplomer|teploměrem]]. Uvnitř má mít aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ). Když nemá 75 °C, prohřívej ještě minutu a změř znovu.
-30. Stáhni pánev z ohně.
-31. Přilij 1–2 lžíce vody z těstovin a vmíchej sýr do omáčky po hrstech. Každou hrst nech rozpustit, než přidáš další, jinak se sýr [[hrudkovita-syrova-omacka|sbalí do hrudek]].
-32. Na jemné straně struhadla nastrouhej do pánve kůru z [[citron|citronu]]. Šťávu nepřidávej, kyselina by smetanu srazila.
-33. Ochutnej a teprve teď dosol a opepři. Když je omáčka moc hustá, přilij další lžíci vody z těstovin.
-34. Podávej hned. Sýr ke stolu nastrouhej každému na talíř.
+### Příprava
+
+1. {cibule} Cibuli nakrájej nadrobno, česnek prolisuj nebo nasekej.
+1. {spenat} Opláchni a osuš baby špenát, pokud není praný v balení.
+1. {syr} Sýr do omáčky nastrouhej najemno a nech připravený.
+1. {kure} Kuřecí prsa neoplachuj, voda by roznesla bakterie po dřezu a lince (podle SZÚ). Osuš je papírovou utěrkou. Nakrájej je [[kucharsky-nuz|nožem]] napříč vlákny na nudličky asi 1 cm široké a 5–6 cm dlouhé (víc u [[kureci-prsa|kuřecích prsou]]). Pak si umyj ruce mýdlem (podle BfR) a umyj i prkénko a nůž, které se masa dotkly.
+
+### Těstoviny
+
+1. Postav vodu na těstoviny. [[hrnec|Hrnec]] na 5 l nepřeplň, ať při varu nepřeteče.
+1. Vařící vodu osol ([[sul|sůl]]), zamíchej a vhoď těstoviny.
+1. Těstoviny vař na al dente, o 1–2 minuty kratší dobu, než kolik píše obal ([[vareni-testovin|vaření těstovin]]). Na začátku je sem tam promíchej, ať se nepřilepí.
+1. {voda} Až jsou těstoviny hotové, naber do hrnečku asi 250 ml vody z těstovin a dej stranou.
+1. {testoviny} Těstoviny zceď, odvrať přitom obličej od páry ([[sitko|cedník]]). Neproplachuj je.
+
+### Pečení
+
+1. Vem větší [[panev|pánev]] (nebo široký hrnec; hotové jídlo se míchá v pánvi a je ho hodně) a rozehřej v ní olej na středně vysokém ohni.
+1. {po kure} Nudličky osol a opeč je – polož do pánve s mezerami, asi 2 minuty s nimi nehýbej, dalších 4–5 minut je obracej a opeč dozlatova ([[hnednuti-masa|hnědnutí masa]]). Vyndej je na čistý talíř.
+1. Stáhni oheň na mírný, počkej, než pánev trochu zchladne, a přidej máslo.
+1. {po cibule} Přidej cibuli a [[zpoceni-zeleniny|zpoť ji]] – průsvitná a měkká, ne hnědá, snadno rozmáčknutelná.
+1. {po cibule} Přidej [[cesnek|česnek]] a míchej ho 1–2 minuty.
+1. Pomalu vlévej [[smetana|smetanu]] za stálého míchání.
+1. Prohřej ji asi 2 minuty. Pokud ještě nejsou těstoviny, stáhni na minimální oheň.
+1. {po testoviny} Přidej kuře, těstoviny a 2–3 lžíce vody z těstovin.
+1. Míchej, dokud omáčka těstoviny neobalí.
+1. {po spenat} Vsyp [[spenat|špenát]] po hrstech a míchej, než listy postupně zvadnou. Pak nejsilnější nudličku propíchni z boku [[teplomer|teploměrem]]. Uvnitř má mít aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ). Když nemá, prohřívej ještě minutu a změř znovu; déle by kuře [[suche-kure|vyschlo]].
+1. {po syr, voda} Stáhni oheň, přilij 1–2 lžíce vody z těstovin a postupně vmíchej sýr do omáčky ([[hrudkovita-syrova-omacka|hrudkovitá sýrová omáčka]]).
+1. {po voda} Ochutnej, dosol a opepři. Pokud je omáčka moc hustá, přilej další lžíci vody z těstovin.
 
 ## Proč to funguje
 
