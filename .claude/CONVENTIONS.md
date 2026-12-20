@@ -49,6 +49,7 @@ Skip anything tooling already checks. Prefer a rule plus a one-line reason over 
 - One owner per procedure: a page that uses another page's procedure (jíška, zaprášení, peeling, toasting) gives what is special to it and a link, not the owner's steps and times again. Repeated steps drift.
 - Opened packages in the fridge usually have a safety time (check `docs/FOOD-SAFETY.md`, then the label) before you label a time "odhad kvality".
 - Quality-only times (spices, fats) need no source but say so ("odhad kvality, ne bezpečnostní lhůta"). Smoke-point numbers appear only on `olej`; other pages name the fat in words and link it.
+- Split Postup into tracks (`### Name`) only when parts of the recipe run at the same time. Name a track by what it makes or does (Příprava, Těstoviny, Omáčka). A step label is a short Czech word without diacritics for what the step makes (`cibule`, `testoviny`). Write `{po …}` only when a step uses what the other track made, never for timing alone ("start the pasta while the onion sweats").
 - A recipe step that cooks until soft gives the fork test with the time, not the time alone.
 - Troubleshooting pages use exactly these headings: Příznak, Možné příčiny, Jak to zachránit, Jak tomu předejít. A cause may end with "(→ …)" naming the symptom it gives.
 - Equipment pages use exactly these headings: K čemu je, Jak vybrat, Při práci, Péče, Náhrady (bold bullets). "Při práci" stays neutral, so it fits a pánev as well as a nůž.

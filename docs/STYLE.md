@@ -172,11 +172,12 @@ Order as in SPEC.md. Desktop layout:
      - **Basic:** a basic (`zaklady`) gets a small mustard "základ" tag, rotated −2°.
    - **Right: prose.** Each h2 has a colour dot (Postup tomato, Proč to funguje mint, Varianty mustard, Skladování cobalt, Poznámky tomato).
      - **Steps** (`ol`): 50px tomato discs with the number in Caveat 32px, `--on-tomato`, a 2.5px ink border and a `3px 3px 0 var(--mustard)` shadow. Each step has 70px left padding and a dashed separator.
+     - **Step tracks** (`.tracks`, max 72ch): each track is a card with a 2.5px ink border and a 5px shadow in its colour (mint, cobalt, tomato, mustard, then again from mint). The header button holds an 18px colour dot, the name in the hand font 28px, "kroky 1–4" in Caveat `--muted` and a fold chevron. The steps are a grid (44px disc, text) with dashed separators. The disc is the track colour, with a mustard shadow (tomato in a mustard track). A step that needs another track starts with a dashed pill: "potřebuje" in Caveat and a 26px disc per needed step in that track's colour. A done disc is `--card` with the number in the darker track ink (`--mint-ink`, `--mustard-ink` for the light colours) and a faint green tick (#2f8a5c, 45 %) behind it; the step text goes `--muted` and the small discs that point to it lose their fill too.
      - **Poznámky:** a note card in Caveat 24px with a mint shadow and a cobalt tape strip, rotated −0.6°.
 3. **"Použité metody a vybavení":** explainer cards, 4 columns.
 4. **"Historie úprav":** a list. Each row has a dot (tomato for the newest, mint for older ones), the date in Caveat `--accent` (120px) and the note.
 
-**Print:** hide the search, theme switch, nav, footer, scaler buttons and link preview. Make the polaroid at most 200px wide, with no rotation and no shadow. Keep the ingredients and steps. Use a white background.
+**Print:** hide the search, theme switch, nav, footer, scaler buttons and link preview. Make the polaroid at most 200px wide, with no rotation and no shadow. Keep the ingredients and steps. Every step track prints open, without the chevron or tick, discs filled. Use a white background.
 
 ### Link preview (`.link-preview`)
 
@@ -244,7 +245,7 @@ The prototypes use container queries only so the phone artboards work. The site 
 - **Grids:** 1 column.
 - **Titles:** 42–46px. The hero h1 is 44px.
 - **Facts:** 2 columns.
-- **Steps:** 44px discs and 60px left padding.
+- **Steps:** 44px discs and 60px left padding. Step tracks keep 44px discs with less padding.
 - **Link preview:** full width under the step.
 - **Historie úprav:** the date sits above the note.
 - **Season grid:** it scrolls inside its box, the row titles stay visible (min-width 104px), and there is no horizontal page scroll.
