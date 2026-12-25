@@ -53,7 +53,7 @@ changes:
 ### Pečení
 
 1. Vem větší pánev (nebo široký hrnec; hotové jídlo se míchá v pánvi a je ho hodně) a rozehřej v ní olej na středně vysokém ohni.
-1. {po kure} Nudličky osol a opeč je ve dvou dávkách – polož do pánve s mezerami, asi 2 minuty s nimi nehýbej, dalších 4–5 minut je obracej a opeč dozlatova.
+1. {po kure} Nudličky osol a opeč je ve dvou dávkách – polož do pánve s mezerami, asi 2 minuty s nimi nehýbej, dalších 4–5 minut je obracej a opeč dozlatova. Vyndej je na talíř.
 1. Stáhni oheň na mírný, počkej, než pánev trochu zchladne, a přidej máslo.
 1. {po cibule} Přidej cibuli a [[zpoceni-zeleniny|zpoť ji]] – průsvitná a měkká, ne hnědá, snadno rozmáčknutelná.
 1. {po cibule} Přidej česnek a míchej ho 1–2 minuty.
@@ -105,7 +105,7 @@ Do mrazáku se nehodí. Smetanová omáčka se po rozmražení odděluje a těst
 
 ## Bezpečnost
 
-- **Syrové kuře:** neoplachuj ho, voda by roznesla bakterie po dřezu a lince (podle SZÚ). Po krájení si umyj ruce mýdlem (podle BfR) a umyj i prkénko a nůž, které se masa dotkly (víc u [[kureci-prsa|kuřecích prsou]]).
+- **Syrové kuře:** neoplachuj ho, voda by roznesla bakterie po dřezu a lince (podle SZÚ). Po krájení si umyj ruce mýdlem (podle BfR) a umyj i prkénko a nůž, které se masa dotkly (víc u [[kureci-prsa|kuřecích prsou]]). Opečené kuře nedávej zpátky na talíř nebo prkénko od syrového.
 - **Propečené kuře:** nejsilnější nudlička má mít uvnitř aspoň 75 °C, nebo 70 °C po 2 minuty (podle SZÚ). Platí to i pro stehenní řízky. Změř ji [[teplomer|teploměrem]] z boku; když teplotu nemá, prohřívej ještě minutu a změř znovu.
 - **Malé děti a špenát:** malým dětem uvař čerstvé a zbytky jim neohřívej; nejcitlivější na dusitany ze špenátu jsou kojenci (podle EFSA, víc u [[spenat|špenátu]]).
 - **Alergeny navíc ve variantách:** mouka obsahuje lepek, vaječné těstoviny vejce a bujón často celer. Čti složení.
