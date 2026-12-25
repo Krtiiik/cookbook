@@ -77,11 +77,12 @@ changes:                      # at least one entry; newest is the "updated" date
 
 Body sections, in this order (the ingredient list is rendered from the frontmatter, not written in the body):
 
-1. **Postup**: numbered steps. Link techniques and equipment with `[[slug]]`.
-2. **Proč to funguje**: short explanation of the key step.
-3. **Varianty a náhrady**.
-4. **Skladování a ohřev**.
-5. **Poznámky**: the owner's notes from cooking.
+1. **Postup**: short, direct numbered steps, without reasons, sources or safety notes (see "Recipes" in `.claude/CONVENTIONS.md`).
+2. **Varianty a náhrady**.
+3. **Proč to funguje**: short explanation of the key steps.
+4. **Poznámky**: the owner's notes from cooking.
+5. **Skladování a ohřev**: cooling, storage times, reheating.
+6. **Bezpečnost**: all other safety, with sources: raw-meat hygiene, core temperatures, risk groups, hidden allergens.
 
 A **draft** is published with a "netestováno" badge and a placeholder image. A **tested** recipe must have a photo. The page shows `changes` as "Historie úprav".
 

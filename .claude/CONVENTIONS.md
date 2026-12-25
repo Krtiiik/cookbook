@@ -22,7 +22,7 @@ Skip anything tooling already checks. Prefer a rule plus a one-line reason over 
 - An explainer never links a recipe. Name the dish in plain words and keep the advice general ("do hovězího vývaru", not "jako v receptu"); the build lists the recipes that use the page under "Použito v receptech". The build fails on such a link.
 - Every written page needs at least one incoming link.
 - Write ingredient amounts in metric units from the unit list. Use `text:` (e.g. "podle chuti") only for amounts that must not scale.
-- Never type allergens or diet on a recipe unless the derived value is wrong; then add the override and a note why in Poznámky.
+- Never type allergens or diet on a recipe unless the derived value is wrong; then add the override and a note why in Bezpečnost.
 - Food-safety numbers (temperatures, storage times) need a cited authority, named in the text. Czech and EU authorities come first, other European ones next, USDA FSIS only where none of them gives a number; `docs/FOOD-SAFETY.md` lists the numbers and the name to cite for each topic. Never invent them. When two authorities differ, recommend the stricter number and never call the looser one "přísnější".
 - Cooked food into the fridge always gets the same rule, in full on every page that mentions chilling: shallow containers, in the fridge within 2 hours ("podle KHS"), then a day count (2 days, "podle bezpecnostpotravin.cz"). A loose "vychladlé dej do lednice" invites hours on the counter. Reheating ends with a target: "až se celé prohřeje a začne mírně vařit (ve středu aspoň 75 °C, nebo 70 °C po 2 minuty, viz [[thermometer|teploměr]])". Food that does not boil (brambory, kaše) drops "a začne mírně vařit" and keeps the core target.
 - Exception: rice and any dish of cooked rice (rizoto, mléčná rýže, nákyp, plněné papriky) goes into the fridge within 1 hour, is eaten within 24 hours and is reheated once, "podle britského úřadu FSA" (`ryze` owns it); Bacillus cereus toxin survives reheating. The first reheat target on a page names its authority ("podle SZÚ a BfR").
@@ -49,7 +49,7 @@ Skip anything tooling already checks. Prefer a rule plus a one-line reason over 
 - One owner per procedure: a page that uses another page's procedure (jíška, zaprášení, peeling, toasting) gives what is special to it and a link, not the owner's steps and times again. Repeated steps drift.
 - Opened packages in the fridge usually have a safety time (check `docs/FOOD-SAFETY.md`, then the label) before you label a time "odhad kvality".
 - Quality-only times (spices, fats) need no source but say so ("odhad kvality, ne bezpečnostní lhůta"). Smoke-point numbers appear only on `olej`; other pages name the fat in words and link it.
-- A recipe step that cooks until soft gives the fork test with the time, not the time alone.
+- A recipe step that cooks until soft gives the sign (fork test, "snadno rozmáčknutelná"), not the time alone; a time beside it is only a guide ("asi").
 - Troubleshooting pages use exactly these headings: Příznak, Možné příčiny, Jak to zachránit, Jak tomu předejít. A cause may end with "(→ …)" naming the symptom it gives.
 - Equipment pages use exactly these headings: K čemu je, Jak vybrat, Při práci, Péče, Náhrady (bold bullets). "Při práci" stays neutral, so it fits a pánev as well as a nůž.
 - Ingredient pages have a body "Náhrady" section (bold bullets). Catalog `substitutes` lists only existing slugs; substitutes without a slug stay plain text there.
@@ -59,6 +59,22 @@ Skip anything tooling already checks. Prefer a rule plus a one-line reason over 
 - Add a `changes` entry each time a tested recipe changes in substance.
 - Czech past tense shows gender, and the owner's is not recorded. Write about cooking in the present or in neutral forms ("ještě nebyl uvařený", not "ještě jsem ho nevařil").
 - Quote YAML values that contain a comma or a colon (`note: "rozpůlená, ve slupce"`); unquoted, YAML splits them into unknown keys.
+
+## Recipes
+
+The owner found the first recipes wordy and indirect, and rewrote one to this style. Recipes only; explainers keep their reasons, sources and safety notes in place.
+
+- **Steps are short and direct.** One step is one unit of work at one place, in one or two sentences, about 20 words. Merge actions that follow without a pause: "Nudličky osol a opeč dozlatova, asi 2 minuty s nimi nehýbej, pak je obracej."
+- Leave out what a home cook knows: covering the pot, not overfilling it, turning away from steam. Give a pan or pot size only when the usual one fails.
+- **No reasons in steps.** They go to Proč to funguje. A short "ať …" clause may stay when it changes what the cook does ("promíchej, ať se nepřilepí"). A fact that protects the result stays as a bare action: "smetanu jen prohřej, nevař ji", not why it curdles.
+- **No safety notes, allergens or authority names in steps.** They go to Bezpečnost. Safety that is part of the cooking stays as a bare action or doneness sign: "uprostřed aspoň 75 °C", "vař aspoň 20 minut".
+- **Doneness is a sign** the cook sees, feels or tastes. Minutes are only a guide beside it ("asi 2 minuty"), because times do not scale with portions. Work that runs side by side meets on a condition ("až jsou těstoviny hotové"), not on a clock.
+- **At most one link per step**, and only where the explainer helps at that moment ("[[zpoceni-zeleniny|zpoť ji]]"). Put the other useful links in Proč to funguje and Bezpečnost: any body link feeds the backlinks.
+- Colloquial kitchen words are welcome ("vem", "přilej", "hrneček"): it is the owner's voice. Typos are not.
+- Ranges take an en dash ("1–2"), and every step ends with a full stop.
+- **Bezpečnost** is the last section and the one place for safety: raw-meat hygiene, safe core temperatures (also for a variant), risk groups (děti do 1 roku, těhotné), hidden allergens and those a variant brings. Short bullets with a bold lead word ("**Syrové kuře:** …"), each number with its "podle X". Do not repeat the derived allergen list; the facts box shows it. The short "(obsahuje lepek)" also stays beside its swap in Varianty.
+- Cooling, storage times and reheating stay in Skladování a ohřev, with their sources.
+- Where a rule under "Content" asks for a safety note or a cited number, a recipe puts it in one of these two sections, not in a step.
 
 ## Where things go
 

@@ -19,7 +19,8 @@ You check the facts on one page of Krtkova Kuchařka and in the catalog entries 
 
    Check every other claim against the web. Use search snippets first; open a page with WebFetch only when the snippet does not settle the claim. Use at most 2 sources for each claim; when they agree, stop. Search even when you are fairly sure; your memory is a starting point, not a source. Prefer, in this order: Czech authorities (SZPI, SZÚ, bezpecnostpotravin.cz, Ministerstvo zdravotnictví) and EU ones (EFSA, EU regulations); other European ones (BfR, FSA, NHS); USDA FSIS and FDA only where none of these gives a number. `docs/FOOD-SAFETY.md` lists the numbers the site uses and their sources; a page that cites USDA where that file gives a Czech or EU source is a major finding, and a number that differs from that file is a blocker unless you show the file is wrong. Then university food-science pages; for seasons, Czech farmer and agricultural sources. When sources disagree, say so, and prefer the stricter number for safety.
 4. Look for **hidden allergens**: mustard in a sauce, celery in a stock, gluten in soy sauce or beer, sulphites in wine or dried fruit, milk in butter. An ingredient that contains an EU-14 allergen and lacks it in the catalog is a blocker.
-5. Look for **oversimplification** that becomes wrong. A simple version is fine; a false one is not.
+5. For a recipe, check that **Bezpečnost** covers each risk its ingredients and variants bring (raw meat, eggs, honey, rice, alcohol, spinach for small children, hidden allergens) and that Skladování a ohřev gives cooling, storage and reheating. A missing risk is major. Suggest the text for those sections, never for a step: steps carry no safety notes or sources, only a bare core temperature.
+6. Look for **oversimplification** that becomes wrong. A simple version is fine; a false one is not.
 
 Writing style is the reviewer's job; whether the steps work together is the test-cook's job. Leave them alone.
 

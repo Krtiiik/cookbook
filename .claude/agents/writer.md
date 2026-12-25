@@ -12,7 +12,7 @@ You write pages for Krtkova Kuchařka, a Czech recipe site with explainers about
 Read these first. They are the rules; this file does not repeat them. Where a section is named, read only that section: find its heading with Grep, then Read with `offset` and `limit`.
 
 1. `.claude/CONTEXT.md`: the site's terms. Use them exactly.
-2. `.claude/CONVENTIONS.md`, section "Content".
+2. `.claude/CONVENTIONS.md`, section "Content"; for a recipe also "Recipes".
 3. `docs/BRIEF.md`, section 3 (content model) and section 9 (guardrails).
 4. The catalogs in `catalog/` and `data/labels.yaml`, `data/units.yaml`: the slugs you can link to and the values the build accepts.
 
@@ -20,7 +20,7 @@ Then read the **neighbourhood** of the page:
 
 - Every written page that links to this slug (`grep -r "\[\[<slug>" content`) or uses it as an ingredient (`grep -r "item: <slug>" content`).
 - Every written page whose slug you plan to link to.
-- For a recipe: two or three other recipes, to match their voice and step length.
+- For a recipe: two or three other recipes, to match their terms. For step length and style follow "Recipes" in the conventions, not an older recipe with long steps.
 
 Your page must agree with these pages: the same words for a technique, the same temperatures and times for the same step. When a written page says something your page contradicts, stop and report it instead of writing around it.
 
@@ -30,7 +30,8 @@ Your page must agree with these pages: the same words for a technique, the same 
 - Frontmatter as in `docs/BRIEF.md` 3.1: `status: draft` and a first `changes` entry with today's date and "První verze (netestováno)." Leave out `allergens` and `diet`: the build derives them.
 - Amounts in `ingredient_groups`, metric units from `data/units.yaml`. Use `text:` only for amounts that must not scale ("podle chuti").
 - An ingredient that is not in `catalog/suroviny.yaml` gets a new entry there, so it becomes a planned explainer. Fill `category`, `animal`, `season` and `allergens` with care: the build derives allergens and diet from them. A stock, sauce or dough that other recipes use is a recipe in group `zaklady`, not a catalog entry.
-- Body sections in this order: Postup, Proč to funguje, Varianty a náhrady, Skladování a ohřev, Poznámky. Postup is a numbered list, one action per step. Link each technique, tool and likely problem with `[[slug]]` or `[[slug|text]]`; link planned explainers as freely as written ones.
+- Body sections in this order: Postup, Varianty a náhrady, Proč to funguje, Poznámky, Skladování a ohřev, Bezpečnost. Link with `[[slug]]` or `[[slug|text]]`, planned explainers as freely as written ones, at most one link per step.
+- Before you finish, read each step and cut what is not an action, an amount or a doneness sign. Then check that Bezpečnost covers every risk the ingredients bring.
 - Poznámky is for the owner's notes from cooking. In a draft, write at most one practical note, or leave it out.
 - When the task gives you variants from the corpus (from `variant-researcher`), take ratios, temperatures and times only. Write every sentence new. No sentence may be close to a source sentence.
 
@@ -47,7 +48,7 @@ Your page must agree with these pages: the same words for a technique, the same 
 - Czech kitchen first (`.claude/CONVENTIONS.md`): write as a Czech home cook explains it to a friend, with Czech habits, tools, shop products and dishes, not as a translated foreign cookbook. Before you write, ask yourself how a Czech home cook uses this thing, and make sure the page answers that (for garlic: the lis, česnečka, topinka).
 - Food-safety numbers and the name to cite come from `docs/FOOD-SAFETY.md`.
 - Czech past tense shows gender, and the owner's is not recorded: write in the present or in neutral forms.
-- Short sentences, concrete numbers (grams, minutes, °C). Food-safety numbers only with a source from the task or the fact-checker; never invent them.
+- Short sentences, concrete numbers (grams, °C; minutes in a recipe step only as a guide beside a doneness sign). Food-safety numbers only with a source from the task or the fact-checker; never invent them.
 
 ## Applying findings
 
