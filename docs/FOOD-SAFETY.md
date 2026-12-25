@@ -191,6 +191,7 @@ Cool under running cold, not iced, water for at least 20 minutes and until the p
 | Item | Use on the site | Cite | Source |
 |---|---|---|---|
 | Infants | No honey under 1 year, not in kaše, tea or baked goods; spores are destroyed only above 100 °C | podle BfR a bezpecnostpotravin.cz | https://www.bfr.bund.de/de/fragen_und_antworten_zu_botulismus-70355.html; https://bezpecnostpotravin.cz/med-a-kojenecky-botulismus/ |
+| Infants, salt | Babies should not eat much salt (kidneys): no salt, stock cubes or gravy in their food; soy sauce is on the NHS list of salty sauces. A recipe with sójovka or slanina is not for children under 1 year | podle britské NHS | https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/; https://www.nhs.uk/live-well/eat-well/food-types/salt-in-your-diet/ |
 | Symptoms | Ochablost, netečnost, poor feeding, zácpa: see a doctor at once | podle SZÚ | https://szu.gov.cz/temata-zdravi-a-bezpecnosti/a-z-infekce/b/botulismus/botulismus-zakladni-informace-o-onemocneni/ |
 | Labelling (legal, not safety) | HMF at most 40 mg/kg; from 14 Jun 2026 blends list every country with percentages | směrnice 2001/110/ES ve znění 2024/1438; vyhláška 490/2025 Sb. | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1438; https://www.zakonyprolidi.cz/cs/2025-490 |
 
