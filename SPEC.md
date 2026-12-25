@@ -43,7 +43,7 @@ All URLs are relative. Every template gets `root` and must put it before every i
 
 ### Recipe page
 
-Photo (or placeholder with "netestováno" badge for a draft) → groups → title → summary → facts (servings, active and total time, difficulty, cuisine, season, diet, allergens) → **Suroviny** (rendered from data, with the serving scaler) → body (Postup, Proč to funguje, Varianty a náhrady, Skladování a ohřev, Poznámky) → **Použité metody a vybavení** (explainers linked from the body) → **Historie úprav** (changes, newest first). It must print well: photo small or hidden, no navigation, ingredients and steps on as few pages as possible.
+Photo (or placeholder with "netestováno" badge for a draft) → groups → title → summary → facts (servings, active and total time, difficulty, cuisine, season, diet, allergens) → **Suroviny** (rendered from data, with the serving scaler) → body (Postup, Varianty a náhrady, Proč to funguje, Poznámky, Skladování a ohřev, Bezpečnost) → **Použité metody a vybavení** (explainers linked from the body) → **Historie úprav** (changes, newest first). It must print well: photo small or hidden, no navigation, ingredients and steps on as few pages as possible.
 
 ### Explainer page
 

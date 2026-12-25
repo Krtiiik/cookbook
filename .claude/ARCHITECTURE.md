@@ -30,13 +30,15 @@ A static Czech cooking site: recipes are the main content, explainers (methods, 
 
 **Structured ingredients.** One data source feeds the ingredient list, the serving scaler, JSON-LD and the ingredient backlinks. Rejected: a parsed line syntax (needs a parser) and free text (no scaler).
 
-**Body links instead of frontmatter lists.** Methods, equipment and troubleshooting links come from `[[slug]]` in the steps. A separate list would duplicate them and drift.
+**Body links instead of frontmatter lists.** Methods, equipment and troubleshooting links come from `[[slug]]` in the body. A separate list would duplicate them and drift.
 
 **Step tracks: order, not minutes.** A recipe with parts that run at the same time splits Postup into tracks, and a step links only the step of another track whose result it uses (the "potřebuje" label). The owner rejected per-step minutes and timing links: home cooking times vary, and the order is what a cook needs. A step names only the latest step it needs from each other track, because that track runs in order. The syntax stays in the Markdown body (`### Name`, `{label}`, `{po label}`) so steps read as text and keep `[[slug]]` links; one parser knows it. The build numbers the steps and fails on unknown, redundant, unused or circular links. Done marks live only in the open page; storing them would need data per visit for little use.
 
 **Recipe links go one way.** Recipes link explainers; explainers reach recipes only through the generated "Použito v receptech" list. Recipes come and go, and hand-written links from explainers broke 37 pages when three recipes were removed; the generated list stays correct by itself.
 
 **Allergens and diet are derived.** Typed per recipe they are easy to forget; derived from the ingredient catalog they stay correct. An override exists for edge cases.
+
+**Safety has its own last section on a recipe.** Notes and sources spread through the steps made them long and hid the work to do. In Bezpečnost they are complete, easy to check, and out of the way at the stove. A core temperature that tells the cook when to stop stays in the step as a doneness sign.
 
 **Groups with kinds replace course, tags and collections.** One validated list covers what the dish is and when you make it; free tags would split on typos. Basics are a group, not a separate type, so they reuse the recipe template and the scaler.
 
