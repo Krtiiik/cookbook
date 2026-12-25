@@ -228,6 +228,17 @@ def test_body_rendering_adds_design_hooks(site_root):
     assert '<p class="handnote">Poznámka.</p>' in html
 
 
+def test_each_recipe_heading_keeps_its_own_colour(site_root):
+    add_recipe(site_root)
+    path = site_root / "content" / "recepty" / "polevka.md"
+    path.write_text(path.read_text(encoding="utf-8") + "\n\n## Skladování a ohřev\n\nText.\n\n## Bezpečnost\n\nText.\n",
+                    encoding="utf-8")
+    site = build.load_site(site_root)
+    html = build.render_body(site, site.pages["polevka"], "../")
+    assert '<h2 class="c-cobalt">Skladování a ohřev</h2>' in html
+    assert '<h2 class="c-tomato">Bezpečnost</h2>' in html
+
+
 def test_steps_style_allows_an_intro_paragraph_before_the_list(site_root):
     add_recipe(site_root)
     path = site_root / "content/recepty/polevka.md"

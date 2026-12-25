@@ -67,7 +67,7 @@
   {% set used = site.linked_explainers(page) %}
   {% if used %}
   <section class="block c-mint" aria-labelledby="used-h">
-    <h2 class="h2" id="used-h">Použité metody a vybavení <small>odkazy z postupu</small></h2>
+    <h2 class="h2" id="used-h">Použité metody a vybavení <small>odkazy z receptu</small></h2>
     <div class="grid4">{% for p in used %}{{ explainer_card(site, p, root) }}{% endfor %}</div>
   </section>
   {% endif %}

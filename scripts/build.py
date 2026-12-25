@@ -68,7 +68,7 @@ MONTHS = ["leden", "únor", "březen", "duben", "květen", "červen", "červenec
 MONTHS_SHORT = ["led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"]
 TRACK_COLORS = ("mint", "cobalt", "tomato", "mustard")  # step tracks in order; a 5th track repeats mint
 H2_COLORS = {"Postup": "tomato", "Proč to funguje": "mint", "Varianty a náhrady": "mustard",
-             "Skladování a ohřev": "cobalt", "Poznámky": "tomato"}
+             "Skladování a ohřev": "cobalt", "Poznámky": "tomato", "Bezpečnost": "tomato"}
 
 
 class BuildError(Exception):
